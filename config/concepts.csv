@@ -1,0 +1,21 @@
+id,label,glossary_entry,scope_note,broader,mappable
+Posthumanism,Posthumanism,posthumanism.txt,"A critical stance that displaces the liberal humanist subject as the measure of all things and rethinks the boundaries between human, animal and machine.",,no
+Critical_Posthumanism,Critical Posthumanism,critical_posthumanism.txt,Posthumanism as critique: it examines how the category of the human has been built through exclusions and asks who counts as human.,Posthumanism,no
+Posthuman_Ethics,Posthuman Ethics,posthuman_ethics.txt,Ethics that extends moral consideration beyond humans and grounds responsibility in relations rather than in a fixed human essence.,Posthumanism,yes
+Posthuman_Subjectivity,Posthuman Subjectivity,,"Selfhood understood as distributed, embodied and technologically mediated rather than unified and autonomous; memory, identity and feeling can be implanted or simulated.",Critical_Posthumanism,yes
+Cyborg_Theory,Cyborg Theory,,"Theory of human-machine hybrids that questions the boundary between organism and machine, natural and artificial, and the authenticity of feeling and identity.",Posthumanism,yes
+Hybrid_Identity,Hybrid Identity,,"Identity formed across human, machine and nonhuman categories, so that a being cannot be placed securely on one side of the line.",Cyborg_Theory,yes
+Embodied_Hybridity,Embodied Hybridity,otherwise_embodied_others.txt,"Bodies that mix organic and artificial parts or capacities, and the experience of living in such a body.",Cyborg_Theory,yes
+Cybernetic_Enhancement,Cybernetic Enhancement,neocybernetics.txt,"Technological modification of mind or body, including devices that regulate mood, perception or feeling.",Transhumanism,yes
+Transhumanism,Transhumanism,,"The project of improving or surpassing the human through technology, often keeping the human as the norm to be enhanced.",Posthumanism,yes
+Cognitive_Computing,Cognitive Computing,extended_cognition.txt,"Machine intelligence and cognition extended into artefacts; questions of whether artificial minds think, feel or merely simulate.",Transhumanism,yes
+Animal_Ethics,Animal Ethics,animal.txt,"Moral consideration of nonhuman animals, care for animals, and the treatment of animals as property, status or kin.",Posthuman_Ethics,yes
+Posthuman_Animality,Posthuman Animality,postanimalism.txt,"Rethinking animality after the human-animal divide, including artificial or simulated animals and their value.",PostAnthropocentrism,yes
+PostAnthropocentrism,Post-Anthropocentrism,,Displacing the human from the centre of value and agency in favour of a wider community of living and nonliving beings.,Critical_Posthumanism,yes
+EcoEthics,Eco-Ethics,ecosophy.txt,"Ethics of ecological damage, extinction and the shared environment after catastrophe.",Posthuman_Ethics,yes
+Biopolitics,Biopolitics,,"Power exercised over life itself: classifying, testing, regulating and eliminating bodies and populations.",Posthuman_Ethics,yes
+Relational_Ontology,Relational Ontology,,The view that beings are constituted by their relations; empathy and fusion as relations that make subjects.,Critical_Posthumanism,yes
+Feminist_Ethics,Feminist Ethics,,"Ethics of care, embodiment and relationality developed in feminist thought.",Posthuman_Ethics,yes
+Feminist_Posthumanism,Feminist Posthumanism,feminist_posthumanities.txt,"Feminist approaches to the posthuman that attend to gender, embodiment, reproduction and care.",Critical_Posthumanism,yes
+Affective_Turn,Affective Turn,_affective_turn.txt,"Attention to emotion and affect as bodily, social forces; feeling that can be dialled, shared or manufactured.",Posthumanism,yes
+Networked_Affect,Networked Affect,networked_affect.txt,"Emotion shaped and circulated through media and technological networks, such as shared broadcasts or fusion devices.",Affective_Turn,yes

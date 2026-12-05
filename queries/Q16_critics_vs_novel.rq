@@ -1,0 +1,19 @@
+# Q16. How do the critics read each character, and does the novel's own text point the same way?
+# Connects the two halves of the graph, as the paper intended: segments of the nine essays on the novel
+# (and full-name mentions in the theory books) that name a character, by concept, beside the number of
+# the character's novel mentions for the same concept.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?characterLabel ?conceptLabel ?criticalSegments ?sources ?novelMentions
+WHERE {
+  { SELECT ?e ?c (SUM(?w) AS ?criticalSegments) (COUNT(DISTINCT ?src) AS ?sources) WHERE {
+      ?r a pkd:CriticalReading ; pkd:character ?e ; pkd:concept ?c ; pkd:weight ?w ; pkd:inWork ?src . }
+    GROUP BY ?e ?c }
+  OPTIONAL { SELECT ?e ?c (COUNT(?m) AS ?nm) WHERE {
+      ?m a pkd:Mention ; pkd:subject ?e ; pkd:object ?c ; pkd:reviewStatus ?st . FILTER(?st != pkd:rejected) }
+    GROUP BY ?e ?c }
+  BIND(COALESCE(?nm, 0) AS ?novelMentions)
+  ?e rdfs:label ?characterLabel . ?c rdfs:label ?conceptLabel .
+}
+ORDER BY ?characterLabel DESC(?criticalSegments)

@@ -1,0 +1,15 @@
+# Q11. Which characters bridge thematic clusters?
+# Paper section IV: "how certain characters, typically less well-studied, might serve as key bridges
+# connecting apparently unrelated thematic clusters". Betweenness in the entity-concept network.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?kind ?mentions ?concepts ?clustersReached ?betweenness
+WHERE {
+  ?s a pkd:CentralityScore ; pkd:about ?e ; pkd:betweenness ?betweenness ;
+     pkd:clusterSpan ?clustersReached ; pkd:degree ?concepts ; pkd:mentionCount ?mentions .
+  ?e rdfs:label ?label ; a ?cls .
+  FILTER(?cls IN (pkd:Human, pkd:Android, pkd:Figure, pkd:RealAnimal, pkd:ElectricAnimal, pkd:Place, pkd:Technology))
+  BIND(STRAFTER(STR(?cls), "#") AS ?kind)
+}
+ORDER BY DESC(?betweenness)
+LIMIT 25

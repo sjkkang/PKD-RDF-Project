@@ -1,0 +1,13 @@
+# Q10. Into which thematic clusters do the concepts fall, and how present is each concept in the novel?
+# Paper Figure 1 (Gephi clusters), as a graph query: Louvain communities of the co-occurrence network.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?clusterLabel ?conceptLabel (COUNT(DISTINCT ?p) AS ?novelPassages)
+WHERE {
+  ?c pkd:inCluster ?cl ; rdfs:label ?conceptLabel .
+  ?cl rdfs:label ?clusterLabel .
+  OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?p .
+             ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> . }
+}
+GROUP BY ?clusterLabel ?conceptLabel
+ORDER BY ?clusterLabel DESC(?novelPassages)

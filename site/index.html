@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PKD-RDF · Do Androids Dream of Electric Sheep? as a knowledge graph</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">PKD-RDF v1.1 · companion to Kang, <i>Critique and Theory</i> 30.1 (2025)</p>
+    <h1><i>Do Androids Dream of Electric Sheep?</i> as a knowledge graph</h1>
+    <p class="lede">Characters, posthumanist concepts and events of Philip K. Dick's 1968 novel, linked through
+      passage-level evidence. Every edge can be traced to a chapter and paragraph, a similarity score and a review status.</p>
+    <nav id="tabs">
+      <a href="#overview" data-tab="overview">Overview</a>
+      <a href="#graph" data-tab="graph">Graph</a>
+      <a href="#questions" data-tab="questions">Questions</a>
+      <a href="#sparql" data-tab="sparql">SPARQL</a>
+      <a href="#review" data-tab="review">Review</a>
+      <a href="#method" data-tab="method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="tab-overview" class="tab">
+    <div class="cards" id="stat-cards"></div>
+    <div class="two">
+      <div>
+        <h2>What the graph holds</h2>
+        <p>The <b>novel graph</b> maps 1,526 paragraphs in 22 chapters. A paragraph enters the graph when its
+          meaning is close to one of 18 posthumanist concepts (two broader umbrella concepts sit above them in a hierarchy). Characters, animals, places and technologies named in that
+          paragraph next to the sentence closest to the concept are linked to it. The default link,
+          <code>appearsInContextOf</code>, claims co-presence only; the paper's interpretive relations
+          (<code>strugglesWith</code>, <code>questions</code>, <code>exemplifies</code>) are set only when a cue word occurs there.</p>
+        <p>The <b>criticism graph</b> maps the same concepts across 17 critical sources (8 theory books and chapters,
+          9 articles on the novel), in 200-word segments, records which concepts are discussed together, and which
+          characters each critic discusses under which concept.</p>
+        <p>Each link is stored twice: as a direct triple for simple queries, and as a <code>pkd:Mention</code> node
+          that keeps the evidence passage, the score, the lexical cue and the review status.</p>
+      </div>
+      <div>
+        <h2>Concepts: novel and criticism</h2>
+        <p class="hint">Passages of the novel vs. 200-word segments of the criticism mapped to each concept.</p>
+        <div id="concept-bars"></div>
+      </div>
+    </div>
+    <div class="note">
+      <b>Copyright.</b> The novel and the critical sources are not published here. Passages are identified by
+      chapter and paragraph number (e.g. <code>ch05-p044</code>) and a SHA-1 hash, so a reader with a copy can align them.
+    </div>
+  </section>
+
+  <section id="tab-graph" class="tab" hidden>
+    <div class="howto">
+      <b>How to read this.</b> Each row is a character, each column a posthumanist concept. A cell counts the
+      paragraphs of the novel in which the character appears <i>and</i> the paragraph is close in meaning to the
+      concept's definition. Darker means more paragraphs. Columns are grouped into four thematic clusters found
+      from which concepts appear together. Click a cell to read where it comes from (chapter and paragraph).
+      Switch to <i>In the critics</i> to count, instead, the passages of the critical essays that name the character
+      and are close to the concept, so the novel and its readers can be compared cell by cell.
+      These are machine links that a reader still has to check.
+    </div>
+    <div class="toolbar">
+      <span class="seg" role="tablist">
+        <button id="v-matrix" class="seg-on" role="tab">Table</button><button id="v-network" role="tab">Network</button>
+      </span>
+      <span class="seg" role="tablist" title="Where the links come from">
+        <button id="s-novel" class="seg-on" role="tab">In the novel</button><button id="s-crit" role="tab">In the critics</button>
+      </span>
+      <label>Show <select id="f-kind">
+        <option value="char">Characters</option><option value="">All entities</option>
+        <option value="Human">Humans</option><option value="Android">Androids</option>
+        <option value="animal">Animals</option></select></label>
+      <label>Character <select id="f-entity"><option value="">All</option></select></label>
+      <label>Concept <select id="f-concept"><option value="">All</option></select></label>
+      <label>Chapters <input id="f-ch1" type="number" min="1" max="22" value="1"> – <input id="f-ch2" type="number" min="1" max="22" value="22"></label>
+      <details class="more"><summary>More filters</summary>
+        <label>Relation <select id="f-rel"><option value="">All</option></select></label>
+        <label>Min. similarity <input id="f-sim" type="range" min="0.25" max="0.5" step="0.01" value="0.25"><span id="f-sim-v">0.25</span></label>
+        <label>Min. paragraphs per link <input id="f-min" type="number" min="1" max="10" value="2"></label>
+      </details>
+      <button id="f-reset" class="ghost">Reset</button>
+    </div>
+    <div class="graph-layout">
+      <div id="matrix"></div>
+      <div id="cy" hidden></div>
+      <aside id="detail">
+        <p class="hint">Click a cell, a node or a line to see its evidence.</p>
+      </aside>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section id="tab-questions" class="tab" hidden>
+    <p class="hint">Registered research questions. Each is a SPARQL query in <code>queries/</code>, run at build
+      time; the same query runs in your browser on the SPARQL tab.</p>
+    <div class="q-layout">
+      <ol id="q-list"></ol>
+      <div id="q-body"></div>
+    </div>
+  </section>
+
+  <section id="tab-sparql" class="tab" hidden>
+    <p class="hint">Runs in your browser with <a href="https://github.com/oxigraph/oxigraph">Oxigraph</a> (WebAssembly)
+      on the published graph (<a href="data/pkd_merged.ttl">pkd_merged.ttl</a>, about 63,000 triples). No server is involved.</p>
+    <div class="toolbar">
+      <label>Start from <select id="sq-preset"></select></label>
+      <button id="sq-run">Run query</button>
+      <span id="sq-status" class="hint"></span>
+    </div>
+    <textarea id="sq-text" spellcheck="false"></textarea>
+    <div id="sq-result"></div>
+  </section>
+
+  <section id="tab-review" class="tab" hidden>
+    <p class="hint">Human-in-the-loop review. Every mention starts as <code>machine</code>. Mark mentions as accepted or
+      rejected after checking the passage in your copy of the novel, then export <code>decisions.csv</code> into
+      <code>review/</code> and rebuild: rejected mentions are kept as evidence but drop out of the direct triples.
+      Your marks are kept in this browser until you export them.</p>
+    <div class="toolbar">
+      <label>Entity <select id="r-entity"><option value="">All</option></select></label>
+      <label>Concept <select id="r-concept"><option value="">All</option></select></label>
+      <label>Show <select id="r-show"><option value="todo">Not yet reviewed</option><option value="">All</option>
+        <option value="accepted">Accepted</option><option value="rejected">Rejected</option></select></label>
+      <button id="r-export">Export decisions.csv</button>
+      <span id="r-count" class="hint"></span>
+    </div>
+    <table class="grid" id="r-table"></table>
+  </section>
+
+  <section id="tab-method" class="tab" hidden>
+    <div class="prose" id="method-body"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Sujin Kang, "Conceptual Mapping and AI-Driven Literary Criticism: An RDF-Based Study of <i>Do Androids Dream of
+    Electric Sheep?</i>," <i>Critique and Theory</i> 30.1 (2025): 215–37.
+    <a href="https://dx.doi.org/10.19116/theory.2025.30.1.215">doi:10.19116/theory.2025.30.1.215</a> ·
+    <a href="https://github.com/sjkkang/PKD-RDF-Project">Code and data</a></p>
+</footer>
+
+<script src="vendor/cytoscape.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

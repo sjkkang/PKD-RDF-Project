@@ -1,0 +1,31 @@
+characterLabel,rel,passage,eventLabel
+Voigt-Kampff test,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015,"EmpathyTest ch.3 ¶15-15: Nexus-6 brain unit, Rick Deckard, Voigt-Kampff test, Mercerism"
+Voigt-Kampff test,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015,"Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+Mercerism,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015,"EmpathyTest ch.3 ¶15-15: Nexus-6 brain unit, Rick Deckard, Voigt-Kampff test, Mercerism"
+Mercerism,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015,"Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+Mercerism,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p019,"Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+Voigt-Kampff test,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch04-p016,"EmpathyTest ch.4 ¶12-16: Voigt-Kampff test, Rick Deckard, Dave Holden, Harry Bryant"
+empathy box,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch06-p033,"Fusion ch.6 ¶31-33: empathy box, Mercerism, Wilbur Mercer"
+Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046,"EmpathyTest ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046,"Retirement ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046,"EmpathyTest ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046,"Retirement ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+Opera House,contextualizes,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046,
+Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p029,
+Mars,contextualizes,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p029,
+Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p077,
+Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p087,
+Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p090,
+Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p099,
+empathy box,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch15-p058,"Fusion ch.15 ¶54-59: Iran Deckard, empathy box, Rick Deckard, Wilbur Mercer"
+Penfield mood organ,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch15-p061,"AnimalCare ch.15 ¶61-61: Rick Deckard, the black Nubian goat, Penfield mood organ"
+Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p050,
+Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p050,
+J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p051,
+Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p051,
+Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p059,
+J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch19-p004,
+Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch21-p041,"Fusion ch.21 ¶39-41: Wilbur Mercer, the black Nubian goat, Rachael Rosen, Rick Deckard"
+empathy box,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch21-p041,"Fusion ch.21 ¶39-41: Wilbur Mercer, the black Nubian goat, Rachael Rosen, Rick Deckard"
+Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch22-p014,
+Penfield mood organ,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch22-p030,

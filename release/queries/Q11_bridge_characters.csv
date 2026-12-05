@@ -1,0 +1,26 @@
+label,kind,mentions,concepts,clustersReached,betweenness
+Rick Deckard,Human,35,12,4,0.5148
+Phil Resch,Human,18,9,4,0.0784
+Earth,Place,12,7,3,0.0686
+J. R. Isidore,Human,21,9,4,0.0435
+Mercerism,Technology,9,7,3,0.0405
+Wilbur Mercer,Figure,11,7,3,0.0269
+the cat,ElectricAnimal,11,3,1,0.0215
+the spider,RealAnimal,9,6,2,0.0171
+Pris Stratton,Android,7,5,3,0.0087
+Rachael Rosen,Android,10,6,4,0.0065
+Seattle,Place,2,2,2,0.0006
+Garland,Android,4,4,3,0.0006
+Luba Luft,Android,4,4,2,0
+Rosen Association,Technology,4,3,3,0
+the black Nubian goat,RealAnimal,10,2,1,0
+Nexus-6 brain unit,Technology,6,4,2,0
+Mrs. Pilsen,Human,1,1,1,0
+Penfield mood organ,Technology,6,3,1,0
+Miss Marsten,Human,2,2,1,0
+Milt Borogrove,Human,8,3,2,0
+San Francisco,Place,1,1,1,0
+Mars,Place,2,2,2,0
+Voigt-Kampff test,Technology,8,5,3,0
+kipple,Technology,1,1,1,0
+Roy Baty,Android,4,4,2,0

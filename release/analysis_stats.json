@@ -1,0 +1,40 @@
+{
+ "cooccurrence_pairs": 147,
+ "clusters": 4,
+ "cluster_members": {
+  "1": [
+   "Animal Ethics",
+   "Eco-Ethics",
+   "Embodied Hybridity",
+   "Hybrid Identity",
+   "Posthuman Animality"
+  ],
+  "2": [
+   "Biopolitics",
+   "Feminist Ethics",
+   "Feminist Posthumanism",
+   "Post-Anthropocentrism",
+   "Posthuman Ethics"
+  ],
+  "3": [
+   "Affective Turn",
+   "Networked Affect",
+   "Posthuman Subjectivity",
+   "Relational Ontology"
+  ],
+  "4": [
+   "Cognitive Computing",
+   "Cybernetic Enhancement",
+   "Cyborg Theory",
+   "Transhumanism"
+  ]
+ },
+ "cluster_labels": {
+  "1": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+  "2": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+  "3": "Cluster 3: Networked Affect / Affective Turn",
+  "4": "Cluster 4: Cyborg Theory / Cognitive Computing"
+ },
+ "entities_scored": 40,
+ "triples_after_analysis": 62212
+}

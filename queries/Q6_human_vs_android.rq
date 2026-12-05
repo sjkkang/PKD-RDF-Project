@@ -1,0 +1,12 @@
+# Q6. Which concepts attach to human characters and which to android characters?
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?kind ?conceptLabel (COUNT(*) AS ?mentions) (COUNT(DISTINCT ?char) AS ?characters)
+WHERE {
+  ?m a pkd:Mention ; pkd:subject ?char ; pkd:object ?concept ; pkd:reviewStatus ?st .
+  FILTER(?st != pkd:rejected)
+  ?char a ?kind . FILTER(?kind IN (pkd:Human, pkd:Android, pkd:Figure))
+  ?concept rdfs:label ?conceptLabel .
+}
+GROUP BY ?kind ?conceptLabel
+ORDER BY ?kind DESC(?mentions)

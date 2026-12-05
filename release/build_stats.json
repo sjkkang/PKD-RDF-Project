@@ -1,0 +1,27 @@
+{
+ "tau": 0.2526,
+ "triples": {
+  "novel": 21331,
+  "criticism": 39460,
+  "merged_with_ontology": 60867
+ },
+ "novel_passages_in_graph": 175,
+ "mentions": 274,
+ "events": 137,
+ "criticism_segments_in_graph": 2244,
+ "criticism_concept_relations": 402,
+ "critical_reading_segments": 99,
+ "character_attribution": {
+  "adjacent sentence": 74,
+  "pronoun, last named before anchor": 18,
+  "anchor sentence": 39,
+  "only entity in paragraph": 15,
+  "sole sentence": 10
+ },
+ "predicates": {
+  "appearsInContextOf": 199,
+  "symbolizes": 53,
+  "contextualizes": 18,
+  "questions": 4
+ }
+}

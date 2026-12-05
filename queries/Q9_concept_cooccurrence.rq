@@ -1,0 +1,14 @@
+# Q9. Which concepts appear together, in the novel and in the criticism, more often than chance?
+# Paper section IV: "not just the frequency of references but also ... which other concepts tend to co-occur".
+# Lift > 1: the pair shares passages (novel) or 200-word segments (criticism) more than if independent.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?corpus ?aLabel ?bLabel ?units ?lift
+WHERE {
+  ?x a pkd:ConceptCooccurrence ; pkd:corpus ?corpus ; pkd:conceptA ?a ; pkd:conceptB ?b ;
+     pkd:count ?units ; pkd:lift ?lift .
+  FILTER(?units >= 3)
+  ?a rdfs:label ?aLabel . ?b rdfs:label ?bLabel .
+}
+ORDER BY DESC(?lift)
+LIMIT 40

@@ -32,3 +32,11 @@ models/posthuman_finetuned/
 .env
 venv/
 env/
+
+# v1.1: copyrighted sources and large models stay outside the repository
+data/private
+models/
+build/private/
+
+# v1.1: regenerable embeddings
+build/*.npy

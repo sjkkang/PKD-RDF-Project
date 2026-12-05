@@ -1,0 +1,578 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-05">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+      <attribute id="1" title="cluster" type="long" />
+      <attribute id="2" title="betweenness" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Iran_Deckard" label="Iran Deckard">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Posthuman_Subjectivity" label="Posthuman Subjectivity">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.0323" />
+        </attvalues>
+      </node>
+      <node id="Mood_Organ" label="Penfield mood organ">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Affective_Turn" label="Affective Turn">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.0762" />
+        </attvalues>
+      </node>
+      <node id="Rick_Deckard" label="Rick Deckard">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.5148" />
+        </attvalues>
+      </node>
+      <node id="Electric_Sheep" label="Rick's electric sheep">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Posthuman_Animality" label="Posthuman Animality">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.2226" />
+        </attvalues>
+      </node>
+      <node id="Animal_Ethics" label="Animal Ethics">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1128" />
+        </attvalues>
+      </node>
+      <node id="Bill_Barbour" label="Barbour">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Embodied_Hybridity" label="Embodied Hybridity">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.17" />
+        </attvalues>
+      </node>
+      <node id="Wilbur_Mercer" label="Wilbur Mercer">
+        <attvalues>
+          <attvalue for="0" value="Figure" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0269" />
+        </attvalues>
+      </node>
+      <node id="EcoEthics" label="Eco-Ethics">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1739" />
+        </attvalues>
+      </node>
+      <node id="Earth" label="Earth">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0686" />
+        </attvalues>
+      </node>
+      <node id="Hybrid_Identity" label="Hybrid Identity">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.0028" />
+        </attvalues>
+      </node>
+      <node id="Cyborg_Theory" label="Cyborg Theory">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.1823" />
+        </attvalues>
+      </node>
+      <node id="Feminist_Posthumanism" label="Feminist Posthumanism">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Hannibal_Sloat" label="Hannibal Sloat">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="John_Isidore" label="J. R. Isidore">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0435" />
+        </attvalues>
+      </node>
+      <node id="Empathy_Box" label="empathy box">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Cognitive_Computing" label="Cognitive Computing">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.058" />
+        </attvalues>
+      </node>
+      <node id="Electric_Toad" label="the toad">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Miss_Marsten" label="Miss Marsten">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Nexus_6" label="Nexus-6 brain unit">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Mercerism" label="Mercerism">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0405" />
+        </attvalues>
+      </node>
+      <node id="Networked_Affect" label="Networked Affect">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.1885" />
+        </attvalues>
+      </node>
+      <node id="Voigt_Kampff_Test" label="Voigt-Kampff test">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Spider" label="the spider">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0171" />
+        </attvalues>
+      </node>
+      <node id="Rosen_Owl" label="the Rosen owl">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Dave_Holden" label="Dave Holden">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Harry_Bryant" label="Harry Bryant">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Cybernetic_Enhancement" label="Cybernetic Enhancement">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Rachael_Rosen" label="Rachael Rosen">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0065" />
+        </attvalues>
+      </node>
+      <node id="Feminist_Ethics" label="Feminist Ethics">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Relational_Ontology" label="Relational Ontology">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.0003" />
+        </attvalues>
+      </node>
+      <node id="Eldon_Rosen" label="Eldon Rosen">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Transhumanism" label="Transhumanism">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Rosen_Association" label="Rosen Association">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="San_Francisco" label="San Francisco">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Cat" label="the cat">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0215" />
+        </attvalues>
+      </node>
+      <node id="Milt_Borogrove" label="Milt Borogrove">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Mrs_Pilsen" label="Mrs. Pilsen">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Buster_Friendly" label="Buster Friendly">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Kipple" label="kipple">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Luba_Luft" label="Luba Luft">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Officer_Crams" label="Officer Crams">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Garland" label="Garland">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0006" />
+        </attvalues>
+      </node>
+      <node id="PostAnthropocentrism" label="Post-Anthropocentrism">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Opera_House" label="Opera House">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Phil_Resch" label="Phil Resch">
+        <attvalues>
+          <attvalue for="0" value="Human" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0784" />
+        </attvalues>
+      </node>
+      <node id="Mars" label="Mars">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Posthuman_Ethics" label="Posthuman Ethics">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.0009" />
+        </attvalues>
+      </node>
+      <node id="Irmgard_Baty" label="Irmgard Baty">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Pris_Stratton" label="Pris Stratton">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0087" />
+        </attvalues>
+      </node>
+      <node id="Biopolitics" label="Biopolitics">
+        <attvalues>
+          <attvalue for="0" value="Concept" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.0002" />
+        </attvalues>
+      </node>
+      <node id="Roy_Baty" label="Roy Baty">
+        <attvalues>
+          <attvalue for="0" value="Android" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Nubian_Goat" label="the black Nubian goat">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="Seattle" label="Seattle">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0006" />
+        </attvalues>
+      </node>
+      <node id="Boneli_Test" label="Boneli Reflex-Arc test">
+        <attvalues>
+          <attvalue for="0" value="Other entity" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Iran_Deckard" target="Posthuman_Subjectivity" id="0" weight="1" />
+      <edge source="Iran_Deckard" target="Animal_Ethics" id="1" weight="2" />
+      <edge source="Iran_Deckard" target="Affective_Turn" id="2" weight="2" />
+      <edge source="Posthuman_Subjectivity" target="Mood_Organ" id="3" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="Rick_Deckard" id="4" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="Garland" id="5" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="Phil_Resch" id="6" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="John_Isidore" id="7" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="Seattle" id="8" weight="1" />
+      <edge source="Posthuman_Subjectivity" target="Boneli_Test" id="9" weight="1" />
+      <edge source="Mood_Organ" target="Affective_Turn" id="10" weight="3" />
+      <edge source="Mood_Organ" target="Networked_Affect" id="11" weight="2" />
+      <edge source="Affective_Turn" target="Rick_Deckard" id="12" weight="4" />
+      <edge source="Affective_Turn" target="Dave_Holden" id="13" weight="1" />
+      <edge source="Affective_Turn" target="Voigt_Kampff_Test" id="14" weight="2" />
+      <edge source="Affective_Turn" target="Hannibal_Sloat" id="15" weight="1" />
+      <edge source="Affective_Turn" target="Milt_Borogrove" id="16" weight="1" />
+      <edge source="Affective_Turn" target="Phil_Resch" id="17" weight="2" />
+      <edge source="Affective_Turn" target="Pris_Stratton" id="18" weight="1" />
+      <edge source="Affective_Turn" target="Empathy_Box" id="19" weight="1" />
+      <edge source="Affective_Turn" target="Boneli_Test" id="20" weight="1" />
+      <edge source="Affective_Turn" target="John_Isidore" id="21" weight="1" />
+      <edge source="Rick_Deckard" target="Animal_Ethics" id="22" weight="4" />
+      <edge source="Rick_Deckard" target="Posthuman_Animality" id="23" weight="5" />
+      <edge source="Rick_Deckard" target="EcoEthics" id="24" weight="4" />
+      <edge source="Rick_Deckard" target="Cognitive_Computing" id="25" weight="2" />
+      <edge source="Rick_Deckard" target="Cybernetic_Enhancement" id="26" weight="1" />
+      <edge source="Rick_Deckard" target="Cyborg_Theory" id="27" weight="5" />
+      <edge source="Rick_Deckard" target="Embodied_Hybridity" id="28" weight="2" />
+      <edge source="Rick_Deckard" target="Feminist_Ethics" id="29" weight="2" />
+      <edge source="Rick_Deckard" target="Transhumanism" id="30" weight="1" />
+      <edge source="Rick_Deckard" target="Networked_Affect" id="31" weight="4" />
+      <edge source="Electric_Sheep" target="Posthuman_Animality" id="32" weight="3" />
+      <edge source="Electric_Sheep" target="Animal_Ethics" id="33" weight="3" />
+      <edge source="Electric_Sheep" target="Cyborg_Theory" id="34" weight="1" />
+      <edge source="Posthuman_Animality" target="Wilbur_Mercer" id="35" weight="2" />
+      <edge source="Posthuman_Animality" target="Hannibal_Sloat" id="36" weight="5" />
+      <edge source="Posthuman_Animality" target="Electric_Toad" id="37" weight="1" />
+      <edge source="Posthuman_Animality" target="Rosen_Owl" id="38" weight="4" />
+      <edge source="Posthuman_Animality" target="Nexus_6" id="39" weight="1" />
+      <edge source="Posthuman_Animality" target="Rachael_Rosen" id="40" weight="1" />
+      <edge source="Posthuman_Animality" target="San_Francisco" id="41" weight="1" />
+      <edge source="Posthuman_Animality" target="Voigt_Kampff_Test" id="42" weight="1" />
+      <edge source="Posthuman_Animality" target="Cat" id="43" weight="5" />
+      <edge source="Posthuman_Animality" target="John_Isidore" id="44" weight="2" />
+      <edge source="Posthuman_Animality" target="Milt_Borogrove" id="45" weight="6" />
+      <edge source="Posthuman_Animality" target="Mrs_Pilsen" id="46" weight="1" />
+      <edge source="Posthuman_Animality" target="Nubian_Goat" id="47" weight="3" />
+      <edge source="Posthuman_Animality" target="Spider" id="48" weight="1" />
+      <edge source="Animal_Ethics" target="Wilbur_Mercer" id="49" weight="2" />
+      <edge source="Animal_Ethics" target="Earth" id="50" weight="1" />
+      <edge source="Animal_Ethics" target="Electric_Toad" id="51" weight="1" />
+      <edge source="Animal_Ethics" target="Spider" id="52" weight="1" />
+      <edge source="Animal_Ethics" target="Rachael_Rosen" id="53" weight="3" />
+      <edge source="Animal_Ethics" target="Rosen_Owl" id="54" weight="4" />
+      <edge source="Animal_Ethics" target="Cat" id="55" weight="3" />
+      <edge source="Animal_Ethics" target="John_Isidore" id="56" weight="1" />
+      <edge source="Animal_Ethics" target="Milt_Borogrove" id="57" weight="1" />
+      <edge source="Animal_Ethics" target="Hannibal_Sloat" id="58" weight="1" />
+      <edge source="Animal_Ethics" target="Luba_Luft" id="59" weight="1" />
+      <edge source="Animal_Ethics" target="Phil_Resch" id="60" weight="2" />
+      <edge source="Animal_Ethics" target="Pris_Stratton" id="61" weight="2" />
+      <edge source="Animal_Ethics" target="Roy_Baty" id="62" weight="1" />
+      <edge source="Animal_Ethics" target="Nubian_Goat" id="63" weight="7" />
+      <edge source="Bill_Barbour" target="Embodied_Hybridity" id="64" weight="1" />
+      <edge source="Embodied_Hybridity" target="John_Isidore" id="65" weight="7" />
+      <edge source="Embodied_Hybridity" target="Earth" id="66" weight="2" />
+      <edge source="Embodied_Hybridity" target="Empathy_Box" id="67" weight="2" />
+      <edge source="Embodied_Hybridity" target="Rosen_Owl" id="68" weight="2" />
+      <edge source="Embodied_Hybridity" target="Nexus_6" id="69" weight="1" />
+      <edge source="Embodied_Hybridity" target="Harry_Bryant" id="70" weight="1" />
+      <edge source="Embodied_Hybridity" target="Voigt_Kampff_Test" id="71" weight="2" />
+      <edge source="Embodied_Hybridity" target="Rachael_Rosen" id="72" weight="3" />
+      <edge source="Embodied_Hybridity" target="Rosen_Association" id="73" weight="2" />
+      <edge source="Embodied_Hybridity" target="Cat" id="74" weight="3" />
+      <edge source="Embodied_Hybridity" target="Phil_Resch" id="75" weight="2" />
+      <edge source="Embodied_Hybridity" target="Luba_Luft" id="76" weight="1" />
+      <edge source="Embodied_Hybridity" target="Irmgard_Baty" id="77" weight="1" />
+      <edge source="Embodied_Hybridity" target="Mercerism" id="78" weight="1" />
+      <edge source="Embodied_Hybridity" target="Roy_Baty" id="79" weight="1" />
+      <edge source="Embodied_Hybridity" target="Pris_Stratton" id="80" weight="2" />
+      <edge source="Embodied_Hybridity" target="Spider" id="81" weight="3" />
+      <edge source="Embodied_Hybridity" target="Electric_Toad" id="82" weight="2" />
+      <edge source="Embodied_Hybridity" target="Wilbur_Mercer" id="83" weight="1" />
+      <edge source="Wilbur_Mercer" target="Cognitive_Computing" id="84" weight="1" />
+      <edge source="Wilbur_Mercer" target="EcoEthics" id="85" weight="1" />
+      <edge source="Wilbur_Mercer" target="Networked_Affect" id="86" weight="2" />
+      <edge source="Wilbur_Mercer" target="Relational_Ontology" id="87" weight="2" />
+      <edge source="EcoEthics" target="John_Isidore" id="88" weight="5" />
+      <edge source="EcoEthics" target="Empathy_Box" id="89" weight="2" />
+      <edge source="EcoEthics" target="Earth" id="90" weight="5" />
+      <edge source="EcoEthics" target="Spider" id="91" weight="2" />
+      <edge source="EcoEthics" target="Mercerism" id="92" weight="1" />
+      <edge source="EcoEthics" target="Rosen_Owl" id="93" weight="1" />
+      <edge source="EcoEthics" target="Hannibal_Sloat" id="94" weight="1" />
+      <edge source="EcoEthics" target="Buster_Friendly" id="95" weight="1" />
+      <edge source="EcoEthics" target="Kipple" id="96" weight="1" />
+      <edge source="EcoEthics" target="Roy_Baty" id="97" weight="1" />
+      <edge source="Earth" target="Hybrid_Identity" id="98" weight="1" />
+      <edge source="Earth" target="Cyborg_Theory" id="99" weight="1" />
+      <edge source="Earth" target="Feminist_Posthumanism" id="100" weight="1" />
+      <edge source="Earth" target="Cognitive_Computing" id="101" weight="1" />
+      <edge source="Hybrid_Identity" target="Luba_Luft" id="102" weight="1" />
+      <edge source="Hybrid_Identity" target="Seattle" id="103" weight="1" />
+      <edge source="Cyborg_Theory" target="Miss_Marsten" id="104" weight="1" />
+      <edge source="Cyborg_Theory" target="Nexus_6" id="105" weight="1" />
+      <edge source="Cyborg_Theory" target="Harry_Bryant" id="106" weight="2" />
+      <edge source="Cyborg_Theory" target="Voigt_Kampff_Test" id="107" weight="1" />
+      <edge source="Cyborg_Theory" target="Eldon_Rosen" id="108" weight="1" />
+      <edge source="Cyborg_Theory" target="Empathy_Box" id="109" weight="1" />
+      <edge source="Cyborg_Theory" target="Rosen_Association" id="110" weight="1" />
+      <edge source="Cyborg_Theory" target="Garland" id="111" weight="1" />
+      <edge source="Cyborg_Theory" target="Luba_Luft" id="112" weight="1" />
+      <edge source="Cyborg_Theory" target="Mars" id="113" weight="1" />
+      <edge source="Cyborg_Theory" target="Phil_Resch" id="114" weight="2" />
+      <edge source="Cyborg_Theory" target="Dave_Holden" id="115" weight="1" />
+      <edge source="Cyborg_Theory" target="Irmgard_Baty" id="116" weight="1" />
+      <edge source="Cyborg_Theory" target="Rachael_Rosen" id="117" weight="1" />
+      <edge source="John_Isidore" target="Cognitive_Computing" id="118" weight="1" />
+      <edge source="John_Isidore" target="Feminist_Ethics" id="119" weight="1" />
+      <edge source="John_Isidore" target="Networked_Affect" id="120" weight="2" />
+      <edge source="Empathy_Box" target="Networked_Affect" id="121" weight="3" />
+      <edge source="Empathy_Box" target="Feminist_Ethics" id="122" weight="1" />
+      <edge source="Empathy_Box" target="Relational_Ontology" id="123" weight="1" />
+      <edge source="Cognitive_Computing" target="Miss_Marsten" id="124" weight="1" />
+      <edge source="Cognitive_Computing" target="Nexus_6" id="125" weight="3" />
+      <edge source="Cognitive_Computing" target="Eldon_Rosen" id="126" weight="1" />
+      <edge source="Cognitive_Computing" target="Officer_Crams" id="127" weight="1" />
+      <edge source="Cognitive_Computing" target="Garland" id="128" weight="1" />
+      <edge source="Cognitive_Computing" target="Phil_Resch" id="129" weight="2" />
+      <edge source="Mercerism" target="Networked_Affect" id="130" weight="2" />
+      <edge source="Mercerism" target="Relational_Ontology" id="131" weight="1" />
+      <edge source="Mercerism" target="Biopolitics" id="132" weight="2" />
+      <edge source="Mercerism" target="Feminist_Ethics" id="133" weight="1" />
+      <edge source="Mercerism" target="Posthuman_Ethics" id="134" weight="1" />
+      <edge source="Networked_Affect" target="Voigt_Kampff_Test" id="135" weight="2" />
+      <edge source="Networked_Affect" target="Opera_House" id="136" weight="1" />
+      <edge source="Networked_Affect" target="Phil_Resch" id="137" weight="4" />
+      <edge source="Networked_Affect" target="Mars" id="138" weight="1" />
+      <edge source="Networked_Affect" target="Irmgard_Baty" id="139" weight="3" />
+      <edge source="Spider" target="Feminist_Ethics" id="140" weight="1" />
+      <edge source="Spider" target="Posthuman_Ethics" id="141" weight="1" />
+      <edge source="Rosen_Owl" target="Relational_Ontology" id="142" weight="1" />
+      <edge source="Rachael_Rosen" target="Feminist_Ethics" id="143" weight="1" />
+      <edge source="Rachael_Rosen" target="Relational_Ontology" id="144" weight="1" />
+      <edge source="Feminist_Ethics" target="Irmgard_Baty" id="145" weight="1" />
+      <edge source="Relational_Ontology" target="Rosen_Association" id="146" weight="1" />
+      <edge source="Relational_Ontology" target="Irmgard_Baty" id="147" weight="1" />
+      <edge source="Transhumanism" target="Phil_Resch" id="148" weight="2" />
+      <edge source="Buster_Friendly" target="Posthuman_Ethics" id="149" weight="1" />
+      <edge source="Garland" target="PostAnthropocentrism" id="150" weight="1" />
+      <edge source="PostAnthropocentrism" target="Phil_Resch" id="151" weight="1" />
+      <edge source="Posthuman_Ethics" target="Pris_Stratton" id="152" weight="1" />
+      <edge source="Posthuman_Ethics" target="Roy_Baty" id="153" weight="1" />
+      <edge source="Pris_Stratton" target="Biopolitics" id="154" weight="1" />
+    </edges>
+  </graph>
+</gexf>

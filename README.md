@@ -1,176 +1,111 @@
-# Conceptual Mapping and AI-Driven Literary Criticism: An RDF-Based Study
+# PKD-RDF-Project v1.1: an open knowledge graph of posthumanist concepts in *Do Androids Dream of Electric Sheep?*
 
-## Project Overview
+This repository accompanies Kang, Sujin (2025), "Conceptual Mapping and
+AI-Driven Literary Criticism: An RDF-Based Study" (*비평과 이론* 30.1).
+Version 1.0 is the code and results behind that paper. Version 1.1 develops
+the paper's design into an open, queryable resource for the same novel and
+the same 17 critical sources:
 
-This project presents an AI-driven literary criticism study of Philip K. Dick's novel "Do Androids Dream of Electric Sheep?" using RDF (Resource Description Framework). The study analyzes the work from a posthumanist perspective and visualizes semantic relationships within the text.
+* an OWL/SKOS ontology with provenance, and a SHACL-validated RDF graph in
+  which every character–concept link carries its evidence passage, anchor
+  sentence, score and review status;
+* the analyses the paper set out in section IV, now computed and stored in the
+  graph: concept co-occurrence, thematic clusters, bridge characters, critic
+  profiles and character arcs;
+* a direct link between the criticism and the novel's characters, so that
+  how critics read a character can be set beside what the novel's text shows;
+* sixteen SPARQL competency queries, and a static site for browsing,
+  querying and reviewing the graph.
 
-## Research Objectives
+The paper's Tables 4 and 5 are reproduced exactly from the original model
+(`legacy/v1_2025/reproduce/`). What v1.1 adds and changes is listed in
+[CHANGELOG.md](CHANGELOG.md) and explained, with figures, in
+[docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md). The 2025 scripts and
+results are kept unchanged in [legacy/v1_2025](legacy/v1_2025/). Extending
+the scope beyond one novel is planned for v2.
 
-- Map relationships between posthumanist concepts and elements within the novel
-- Provide structural analysis of literary works through RDF graphs
-- Develop automated literary criticism tools using AI models
-- Present digital humanities research methodologies
+## Contents
 
-## Key Features
+| Path | What it holds |
+|---|---|
+| `ontology/pkd.ttl` | OWL ontology: entities (Human, Android, Animal, Figure, Place, Technology), SKOS concepts, Passage, Mention, Event, Source, provenance |
+| `config/` | Curated inputs: 20 concepts, 46 entities with aliases, the cue lexicon from the v1 scripts, 17 critical sources with DOIs |
+| `pipeline/` | Build steps (segment, embed and classify, build graph, network analysis, validate and query, site data) and `attach_text.py` |
+| `shapes/pkd_shapes.ttl` | SHACL shapes the release must satisfy |
+| `queries/Q1–Q16.rq` | Competency queries: the paper's Table 3 query (Q1), concept co-occurrence (Q9), thematic clusters (Q10), bridge characters (Q11), novel vs criticism (Q12), critic profiles (Q13), character arcs (Q14), concept hierarchy roll-up (Q15), critics vs novel per character (Q16) |
+| `release/` | The published graph (`pkd_merged.ttl`, 62,212 triples), tables, query results, Gephi network (`pkd_network.gexf`), validation report |
+| `site/` | Static site: graph explorer, SPARQL console (Oxigraph in the browser), evidence and review tabs |
+| `tests/` | Checks on the release that need no source text |
+| `docs/REPRODUCIBILITY.md`, `CHANGELOG.md` | How v1.1 relates to the paper and to v1.0, with figures |
+| `legacy/v1_2025/` | The v1.0 scripts and results, unchanged, and the scripts that reproduce the paper's Tables 4 and 5 |
 
-### 1. Text Preprocessing and Entity Recognition
-- Text analysis using NLP technologies
-- Extraction of characters, concepts, and themes
-- Construction of posthumanist terminology dictionary
+## Release figures
 
-### 2. RDF Graph Construction
-- Semantic relationship modeling of novels and critical literature
-- Relationship analysis through SPARQL queries
-- Generation of RDF data in Turtle format
+* 1,526 novel paragraphs in 22 chapters; 175 carry at least one concept link.
+* 274 character-concept mentions, each with passage, anchor sentence, how the
+  character was attributed, similarity, rank, cue and review status; 137
+  rule-detected events. Relation: `appearsInContextOf` 199, `symbolizes` 53,
+  `contextualizes` 18, `questions` 4.
+* 20 concepts in a SKOS hierarchy under *Posthumanism*; 18 are link targets
+  (the two umbrella concepts are reached through the hierarchy).
+* 2,244 criticism segments from 17 sources; 402 concept-to-concept relations;
+  99 segments name a character and become `pkd:CriticalReading`s.
+* Similarity threshold τ = 0.2526, calibrated on negative samples.
+* SHACL: conforms. Copyright guard: no published file contains a 12-word run
+  of any source text.
 
-### 3. AI-Based Analysis
-- Concept analysis using Transformer models
-- Similarity measurement through sentence embeddings
-- Automated theme extraction
+All links are machine output; the site's Review tab lets readers confirm or reject them.
 
-### 4. Visualization and Analysis
-- Network graph visualization
-- Statistical analysis results generation
-- Character-concept correlation analysis
+## Using the release
 
-## Installation and Execution
+Load `release/pkd_merged.ttl` into any SPARQL store, or open the site:
 
-### System Requirements
+```bash
+cd site && python3 -m http.server 8000   # then visit http://localhost:8000
+```
+
+The site runs entirely in the browser. Its Review tab lets a reader accept
+or reject mentions and download `decisions.csv`; put that file in `review/`
+and rebuild to publish the decisions in the graph.
+
+## Rebuilding
+
+The novel and the critical texts are under copyright and are not in this
+repository. Only passage ids, chapter and paragraph numbers, word counts and
+SHA-1 hashes are published. To rebuild you need your own copies, arranged as
+described in [data/README.md](data/README.md).
+
 ```bash
 pip install -r requirements.txt
+export PKD_DATA_DIR=/path/to/your/sources
+./run_all.sh                 # downloads the model on first run
+python3 -m pytest -q tests
 ```
 
-### Key Libraries
-- **NLP**: spaCy, Transformers, NLTK
-- **Data Analysis**: pandas, numpy, scipy
-- **RDF Processing**: rdflib
-- **Visualization**: matplotlib, networkx, seaborn
-- **Machine Learning**: scikit-learn, torch
+If you have the novel but not the rest, `python3 pipeline/attach_text.py
+your_copy.csv` checks your paragraphs against the published hashes and
+writes a local, git-ignored file with the text beside each passage id.
 
-### Usage
+## Method in brief
 
-1. **Text Preprocessing**
-```bash
-python scripts/preprocess_text.py
-```
+1. The novel is split into paragraphs; each critical source into 200-word windows.
+2. Every unit is embedded with Sentence-BERT (all-MiniLM-L6-v2, run through
+   ONNX Runtime). A relevance classifier is refit on the v1 training files.
+3. Each passage is compared with the 18 mappable concept definitions, with
+   similarity centred per concept; concepts above τ (at most two per passage)
+   are linked to the characters named in or next to the sentence closest to
+   the concept. The default relation, `appearsInContextOf`, claims proximity
+   only; a cue lexicon or the entity kind can make it `questions`,
+   `symbolizes` or `contextualizes`.
+4. Critical segments that name a character become `pkd:CriticalReading`s, so
+   the novel and its criticism can be compared character by character.
+5. Every link is stored as a `pkd:Mention` with its evidence and provenance,
+   validated with SHACL, and queried with SPARQL.
+6. Concept co-occurrence, thematic clusters (Louvain) and centrality are
+   computed from the graph and stored in it (`pipeline/analyze.py`).
 
-2. **RDF Graph Construction** (Final Versions)
-```bash
-# Build novel RDF graph
-python scripts/build_novel_rdf_fixed.py
+## Licence and citation
 
-# Build criticism RDF graph  
-python scripts/build_criticism_rdf_fixed.py
-```
-
-3. **Main Analysis Pipeline**
-```bash
-# Primary analysis script used in research
-python scripts/analysis.py
-```
-
-4. **Character-Concept Analysis**
-```bash
-python scripts/character_concept.py
-```
-
-5. **Generate Specific Tables**
-```bash
-python scripts/generate_table2.py
-python scripts/generate_table5.py
-python scripts/analyze_table4.py
-```
-
-6. **SPARQL Queries**
-```bash
-python scripts/query_novel.py
-```
-
-7. **Visualization** (Optional)
-```bash
-python scripts/visualize_rdf.py
-```
-
-## Project Structure
-
-```
-├── scripts/                    # Analysis scripts
-│   ├── preprocess_text.py     # Text preprocessing
-│   ├── build_novel_rdf_fixed.py  # Novel RDF construction (FINAL)
-│   ├── build_criticism_rdf_fixed.py  # Criticism RDF construction (FINAL)
-│   ├── analysis.py            # Main analysis pipeline (PRIMARY)
-│   ├── character_concept.py   # Character-concept analysis
-│   ├── generate_table2.py     # Table 2 generation
-│   ├── generate_table5.py     # Table 5 generation
-│   ├── analyze_table4.py      # Table 4 analysis
-│   ├── query_novel.py         # SPARQL query engine
-│   ├── rdf_analysis.py        # RDF utilities
-│   └── visualize_rdf.py       # Visualization tools
-├── results/                   # Analysis results
-│   ├── *_fixed.ttl           # Final RDF graph files
-│   ├── *.csv                 # Analysis data tables
-│   └── analysis_results/     # Detailed analysis results
-├── data/                     # Data files (excluding original texts)
-│   ├── posthuman_glossary.txt  # Posthumanist terminology dictionary
-│   ├── processed_novel.csv    # Processed novel data
-│   └── processed/            # Preprocessed data
-├── docs/                     # Documentation
-│   ├── methodology.md        # Research methodology
-│   ├── api_guide.md         # API usage guide
-│   └── scripts_analysis.md  # Script version analysis
-└── requirements.txt          # Dependencies list
-```
-
-## Key Results
-
-### 1. Concept Analysis
-- Frequency analysis of posthumanist concepts
-- Character-concept association mapping
-- Theme-based clustering
-
-### 2. Relationship Analysis
-- Character interaction networks
-- Semantic connections between concepts
-- Co-occurrence analysis within text
-
-### 3. RDF Graph
-- Total of 291 triples generated (282 from merged graph + 9 from criticism)
-- 187 unique concepts identified
-- 14 relationship types defined
-
-## Research Methodology
-
-### 1. Data Collection and Preprocessing
-- Structural segmentation of novel text
-- Collection of posthumanist academic literature
-- Construction and validation of terminology dictionary
-
-### 2. Entity Recognition and Relationship Extraction
-- Named Entity Recognition (NER)
-- Relationship extraction through dependency parsing
-- Context-based concept classification
-
-### 3. RDF Modeling
-- Ontology design
-- Triple generation rule definition
-- Data consistency validation
-
-### 4. Analysis and Evaluation
-- Pattern discovery through SPARQL queries
-- Statistical significance testing
-- Comparative analysis with literary criticism theory
-
-## Data Usage Guidelines
-
-### Copyright Considerations
-- Original novel text is not published due to copyright protection
-- Academic papers and critical literature texts are not included
-- Only research result data and analysis code are published
-
-### Reproducibility
-- Same methodology can be applied to other texts
-- Code is designed to be generalizable
-- Detailed parameter settings are documented
-
-## License
-
+Code: MIT (`LICENSE`). Ontology, graph and derived tables: CC BY-NC 4.0 (`LICENSE-DATA.md`). The source texts remain the
+property of their rights holders. Please cite the 2025 paper and this
+repository.

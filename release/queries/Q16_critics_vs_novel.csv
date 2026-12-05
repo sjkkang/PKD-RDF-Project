@@ -1,0 +1,138 @@
+characterLabel,conceptLabel,criticalSegments,sources,novelMentions
+Al Jarry,Animal Ethics,1,1,0
+Al Jarry,Relational Ontology,1,1,0
+Barbour,Animal Ethics,1,1,0
+Barbour,Posthuman Animality,1,1,0
+Buster Friendly,Feminist Ethics,2,2,0
+Buster Friendly,Post-Anthropocentrism,2,2,0
+Buster Friendly,Affective Turn,1,1,0
+Buster Friendly,Eco-Ethics,1,1,1
+Buster Friendly,Animal Ethics,1,1,0
+Buster Friendly,Posthuman Animality,1,1,0
+Buster Friendly,Networked Affect,1,1,0
+Buster Friendly,Posthuman Ethics,1,1,1
+Dave Holden,Affective Turn,1,1,1
+Dave Holden,Biopolitics,1,1,0
+Garland,Post-Anthropocentrism,2,2,1
+Garland,Biopolitics,1,1,0
+Garland,Animal Ethics,1,1,0
+Hannibal Sloat,Animal Ethics,2,2,1
+Hannibal Sloat,Feminist Ethics,1,1,0
+Hannibal Sloat,Posthuman Ethics,1,1,0
+Hannibal Sloat,Cognitive Computing,1,1,0
+Iran Deckard,Animal Ethics,5,4,2
+Iran Deckard,Eco-Ethics,5,2,0
+Iran Deckard,Biopolitics,5,2,0
+Iran Deckard,Post-Anthropocentrism,4,1,0
+Iran Deckard,Posthuman Animality,3,3,0
+Iran Deckard,Affective Turn,2,2,2
+Iran Deckard,Feminist Ethics,2,1,0
+Iran Deckard,Cyborg Theory,2,2,0
+Iran Deckard,Networked Affect,2,2,0
+Iran Deckard,Cognitive Computing,1,1,0
+Iran Deckard,Embodied Hybridity,1,1,0
+Iran Deckard,Posthuman Ethics,1,1,0
+Iran Deckard,Cybernetic Enhancement,1,1,0
+Irmgard Baty,Animal Ethics,3,3,0
+Irmgard Baty,Cognitive Computing,2,2,0
+Irmgard Baty,Networked Affect,2,2,3
+Irmgard Baty,Feminist Ethics,1,1,1
+J. R. Isidore,Animal Ethics,8,4,1
+J. R. Isidore,Post-Anthropocentrism,6,1,0
+J. R. Isidore,Biopolitics,5,3,0
+J. R. Isidore,Feminist Ethics,5,4,1
+J. R. Isidore,Eco-Ethics,4,3,5
+J. R. Isidore,Affective Turn,4,3,1
+J. R. Isidore,Networked Affect,4,3,2
+J. R. Isidore,Cognitive Computing,3,3,1
+J. R. Isidore,Cyborg Theory,2,1,0
+J. R. Isidore,Posthuman Ethics,2,2,0
+Luba Luft,Affective Turn,4,3,0
+Luba Luft,Post-Anthropocentrism,4,2,0
+Luba Luft,Cognitive Computing,4,2,0
+Luba Luft,Animal Ethics,3,2,1
+Luba Luft,Eco-Ethics,3,1,0
+Luba Luft,Embodied Hybridity,2,2,1
+Luba Luft,Feminist Ethics,1,1,0
+Luba Luft,Cyborg Theory,1,1,1
+Luba Luft,Hybrid Identity,1,1,1
+Luba Luft,Posthuman Animality,1,1,0
+Luba Luft,Biopolitics,1,1,0
+Max Polokov,Embodied Hybridity,2,1,0
+Max Polokov,Animal Ethics,1,1,0
+Max Polokov,Hybrid Identity,1,1,0
+Max Polokov,Cognitive Computing,1,1,0
+Milt Borogrove,Cognitive Computing,1,1,0
+Milt Borogrove,Animal Ethics,1,1,1
+Phil Resch,Affective Turn,4,4,2
+Phil Resch,Cyborg Theory,3,3,2
+Phil Resch,Cognitive Computing,3,3,2
+Phil Resch,Animal Ethics,2,2,2
+Phil Resch,Posthuman Animality,2,2,0
+Phil Resch,Feminist Ethics,1,1,0
+Phil Resch,Post-Anthropocentrism,1,1,1
+Phil Resch,Embodied Hybridity,1,1,2
+Phil Resch,Eco-Ethics,1,1,0
+Phil Resch,Hybrid Identity,1,1,0
+Pris Stratton,Biopolitics,4,3,1
+Pris Stratton,Feminist Ethics,4,4,0
+Pris Stratton,Post-Anthropocentrism,3,1,0
+Pris Stratton,Eco-Ethics,3,2,0
+Pris Stratton,Animal Ethics,3,3,2
+Pris Stratton,Affective Turn,2,2,1
+Pris Stratton,Posthuman Ethics,2,2,1
+Pris Stratton,Networked Affect,2,2,0
+Pris Stratton,Relational Ontology,1,1,0
+Pris Stratton,Cyborg Theory,1,1,0
+Pris Stratton,Embodied Hybridity,1,1,2
+Rachael Rosen,Hybrid Identity,4,2,0
+Rachael Rosen,Cyborg Theory,3,3,1
+Rachael Rosen,Animal Ethics,3,3,3
+Rachael Rosen,Cognitive Computing,3,1,0
+Rachael Rosen,Embodied Hybridity,3,3,3
+Rachael Rosen,Feminist Ethics,2,2,1
+Rachael Rosen,Post-Anthropocentrism,2,1,0
+Rachael Rosen,Posthuman Animality,1,1,1
+Rachael Rosen,Affective Turn,1,1,0
+Rachael Rosen,Biopolitics,1,1,0
+Rick Deckard,Animal Ethics,27,6,4
+Rick Deckard,Eco-Ethics,15,3,4
+Rick Deckard,Biopolitics,13,5,0
+Rick Deckard,Cognitive Computing,12,5,2
+Rick Deckard,Cyborg Theory,12,6,5
+Rick Deckard,Post-Anthropocentrism,11,3,0
+Rick Deckard,Posthuman Animality,10,4,5
+Rick Deckard,Affective Turn,9,4,4
+Rick Deckard,Networked Affect,7,5,4
+Rick Deckard,Hybrid Identity,7,3,0
+Rick Deckard,Feminist Ethics,5,3,2
+Rick Deckard,Embodied Hybridity,5,3,2
+Rick Deckard,Posthuman Ethics,3,3,0
+Rick Deckard,Feminist Posthumanism,1,1,0
+Rick Deckard,Cybernetic Enhancement,1,1,1
+Rick Deckard,Posthuman Subjectivity,1,1,1
+Rick Deckard,Relational Ontology,1,1,0
+Roy Baty,Cyborg Theory,3,3,0
+Roy Baty,Hybrid Identity,2,2,0
+Roy Baty,Cognitive Computing,1,1,0
+Roy Baty,Biopolitics,1,1,0
+Roy Baty,Cybernetic Enhancement,1,1,0
+Roy Baty,Feminist Ethics,1,1,0
+Roy Baty,Networked Affect,1,1,0
+Roy Baty,Animal Ethics,1,1,1
+Roy Baty,Post-Anthropocentrism,1,1,0
+Wilbur Mercer,Biopolitics,4,3,0
+Wilbur Mercer,Eco-Ethics,4,2,1
+Wilbur Mercer,Animal Ethics,3,3,2
+Wilbur Mercer,Feminist Ethics,2,2,0
+Wilbur Mercer,Embodied Hybridity,2,1,1
+Wilbur Mercer,Networked Affect,2,2,2
+Wilbur Mercer,Relational Ontology,2,2,2
+Wilbur Mercer,Affective Turn,2,2,0
+Wilbur Mercer,Post-Anthropocentrism,2,2,0
+Wilbur Mercer,Posthuman Ethics,2,2,0
+Wilbur Mercer,Cognitive Computing,1,1,1
+Wilbur Mercer,Cyborg Theory,1,1,0
+Wilbur Mercer,Hybrid Identity,1,1,0
+Wilbur Mercer,Posthuman Animality,1,1,2
+Wilbur Mercer,Posthuman Subjectivity,1,1,0

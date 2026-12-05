@@ -1,0 +1,26 @@
+# Q12. Where do the novel and the criticism put their weight differently?
+# Paper section IV: "the relative closeness of these concerns as they appear in criticism" and Table 5,
+# here as shares: the percentage of novel passages and of critical segments mapped to each concept.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?conceptLabel ?novelPassages ?novelShare ?criticismSegments ?criticismShare ?difference
+WHERE {
+  { SELECT (COUNT(DISTINCT ?p) AS ?nTot) WHERE {
+      ?cm a pkd:ConceptMention ; pkd:evidence ?p . ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } }
+  { SELECT (COUNT(DISTINCT ?s) AS ?cTot) WHERE {
+      ?cm a pkd:ConceptMention ; pkd:evidence ?s . ?s pkd:inWork ?w .
+      FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } }
+  ?c a pkd:Concept ; rdfs:label ?conceptLabel ; pkd:mappable true .
+  { SELECT ?c (COUNT(DISTINCT ?p) AS ?novelPassages) WHERE {
+      ?c a pkd:Concept .
+      OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?p .
+                 ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } } GROUP BY ?c }
+  { SELECT ?c (COUNT(DISTINCT ?s) AS ?criticismSegments) WHERE {
+      ?c a pkd:Concept .
+      OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?s . ?s pkd:inWork ?w .
+                 FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } } GROUP BY ?c }
+  BIND(ROUND(1000 * ?novelPassages / ?nTot) / 10 AS ?novelShare)
+  BIND(ROUND(1000 * ?criticismSegments / ?cTot) / 10 AS ?criticismShare)
+  BIND(?novelShare - ?criticismShare AS ?difference)
+}
+ORDER BY DESC(?difference)

@@ -1,0 +1,138 @@
+event,type,chapter,start,end,participants,label
+AnimalCare_ch01_p010,AnimalCare,1,10,10,Mood_Organ|Electric_Sheep,"AnimalCare ch.1 ¶10-10: Penfield mood organ, Rick's electric sheep"
+AnimalCare_ch01_p034,AnimalCare,1,34,34,Bill_Barbour|Judy_Horse,"AnimalCare ch.1 ¶34-34: Barbour, Barbour's Percheron mare"
+AnimalCare_ch01_p039,AnimalCare,1,39,42,Rick_Deckard|Judy_Horse|Bill_Barbour,"AnimalCare ch.1 ¶39-42: Rick Deckard, Barbour's Percheron mare, Barbour"
+AnimalCare_ch01_p047,AnimalCare,1,47,47,Rick_Deckard|Electric_Sheep,"AnimalCare ch.1 ¶47-47: Rick Deckard, Rick's electric sheep"
+AnimalCare_ch01_p051,AnimalCare,1,51,51,Rick_Deckard|Electric_Sheep,"AnimalCare ch.1 ¶51-51: Rick Deckard, Rick's electric sheep"
+AnimalCare_ch01_p057,AnimalCare,1,57,59,Rick_Deckard|Electric_Sheep|Cat|Bill_Barbour|Dave_Holden,"AnimalCare ch.1 ¶57-59: Rick Deckard, Rick's electric sheep, the cat, Barbour"
+AnimalCare_ch03_p034,AnimalCare,3,34,34,Electric_Sheep,AnimalCare ch.3 ¶34-34: Rick's electric sheep
+AnimalCare_ch04_p036,AnimalCare,4,36,39,Judy_Horse|Rosen_Owl|Rachael_Rosen,"AnimalCare ch.4 ¶36-39: Barbour's Percheron mare, the Rosen owl, Rachael Rosen"
+AnimalCare_ch04_p047,AnimalCare,4,47,47,Rosen_Owl,AnimalCare ch.4 ¶47-47: the Rosen owl
+AnimalCare_ch07_p007,AnimalCare,7,7,11,Cat|John_Isidore|Milt_Borogrove,"AnimalCare ch.7 ¶7-11: the cat, J. R. Isidore, Milt Borogrove"
+AnimalCare_ch07_p026,AnimalCare,7,26,28,Cat|Hannibal_Sloat|John_Isidore,"AnimalCare ch.7 ¶26-28: the cat, Hannibal Sloat, J. R. Isidore"
+AnimalCare_ch07_p072,AnimalCare,7,72,72,John_Isidore|Milt_Borogrove|Cat,"AnimalCare ch.7 ¶72-72: J. R. Isidore, Milt Borogrove, the cat"
+AnimalCare_ch07_p077,AnimalCare,7,77,77,Cat,AnimalCare ch.7 ¶77-77: the cat
+AnimalCare_ch15_p014,AnimalCare,15,14,14,Nubian_Goat,AnimalCare ch.15 ¶14-14: the black Nubian goat
+AnimalCare_ch15_p021,AnimalCare,15,21,23,Nubian_Goat|Cat|Rick_Deckard,"AnimalCare ch.15 ¶21-23: the black Nubian goat, the cat, Rick Deckard"
+AnimalCare_ch15_p030,AnimalCare,15,30,30,Nubian_Goat,AnimalCare ch.15 ¶30-30: the black Nubian goat
+AnimalCare_ch15_p034,AnimalCare,15,34,34,Nubian_Goat,AnimalCare ch.15 ¶34-34: the black Nubian goat
+AnimalCare_ch15_p040,AnimalCare,15,40,41,Iran_Deckard|Nubian_Goat|Rick_Deckard,"AnimalCare ch.15 ¶40-41: Iran Deckard, the black Nubian goat, Rick Deckard"
+AnimalCare_ch15_p053,AnimalCare,15,53,53,Nubian_Goat|Iran_Deckard,"AnimalCare ch.15 ¶53-53: the black Nubian goat, Iran Deckard"
+AnimalCare_ch15_p061,AnimalCare,15,61,61,Rick_Deckard|Nubian_Goat|Mood_Organ,"AnimalCare ch.15 ¶61-61: Rick Deckard, the black Nubian goat, Penfield mood organ"
+AnimalCare_ch15_p072,AnimalCare,15,72,78,Nubian_Goat|Iran_Deckard|Harry_Bryant|Rick_Deckard|Empathy_Box,"AnimalCare ch.15 ¶72-78: the black Nubian goat, Iran Deckard, Harry Bryant, Rick Deckard"
+AnimalCare_ch15_p089,AnimalCare,15,89,89,Rick_Deckard|Electric_Sheep,"AnimalCare ch.15 ¶89-89: Rick Deckard, Rick's electric sheep"
+AnimalCare_ch15_p127,AnimalCare,15,127,127,Nubian_Goat,AnimalCare ch.15 ¶127-127: the black Nubian goat
+AnimalCare_ch16_p043,AnimalCare,16,43,43,Nubian_Goat,AnimalCare ch.16 ¶43-43: the black Nubian goat
+AnimalCare_ch17_p014,AnimalCare,17,14,14,Rachael_Rosen|Nubian_Goat,"AnimalCare ch.17 ¶14-14: Rachael Rosen, the black Nubian goat"
+AnimalCare_ch20_p013,AnimalCare,20,13,13,Iran_Deckard|Nubian_Goat,"AnimalCare ch.20 ¶13-13: Iran Deckard, the black Nubian goat"
+AnimalCare_ch22_p057,AnimalCare,22,57,57,Electric_Toad|Iran_Deckard,"AnimalCare ch.22 ¶57-57: the toad, Iran Deckard"
+Revelation_ch01_p010,Revelation,1,10,10,Mood_Organ|Electric_Sheep,"Revelation ch.1 ¶10-10: Penfield mood organ, Rick's electric sheep"
+Revelation_ch05_p010,Revelation,5,10,10,Rachael_Rosen,Revelation ch.5 ¶10-10: Rachael Rosen
+Revelation_ch05_p029,Revelation,5,29,29,Eldon_Rosen|Rick_Deckard|Voigt_Kampff_Test,"Revelation ch.5 ¶29-29: Eldon Rosen, Rick Deckard, Voigt-Kampff test"
+Revelation_ch09_p080,Revelation,9,80,80,Rick_Deckard|Luba_Luft,"Revelation ch.9 ¶80-80: Rick Deckard, Luba Luft"
+Revelation_ch09_p106,Revelation,9,106,106,Rick_Deckard,Revelation ch.9 ¶106-106: Rick Deckard
+Revelation_ch09_p110,Revelation,9,110,110,Officer_Crams|Rick_Deckard,"Revelation ch.9 ¶110-110: Officer Crams, Rick Deckard"
+Revelation_ch11_p026,Revelation,11,26,26,Phil_Resch|Rick_Deckard,"Revelation ch.11 ¶26-26: Phil Resch, Rick Deckard"
+Revelation_ch11_p040,Revelation,11,40,40,Rick_Deckard|Phil_Resch,"Revelation ch.11 ¶40-40: Rick Deckard, Phil Resch"
+Revelation_ch12_p017,Revelation,12,17,19,Luba_Luft|Phil_Resch|Garland,"Revelation ch.12 ¶17-19: Luba Luft, Phil Resch, Garland"
+Revelation_ch12_p041,Revelation,12,41,41,Garland,Revelation ch.12 ¶41-41: Garland
+Revelation_ch12_p053,Revelation,12,53,53,Phil_Resch,Revelation ch.12 ¶53-53: Phil Resch
+Revelation_ch12_p072,Revelation,12,72,72,Phil_Resch,Revelation ch.12 ¶72-72: Phil Resch
+Revelation_ch14_p054,Revelation,14,54,54,Mercerism|Pris_Stratton,"Revelation ch.14 ¶54-54: Mercerism, Pris Stratton"
+Revelation_ch14_p079,Revelation,14,79,79,Roy_Baty|John_Isidore,"Revelation ch.14 ¶79-79: Roy Baty, J. R. Isidore"
+Revelation_ch16_p020,Revelation,16,20,20,Nexus_6|Rachael_Rosen|Pris_Stratton,"Revelation ch.16 ¶20-20: Nexus-6 brain unit, Rachael Rosen, Pris Stratton"
+Revelation_ch18_p046,Revelation,18,46,47,Buster_Friendly|Mercerism|Al_Jarry|Wilbur_Mercer|Kipple|Irmgard_Baty,"Revelation ch.18 ¶46-47: Buster Friendly, Mercerism, Al Jarry, Wilbur Mercer"
+Revelation_ch18_p053,Revelation,18,53,53,Roy_Baty|Buster_Friendly|Mercerism|Spider,"Revelation ch.18 ¶53-53: Roy Baty, Buster Friendly, Mercerism, the spider"
+Revelation_ch20_p021,Revelation,20,21,21,Buster_Friendly|Wilbur_Mercer|Rick_Deckard,"Revelation ch.20 ¶21-21: Buster Friendly, Wilbur Mercer, Rick Deckard"
+Revelation_ch21_p042,Revelation,21,42,43,Wilbur_Mercer,Revelation ch.21 ¶42-43: Wilbur Mercer
+Fusion_ch01_p044,Fusion,1,44,44,Electric_Sheep|Wilbur_Mercer|Cat,"Fusion ch.1 ¶44-44: Rick's electric sheep, Wilbur Mercer, the cat"
+Fusion_ch02_p017,Fusion,2,17,19,Empathy_Box|Wilbur_Mercer|John_Isidore,"Fusion ch.2 ¶17-19: empathy box, Wilbur Mercer, J. R. Isidore"
+Fusion_ch02_p026,Fusion,2,26,27,John_Isidore|Wilbur_Mercer,"Fusion ch.2 ¶26-27: J. R. Isidore, Wilbur Mercer"
+Fusion_ch03_p015,Fusion,3,15,19,Rick_Deckard|Mercerism|Wilbur_Mercer|Nexus_6|Voigt_Kampff_Test|Rosen_Owl,"Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+Fusion_ch06_p031,Fusion,6,31,33,Empathy_Box|Mercerism|Wilbur_Mercer,"Fusion ch.6 ¶31-33: empathy box, Mercerism, Wilbur Mercer"
+Fusion_ch06_p044,Fusion,6,44,44,John_Isidore|Empathy_Box,"Fusion ch.6 ¶44-44: J. R. Isidore, empathy box"
+Fusion_ch07_p022,Fusion,7,22,25,Buster_Friendly|John_Isidore|Empathy_Box|Hannibal_Sloat,"Fusion ch.7 ¶22-25: Buster Friendly, J. R. Isidore, empathy box, Hannibal Sloat"
+Fusion_ch15_p054,Fusion,15,54,59,Iran_Deckard|Empathy_Box|Rick_Deckard|Wilbur_Mercer|Mercerism|Phil_Resch,"Fusion ch.15 ¶54-59: Iran Deckard, empathy box, Rick Deckard, Wilbur Mercer"
+Fusion_ch15_p072,Fusion,15,72,72,Iran_Deckard|Nubian_Goat|Harry_Bryant|Rick_Deckard|Empathy_Box,"Fusion ch.15 ¶72-72: Iran Deckard, the black Nubian goat, Harry Bryant, Rick Deckard"
+Fusion_ch15_p092,Fusion,15,92,92,Empathy_Box|Iran_Deckard|Wilbur_Mercer|Rick_Deckard,"Fusion ch.15 ¶92-92: empathy box, Iran Deckard, Wilbur Mercer, Rick Deckard"
+Fusion_ch15_p103,Fusion,15,103,103,Empathy_Box,Fusion ch.15 ¶103-103: empathy box
+Fusion_ch15_p107,Fusion,15,107,107,Iran_Deckard|Rick_Deckard|Wilbur_Mercer,"Fusion ch.15 ¶107-107: Iran Deckard, Rick Deckard, Wilbur Mercer"
+Fusion_ch16_p004,Fusion,16,4,4,Roy_Baty|Dave_Holden,"Fusion ch.16 ¶4-4: Roy Baty, Dave Holden"
+Fusion_ch18_p057,Fusion,18,57,57,Pris_Stratton|Empathy_Box|John_Isidore|Roy_Baty,"Fusion ch.18 ¶57-57: Pris Stratton, empathy box, J. R. Isidore, Roy Baty"
+Fusion_ch18_p088,Fusion,18,88,88,Roy_Baty|Empathy_Box,"Fusion ch.18 ¶88-88: Roy Baty, empathy box"
+Fusion_ch19_p001,Fusion,19,1,1,John_Isidore|Empathy_Box|Pris_Stratton,"Fusion ch.19 ¶1-1: J. R. Isidore, empathy box, Pris Stratton"
+Fusion_ch19_p018,Fusion,19,18,18,Rick_Deckard|Wilbur_Mercer|John_Isidore,"Fusion ch.19 ¶18-18: Rick Deckard, Wilbur Mercer, J. R. Isidore"
+Fusion_ch21_p019,Fusion,21,19,19,Empathy_Box,Fusion ch.21 ¶19-19: empathy box
+Fusion_ch21_p035,Fusion,21,35,35,Wilbur_Mercer,Fusion ch.21 ¶35-35: Wilbur Mercer
+Fusion_ch21_p039,Fusion,21,39,41,Wilbur_Mercer|Nubian_Goat|Rachael_Rosen|Rick_Deckard|Empathy_Box,"Fusion ch.21 ¶39-41: Wilbur Mercer, the black Nubian goat, Rachael Rosen, Rick Deckard"
+EmpathyTest_ch02_p018,EmpathyTest,2,18,18,Wilbur_Mercer|John_Isidore|Empathy_Box,"EmpathyTest ch.2 ¶18-18: Wilbur Mercer, J. R. Isidore, empathy box"
+EmpathyTest_ch03_p010,EmpathyTest,3,10,10,Nexus_6|Voigt_Kampff_Test,"EmpathyTest ch.3 ¶10-10: Nexus-6 brain unit, Voigt-Kampff test"
+EmpathyTest_ch03_p015,EmpathyTest,3,15,15,Nexus_6|Rick_Deckard|Voigt_Kampff_Test|Mercerism,"EmpathyTest ch.3 ¶15-15: Nexus-6 brain unit, Rick Deckard, Voigt-Kampff test, Mercerism"
+EmpathyTest_ch04_p007,EmpathyTest,4,7,8,Voigt_Kampff_Test|Harry_Bryant|Dave_Holden|Nexus_6|Rick_Deckard,"EmpathyTest ch.4 ¶7-8: Voigt-Kampff test, Harry Bryant, Dave Holden, Nexus-6 brain unit"
+EmpathyTest_ch04_p012,EmpathyTest,4,12,16,Voigt_Kampff_Test|Rick_Deckard|Dave_Holden|Harry_Bryant|Max_Polokov,"EmpathyTest ch.4 ¶12-16: Voigt-Kampff test, Rick Deckard, Dave Holden, Harry Bryant"
+EmpathyTest_ch04_p020,EmpathyTest,4,20,20,Harry_Bryant|Voigt_Kampff_Test|Rick_Deckard,"EmpathyTest ch.4 ¶20-20: Harry Bryant, Voigt-Kampff test, Rick Deckard"
+EmpathyTest_ch04_p055,EmpathyTest,4,55,55,Voigt_Kampff_Test,EmpathyTest ch.4 ¶55-55: Voigt-Kampff test
+EmpathyTest_ch04_p059,EmpathyTest,4,59,62,Rick_Deckard|Voigt_Kampff_Test|Rosen_Association|Eldon_Rosen,"EmpathyTest ch.4 ¶59-62: Rick Deckard, Voigt-Kampff test, Rosen Association, Eldon Rosen"
+EmpathyTest_ch04_p067,EmpathyTest,4,67,67,Rachael_Rosen,EmpathyTest ch.4 ¶67-67: Rachael Rosen
+EmpathyTest_ch05_p002,EmpathyTest,5,2,5,Voigt_Kampff_Test|Rick_Deckard|Rachael_Rosen,"EmpathyTest ch.5 ¶2-5: Voigt-Kampff test, Rick Deckard, Rachael Rosen"
+EmpathyTest_ch05_p010,EmpathyTest,5,10,10,Rachael_Rosen,EmpathyTest ch.5 ¶10-10: Rachael Rosen
+EmpathyTest_ch05_p029,EmpathyTest,5,29,29,Eldon_Rosen|Rick_Deckard|Voigt_Kampff_Test,"EmpathyTest ch.5 ¶29-29: Eldon Rosen, Rick Deckard, Voigt-Kampff test"
+EmpathyTest_ch05_p033,EmpathyTest,5,33,36,Rachael_Rosen|Voigt_Kampff_Test|Rick_Deckard|Eldon_Rosen,"EmpathyTest ch.5 ¶33-36: Rachael Rosen, Voigt-Kampff test, Rick Deckard, Eldon Rosen"
+EmpathyTest_ch05_p045,EmpathyTest,5,45,45,Eldon_Rosen|Nexus_6|Voigt_Kampff_Test|Rick_Deckard,"EmpathyTest ch.5 ¶45-45: Eldon Rosen, Nexus-6 brain unit, Voigt-Kampff test, Rick Deckard"
+EmpathyTest_ch05_p049,EmpathyTest,5,49,49,Harry_Bryant|Eldon_Rosen|Rick_Deckard|Nexus_6|Rosen_Association,"EmpathyTest ch.5 ¶49-49: Harry Bryant, Eldon Rosen, Rick Deckard, Nexus-6 brain unit"
+EmpathyTest_ch05_p059,EmpathyTest,5,59,61,Rachael_Rosen|Voigt_Kampff_Test|Nexus_6,"EmpathyTest ch.5 ¶59-61: Rachael Rosen, Voigt-Kampff test, Nexus-6 brain unit"
+EmpathyTest_ch05_p069,EmpathyTest,5,69,69,Rachael_Rosen|Rosen_Owl|Voigt_Kampff_Test,"EmpathyTest ch.5 ¶69-69: Rachael Rosen, the Rosen owl, Voigt-Kampff test"
+EmpathyTest_ch05_p073,EmpathyTest,5,73,73,Rachael_Rosen|Rick_Deckard|Voigt_Kampff_Test|Rosen_Owl,"EmpathyTest ch.5 ¶73-73: Rachael Rosen, Rick Deckard, Voigt-Kampff test, the Rosen owl"
+EmpathyTest_ch05_p077,EmpathyTest,5,77,79,Rachael_Rosen|Rick_Deckard|Voigt_Kampff_Test,"EmpathyTest ch.5 ¶77-79: Rachael Rosen, Rick Deckard, Voigt-Kampff test"
+EmpathyTest_ch05_p085,EmpathyTest,5,85,85,Eldon_Rosen,EmpathyTest ch.5 ¶85-85: Eldon Rosen
+EmpathyTest_ch05_p093,EmpathyTest,5,93,93,Nexus_6|Rachael_Rosen|Voigt_Kampff_Test|Rosen_Association,"EmpathyTest ch.5 ¶93-93: Nexus-6 brain unit, Rachael Rosen, Voigt-Kampff test, Rosen Association"
+EmpathyTest_ch08_p005,EmpathyTest,8,5,5,Max_Polokov|Dave_Holden|Voigt_Kampff_Test|Rick_Deckard,"EmpathyTest ch.8 ¶5-5: Max Polokov, Dave Holden, Voigt-Kampff test, Rick Deckard"
+EmpathyTest_ch08_p027,EmpathyTest,8,27,27,Max_Polokov,EmpathyTest ch.8 ¶27-27: Max Polokov
+EmpathyTest_ch08_p036,EmpathyTest,8,36,36,Rick_Deckard|Voigt_Kampff_Test,"EmpathyTest ch.8 ¶36-36: Rick Deckard, Voigt-Kampff test"
+EmpathyTest_ch09_p015,EmpathyTest,9,15,15,Rick_Deckard|Dave_Holden|Luba_Luft,"EmpathyTest ch.9 ¶15-15: Rick Deckard, Dave Holden, Luba Luft"
+EmpathyTest_ch09_p024,EmpathyTest,9,24,24,Voigt_Kampff_Test,EmpathyTest ch.9 ¶24-24: Voigt-Kampff test
+EmpathyTest_ch09_p033,EmpathyTest,9,33,38,Rick_Deckard|Luba_Luft|Voigt_Kampff_Test,"EmpathyTest ch.9 ¶33-38: Rick Deckard, Luba Luft, Voigt-Kampff test"
+EmpathyTest_ch09_p093,EmpathyTest,9,93,93,Rick_Deckard|Luba_Luft,"EmpathyTest ch.9 ¶93-93: Rick Deckard, Luba Luft"
+EmpathyTest_ch10_p008,EmpathyTest,10,8,13,Officer_Crams|Rick_Deckard|Voigt_Kampff_Test|Luba_Luft|Phil_Resch,"EmpathyTest ch.10 ¶8-13: Officer Crams, Rick Deckard, Voigt-Kampff test, Luba Luft"
+EmpathyTest_ch10_p021,EmpathyTest,10,21,21,Rick_Deckard|Voigt_Kampff_Test|Garland,"EmpathyTest ch.10 ¶21-21: Rick Deckard, Voigt-Kampff test, Garland"
+EmpathyTest_ch10_p033,EmpathyTest,10,33,33,Garland|Luba_Luft|Max_Polokov|Phil_Resch,"EmpathyTest ch.10 ¶33-33: Garland, Luba Luft, Max Polokov, Phil Resch"
+EmpathyTest_ch10_p042,EmpathyTest,10,42,42,Voigt_Kampff_Test,EmpathyTest ch.10 ¶42-42: Voigt-Kampff test
+EmpathyTest_ch10_p049,EmpathyTest,10,49,52,Garland|Phil_Resch|Max_Polokov|Rick_Deckard|Voigt_Kampff_Test|Boneli_Test,"EmpathyTest ch.10 ¶49-52: Garland, Phil Resch, Max Polokov, Rick Deckard"
+EmpathyTest_ch11_p004,EmpathyTest,11,4,6,Phil_Resch|Boneli_Test|Rick_Deckard|Max_Polokov,"EmpathyTest ch.11 ¶4-6: Phil Resch, Boneli Reflex-Arc test, Rick Deckard, Max Polokov"
+EmpathyTest_ch11_p016,EmpathyTest,11,16,16,Garland|Phil_Resch|Boneli_Test|Rick_Deckard|Max_Polokov|Officer_Crams,"EmpathyTest ch.11 ¶16-16: Garland, Phil Resch, Boneli Reflex-Arc test, Rick Deckard"
+EmpathyTest_ch11_p046,EmpathyTest,11,46,46,Phil_Resch|Rick_Deckard|Luba_Luft|Boneli_Test,"EmpathyTest ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+EmpathyTest_ch12_p031,EmpathyTest,12,31,31,Rick_Deckard|Phil_Resch|Boneli_Test,"EmpathyTest ch.12 ¶31-31: Rick Deckard, Phil Resch, Boneli Reflex-Arc test"
+EmpathyTest_ch12_p040,EmpathyTest,12,40,40,Rick_Deckard|Boneli_Test|Voigt_Kampff_Test|Luba_Luft|Garland,"EmpathyTest ch.12 ¶40-40: Rick Deckard, Boneli Reflex-Arc test, Voigt-Kampff test, Luba Luft"
+EmpathyTest_ch12_p051,EmpathyTest,12,51,51,Boneli_Test|Garland,"EmpathyTest ch.12 ¶51-51: Boneli Reflex-Arc test, Garland"
+EmpathyTest_ch12_p056,EmpathyTest,12,56,63,Rick_Deckard|Phil_Resch|Luba_Luft|Garland|Boneli_Test,"EmpathyTest ch.12 ¶56-63: Rick Deckard, Phil Resch, Luba Luft, Garland"
+EmpathyTest_ch12_p070,EmpathyTest,12,70,70,Phil_Resch|Boneli_Test,"EmpathyTest ch.12 ¶70-70: Phil Resch, Boneli Reflex-Arc test"
+EmpathyTest_ch12_p082,EmpathyTest,12,82,82,Rick_Deckard,EmpathyTest ch.12 ¶82-82: Rick Deckard
+EmpathyTest_ch12_p092,EmpathyTest,12,92,92,Nexus_6|Rick_Deckard,"EmpathyTest ch.12 ¶92-92: Nexus-6 brain unit, Rick Deckard"
+EmpathyTest_ch14_p073,EmpathyTest,14,73,73,John_Isidore,EmpathyTest ch.14 ¶73-73: J. R. Isidore
+EmpathyTest_ch15_p135,EmpathyTest,15,135,135,Voigt_Kampff_Test,EmpathyTest ch.15 ¶135-135: Voigt-Kampff test
+EmpathyTest_ch16_p033,EmpathyTest,16,33,35,Nexus_6|Voigt_Kampff_Test|Boneli_Test,"EmpathyTest ch.16 ¶33-35: Nexus-6 brain unit, Voigt-Kampff test, Boneli Reflex-Arc test"
+EmpathyTest_ch16_p060,EmpathyTest,16,60,60,Rachael_Rosen|Voigt_Kampff_Test,"EmpathyTest ch.16 ¶60-60: Rachael Rosen, Voigt-Kampff test"
+EmpathyTest_ch19_p037,EmpathyTest,19,37,37,Rick_Deckard|Roy_Baty|Voigt_Kampff_Test,"EmpathyTest ch.19 ¶37-37: Rick Deckard, Roy Baty, Voigt-Kampff test"
+Retirement_ch04_p012,Retirement,4,12,12,Rick_Deckard|Dave_Holden|Harry_Bryant|Max_Polokov|Voigt_Kampff_Test,"Retirement ch.4 ¶12-12: Rick Deckard, Dave Holden, Harry Bryant, Max Polokov"
+Retirement_ch05_p034,Retirement,5,34,36,Rachael_Rosen|Voigt_Kampff_Test,"Retirement ch.5 ¶34-36: Rachael Rosen, Voigt-Kampff test"
+Retirement_ch05_p067,Retirement,5,67,67,Rachael_Rosen|Nexus_6,"Retirement ch.5 ¶67-67: Rachael Rosen, Nexus-6 brain unit"
+Retirement_ch05_p089,Retirement,5,89,89,Eldon_Rosen|Rosen_Association|Rick_Deckard|Rachael_Rosen|Rosen_Owl,"Retirement ch.5 ¶89-89: Eldon Rosen, Rosen Association, Rick Deckard, Rachael Rosen"
+Retirement_ch08_p009,Retirement,8,9,9,Rick_Deckard|Dave_Holden|Max_Polokov,"Retirement ch.8 ¶9-9: Rick Deckard, Dave Holden, Max Polokov"
+Retirement_ch08_p016,Retirement,8,16,16,Max_Polokov|Harry_Bryant,"Retirement ch.8 ¶16-16: Max Polokov, Harry Bryant"
+Retirement_ch08_p032,Retirement,8,32,32,Max_Polokov|Luba_Luft,"Retirement ch.8 ¶32-32: Max Polokov, Luba Luft"
+Retirement_ch09_p099,Retirement,9,99,99,Rick_Deckard|Officer_Crams,"Retirement ch.9 ¶99-99: Rick Deckard, Officer Crams"
+Retirement_ch10_p033,Retirement,10,33,34,Garland|Max_Polokov|Phil_Resch|Luba_Luft|Rick_Deckard,"Retirement ch.10 ¶33-34: Garland, Max Polokov, Phil Resch, Luba Luft"
+Retirement_ch11_p011,Retirement,11,11,11,Garland|Rick_Deckard|Phil_Resch,"Retirement ch.11 ¶11-11: Garland, Rick Deckard, Phil Resch"
+Retirement_ch11_p016,Retirement,11,16,16,Garland|Phil_Resch|Boneli_Test|Rick_Deckard|Max_Polokov|Officer_Crams,"Retirement ch.11 ¶16-16: Garland, Phil Resch, Boneli Reflex-Arc test, Rick Deckard"
+Retirement_ch11_p046,Retirement,11,46,46,Phil_Resch|Rick_Deckard|Luba_Luft|Boneli_Test,"Retirement ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+Retirement_ch12_p032,Retirement,12,32,32,Phil_Resch|Rick_Deckard|Luba_Luft,"Retirement ch.12 ¶32-32: Phil Resch, Rick Deckard, Luba Luft"
+Retirement_ch12_p043,Retirement,12,43,43,Phil_Resch|Luba_Luft|Nubian_Goat,"Retirement ch.12 ¶43-43: Phil Resch, Luba Luft, the black Nubian goat"
+Retirement_ch14_p014,Retirement,14,14,14,Roy_Baty|Dave_Holden|Irmgard_Baty|Max_Polokov|Luba_Luft|Garland,"Retirement ch.14 ¶14-14: Roy Baty, Dave Holden, Irmgard Baty, Max Polokov"
+Retirement_ch15_p130,Retirement,15,130,130,Rachael_Rosen|Nexus_6,"Retirement ch.15 ¶130-130: Rachael Rosen, Nexus-6 brain unit"
+Retirement_ch15_p139,Retirement,15,139,139,Rachael_Rosen,Retirement ch.15 ¶139-139: Rachael Rosen
+Retirement_ch16_p044,Retirement,16,44,44,Rachael_Rosen|Max_Polokov|Garland|Roy_Baty,"Retirement ch.16 ¶44-44: Rachael Rosen, Max Polokov, Garland, Roy Baty"
+Retirement_ch16_p059,Retirement,16,59,59,Roy_Baty,Retirement ch.16 ¶59-59: Roy Baty
+Retirement_ch16_p064,Retirement,16,64,65,Rachael_Rosen|Pris_Stratton,"Retirement ch.16 ¶64-65: Rachael Rosen, Pris Stratton"
+Retirement_ch17_p003,Retirement,17,3,3,Rachael_Rosen,Retirement ch.17 ¶3-3: Rachael Rosen
+Retirement_ch17_p033,Retirement,17,33,33,Dave_Holden|Roy_Baty|Irmgard_Baty|Pris_Stratton|Rachael_Rosen,"Retirement ch.17 ¶33-33: Dave Holden, Roy Baty, Irmgard Baty, Pris Stratton"
+Retirement_ch21_p039,Retirement,21,39,39,Nubian_Goat|Rachael_Rosen|Wilbur_Mercer,"Retirement ch.21 ¶39-39: the black Nubian goat, Rachael Rosen, Wilbur Mercer"

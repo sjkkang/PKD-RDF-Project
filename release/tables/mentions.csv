@@ -1,0 +1,275 @@
+mention_id,chapter,passage,subject,class,predicate,concept,similarity,rank,cue,posthuman_score,status,anchor_sentence,attribution
+ch01-p016/Mood_Organ/Affective_Turn,1,ch01-p016,Mood_Organ,Technology,appearsInContextOf,Affective_Turn,0.3501,1,,0.4493,machine,6,adjacent sentence
+ch01-p016/Iran_Deckard/Posthuman_Subjectivity,1,ch01-p016,Iran_Deckard,Human,appearsInContextOf,Posthuman_Subjectivity,0.3008,2,,0.4493,machine,2,adjacent sentence
+ch01-p016/Mood_Organ/Posthuman_Subjectivity,1,ch01-p016,Mood_Organ,Technology,appearsInContextOf,Posthuman_Subjectivity,0.3008,2,,0.4493,machine,2,adjacent sentence
+ch01-p017/Rick_Deckard/Affective_Turn,1,ch01-p017,Rick_Deckard,Human,appearsInContextOf,Affective_Turn,0.305,1,,0.2778,machine,2,adjacent sentence
+ch01-p017/Rick_Deckard/Posthuman_Subjectivity,1,ch01-p017,Rick_Deckard,Human,appearsInContextOf,Posthuman_Subjectivity,0.284,2,,0.2778,machine,2,adjacent sentence
+ch01-p028/Electric_Sheep/Posthuman_Animality,1,ch01-p028,Electric_Sheep,ElectricAnimal,symbolizes,Posthuman_Animality,0.2709,1,,0.26,machine,1,anchor sentence
+ch01-p029/Electric_Sheep/Animal_Ethics,1,ch01-p029,Electric_Sheep,ElectricAnimal,symbolizes,Animal_Ethics,0.3004,1,,0.3484,machine,1,anchor sentence
+ch01-p029/Electric_Sheep/Posthuman_Animality,1,ch01-p029,Electric_Sheep,ElectricAnimal,symbolizes,Posthuman_Animality,0.3279,2,,0.3484,machine,1,anchor sentence
+ch01-p035/Rick_Deckard/Animal_Ethics,1,ch01-p035,Rick_Deckard,Human,appearsInContextOf,Animal_Ethics,0.2618,1,,0.4196,machine,3,adjacent sentence
+ch01-p038/Bill_Barbour/Embodied_Hybridity,1,ch01-p038,Bill_Barbour,Human,appearsInContextOf,Embodied_Hybridity,0.3078,1,,0.2449,machine,2,adjacent sentence
+ch01-p044/Electric_Sheep/Animal_Ethics,1,ch01-p044,Electric_Sheep,ElectricAnimal,symbolizes,Animal_Ethics,0.2684,1,,0.3513,machine,2,adjacent sentence
+ch01-p044/Wilbur_Mercer/Animal_Ethics,1,ch01-p044,Wilbur_Mercer,Figure,appearsInContextOf,Animal_Ethics,0.2684,1,,0.3513,machine,2,adjacent sentence
+ch01-p044/Electric_Sheep/Posthuman_Animality,1,ch01-p044,Electric_Sheep,ElectricAnimal,symbolizes,Posthuman_Animality,0.2901,2,,0.3513,machine,2,adjacent sentence
+ch01-p044/Wilbur_Mercer/Posthuman_Animality,1,ch01-p044,Wilbur_Mercer,Figure,appearsInContextOf,Posthuman_Animality,0.2901,2,,0.3513,machine,2,adjacent sentence
+ch01-p051/Rick_Deckard/Animal_Ethics,1,ch01-p051,Rick_Deckard,Human,appearsInContextOf,Animal_Ethics,0.2564,1,,0.2514,machine,5,"pronoun, last named before anchor"
+ch01-p051/Rick_Deckard/Posthuman_Animality,1,ch01-p051,Rick_Deckard,Human,appearsInContextOf,Posthuman_Animality,0.2667,2,,0.2514,machine,5,"pronoun, last named before anchor"
+ch01-p057/Rick_Deckard/Posthuman_Animality,1,ch01-p057,Rick_Deckard,Human,appearsInContextOf,Posthuman_Animality,0.2575,1,,0.2498,machine,2,adjacent sentence
+ch01-p057/Rick_Deckard/EcoEthics,1,ch01-p057,Rick_Deckard,Human,appearsInContextOf,EcoEthics,0.2556,2,,0.2498,machine,1,anchor sentence
+ch02-p004/Earth/Hybrid_Identity,2,ch02-p004,Earth,Place,contextualizes,Hybrid_Identity,0.3518,1,,0.695,machine,4,only entity in paragraph
+ch02-p004/Earth/Animal_Ethics,2,ch02-p004,Earth,Place,contextualizes,Animal_Ethics,0.3465,2,,0.695,machine,1,adjacent sentence
+ch02-p007/Earth/Cyborg_Theory,2,ch02-p007,Earth,Place,contextualizes,Cyborg_Theory,0.3785,1,,0.5205,machine,2,anchor sentence
+ch02-p007/Earth/Feminist_Posthumanism,2,ch02-p007,Earth,Place,contextualizes,Feminist_Posthumanism,0.3155,2,,0.5205,machine,2,anchor sentence
+ch02-p011/Hannibal_Sloat/Posthuman_Animality,2,ch02-p011,Hannibal_Sloat,Human,appearsInContextOf,Posthuman_Animality,0.3133,1,,0.6282,machine,6,anchor sentence
+ch02-p014/John_Isidore/EcoEthics,2,ch02-p014,John_Isidore,Human,appearsInContextOf,EcoEthics,0.2958,1,,0.3785,machine,10,only entity in paragraph
+ch02-p014/John_Isidore/Embodied_Hybridity,2,ch02-p014,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.2735,2,,0.3785,machine,6,"pronoun, last named before anchor"
+ch02-p015/John_Isidore/EcoEthics,2,ch02-p015,John_Isidore,Human,questions,EcoEthics,0.3663,1,question,0.4941,machine,3,anchor sentence
+ch02-p015/Earth/Embodied_Hybridity,2,ch02-p015,Earth,Place,contextualizes,Embodied_Hybridity,0.3403,2,,0.4941,machine,2,adjacent sentence
+ch02-p015/John_Isidore/Embodied_Hybridity,2,ch02-p015,John_Isidore,Human,questions,Embodied_Hybridity,0.3403,2,question,0.4941,machine,2,adjacent sentence
+ch02-p017/Empathy_Box/EcoEthics,2,ch02-p017,Empathy_Box,Technology,appearsInContextOf,EcoEthics,0.3063,1,,0.2781,machine,4,only entity in paragraph
+ch02-p017/Empathy_Box/Embodied_Hybridity,2,ch02-p017,Empathy_Box,Technology,appearsInContextOf,Embodied_Hybridity,0.2637,2,,0.2781,machine,7,anchor sentence
+ch02-p018/Earth/EcoEthics,2,ch02-p018,Earth,Place,contextualizes,EcoEthics,0.2691,2,,0.3645,machine,9,anchor sentence
+ch02-p018/Empathy_Box/EcoEthics,2,ch02-p018,Empathy_Box,Technology,appearsInContextOf,EcoEthics,0.2691,2,,0.3645,machine,9,anchor sentence
+ch02-p018/John_Isidore/EcoEthics,2,ch02-p018,John_Isidore,Human,appearsInContextOf,EcoEthics,0.2691,2,,0.3645,machine,9,"pronoun, last named before anchor"
+ch02-p019/Earth/Cognitive_Computing,2,ch02-p019,Earth,Place,contextualizes,Cognitive_Computing,0.343,1,,0.477,machine,3,adjacent sentence
+ch02-p019/Wilbur_Mercer/Cognitive_Computing,2,ch02-p019,Wilbur_Mercer,Figure,appearsInContextOf,Cognitive_Computing,0.343,1,,0.477,machine,3,"pronoun, last named before anchor"
+ch02-p019/Earth/EcoEthics,2,ch02-p019,Earth,Place,contextualizes,EcoEthics,0.3401,2,,0.477,machine,3,adjacent sentence
+ch02-p019/Wilbur_Mercer/EcoEthics,2,ch02-p019,Wilbur_Mercer,Figure,appearsInContextOf,EcoEthics,0.3401,2,,0.477,machine,3,"pronoun, last named before anchor"
+ch02-p024/Electric_Toad/Animal_Ethics,2,ch02-p024,Electric_Toad,ElectricAnimal,symbolizes,Animal_Ethics,0.3665,1,,0.5708,machine,5,anchor sentence
+ch02-p024/Electric_Toad/Posthuman_Animality,2,ch02-p024,Electric_Toad,ElectricAnimal,symbolizes,Posthuman_Animality,0.3472,2,,0.5708,machine,5,anchor sentence
+ch03-p014/Miss_Marsten/Cognitive_Computing,3,ch03-p014,Miss_Marsten,Human,appearsInContextOf,Cognitive_Computing,0.4019,1,,0.5262,machine,2,adjacent sentence
+ch03-p014/Nexus_6/Cognitive_Computing,3,ch03-p014,Nexus_6,Technology,appearsInContextOf,Cognitive_Computing,0.4019,1,,0.5262,machine,2,adjacent sentence
+ch03-p014/Miss_Marsten/Cyborg_Theory,3,ch03-p014,Miss_Marsten,Human,appearsInContextOf,Cyborg_Theory,0.2832,2,,0.5262,machine,2,adjacent sentence
+ch03-p014/Nexus_6/Cyborg_Theory,3,ch03-p014,Nexus_6,Technology,appearsInContextOf,Cyborg_Theory,0.2832,2,,0.5262,machine,2,adjacent sentence
+ch03-p015/Voigt_Kampff_Test/Networked_Affect,3,ch03-p015,Voigt_Kampff_Test,Technology,appearsInContextOf,Networked_Affect,0.3272,1,,0.5178,machine,5,anchor sentence
+ch03-p015/Mercerism/Networked_Affect,3,ch03-p015,Mercerism,Technology,appearsInContextOf,Networked_Affect,0.3272,1,,0.5178,machine,5,adjacent sentence
+ch03-p015/Nexus_6/Cognitive_Computing,3,ch03-p015,Nexus_6,Technology,appearsInContextOf,Cognitive_Computing,0.315,2,,0.5178,machine,2,adjacent sentence
+ch03-p015/Rick_Deckard/Cognitive_Computing,3,ch03-p015,Rick_Deckard,Human,appearsInContextOf,Cognitive_Computing,0.315,2,,0.5178,machine,2,adjacent sentence
+ch03-p016/Spider/Animal_Ethics,3,ch03-p016,Spider,RealAnimal,symbolizes,Animal_Ethics,0.3673,1,,0.3472,machine,2,adjacent sentence
+ch03-p016/Spider/EcoEthics,3,ch03-p016,Spider,RealAnimal,symbolizes,EcoEthics,0.3609,2,,0.3472,machine,2,adjacent sentence
+ch03-p017/Rosen_Owl/Posthuman_Animality,3,ch03-p017,Rosen_Owl,ElectricAnimal,symbolizes,Posthuman_Animality,0.4036,1,,0.3818,machine,7,anchor sentence
+ch03-p017/Rosen_Owl/Embodied_Hybridity,3,ch03-p017,Rosen_Owl,ElectricAnimal,symbolizes,Embodied_Hybridity,0.4154,2,,0.3818,machine,7,anchor sentence
+ch03-p019/Mercerism/EcoEthics,3,ch03-p019,Mercerism,Technology,appearsInContextOf,EcoEthics,0.3283,1,,0.4984,machine,8,adjacent sentence
+ch03-p019/Rick_Deckard/EcoEthics,3,ch03-p019,Rick_Deckard,Human,appearsInContextOf,EcoEthics,0.3283,1,,0.4984,machine,8,anchor sentence
+ch03-p019/Mercerism/Networked_Affect,3,ch03-p019,Mercerism,Technology,appearsInContextOf,Networked_Affect,0.2626,2,,0.4984,machine,6,adjacent sentence
+ch03-p020/Nexus_6/Posthuman_Animality,3,ch03-p020,Nexus_6,Technology,appearsInContextOf,Posthuman_Animality,0.2729,1,,0.1909,machine,1,adjacent sentence
+ch03-p020/Nexus_6/Embodied_Hybridity,3,ch03-p020,Nexus_6,Technology,appearsInContextOf,Embodied_Hybridity,0.2702,2,,0.1909,machine,1,adjacent sentence
+ch03-p023/Rick_Deckard/Posthuman_Animality,3,ch03-p023,Rick_Deckard,Human,appearsInContextOf,Posthuman_Animality,0.2584,1,,0.1303,machine,2,adjacent sentence
+ch03-p038/Dave_Holden/Affective_Turn,3,ch03-p038,Dave_Holden,Human,appearsInContextOf,Affective_Turn,0.2663,1,,0.2194,machine,1,adjacent sentence
+ch04-p016/Voigt_Kampff_Test/Networked_Affect,4,ch04-p016,Voigt_Kampff_Test,Technology,appearsInContextOf,Networked_Affect,0.4313,1,,0.4977,machine,6,adjacent sentence
+ch04-p016/Voigt_Kampff_Test/Affective_Turn,4,ch04-p016,Voigt_Kampff_Test,Technology,appearsInContextOf,Affective_Turn,0.3772,2,,0.4977,machine,6,adjacent sentence
+ch04-p020/Harry_Bryant/Embodied_Hybridity,4,ch04-p020,Harry_Bryant,Human,appearsInContextOf,Embodied_Hybridity,0.3026,1,,0.4413,machine,2,adjacent sentence
+ch04-p020/Voigt_Kampff_Test/Embodied_Hybridity,4,ch04-p020,Voigt_Kampff_Test,Technology,appearsInContextOf,Embodied_Hybridity,0.3026,1,,0.4413,machine,2,adjacent sentence
+ch04-p020/Harry_Bryant/Cyborg_Theory,4,ch04-p020,Harry_Bryant,Human,appearsInContextOf,Cyborg_Theory,0.263,2,,0.4413,machine,2,adjacent sentence
+ch04-p020/Voigt_Kampff_Test/Cyborg_Theory,4,ch04-p020,Voigt_Kampff_Test,Technology,appearsInContextOf,Cyborg_Theory,0.263,2,,0.4413,machine,2,adjacent sentence
+ch04-p023/Harry_Bryant/Cyborg_Theory,4,ch04-p023,Harry_Bryant,Human,appearsInContextOf,Cyborg_Theory,0.2722,1,,0.5175,machine,7,adjacent sentence
+ch04-p030/Rick_Deckard/Cyborg_Theory,4,ch04-p030,Rick_Deckard,Human,appearsInContextOf,Cyborg_Theory,0.3906,1,,0.6081,machine,1,anchor sentence
+ch04-p030/Rick_Deckard/Cybernetic_Enhancement,4,ch04-p030,Rick_Deckard,Human,appearsInContextOf,Cybernetic_Enhancement,0.2802,2,,0.6081,machine,1,anchor sentence
+ch04-p039/Rachael_Rosen/Animal_Ethics,4,ch04-p039,Rachael_Rosen,Android,appearsInContextOf,Animal_Ethics,0.3366,1,,0.4376,machine,4,"pronoun, last named before anchor"
+ch04-p039/Rachael_Rosen/Posthuman_Animality,4,ch04-p039,Rachael_Rosen,Android,appearsInContextOf,Posthuman_Animality,0.3076,2,,0.4376,machine,4,"pronoun, last named before anchor"
+ch04-p044/Rosen_Owl/Animal_Ethics,4,ch04-p044,Rosen_Owl,ElectricAnimal,symbolizes,Animal_Ethics,0.3073,1,,0.287,machine,2,adjacent sentence
+ch04-p044/Rosen_Owl/Posthuman_Animality,4,ch04-p044,Rosen_Owl,ElectricAnimal,symbolizes,Posthuman_Animality,0.2959,2,,0.287,machine,2,adjacent sentence
+ch04-p045/Electric_Sheep/Animal_Ethics,4,ch04-p045,Electric_Sheep,ElectricAnimal,symbolizes,Animal_Ethics,0.3918,1,,0.4909,machine,1,anchor sentence
+ch04-p045/Electric_Sheep/Cyborg_Theory,4,ch04-p045,Electric_Sheep,ElectricAnimal,symbolizes,Cyborg_Theory,0.4082,2,,0.4909,machine,6,only entity in paragraph
+ch04-p047/Rosen_Owl/Animal_Ethics,4,ch04-p047,Rosen_Owl,ElectricAnimal,symbolizes,Animal_Ethics,0.3673,1,,0.2039,machine,4,only entity in paragraph
+ch04-p047/Rosen_Owl/Posthuman_Animality,4,ch04-p047,Rosen_Owl,ElectricAnimal,symbolizes,Posthuman_Animality,0.2695,2,,0.2039,machine,4,only entity in paragraph
+ch04-p063/Rachael_Rosen/Relational_Ontology,4,ch04-p063,Rachael_Rosen,Android,appearsInContextOf,Relational_Ontology,0.2943,1,,0.2788,machine,2,adjacent sentence
+ch04-p063/Rachael_Rosen/Feminist_Ethics,4,ch04-p063,Rachael_Rosen,Android,appearsInContextOf,Feminist_Ethics,0.2972,2,,0.2788,machine,2,adjacent sentence
+ch04-p064/Rick_Deckard/Affective_Turn,4,ch04-p064,Rick_Deckard,Human,appearsInContextOf,Affective_Turn,0.2704,1,,0.2816,machine,2,adjacent sentence
+ch05-p002/Voigt_Kampff_Test/Affective_Turn,5,ch05-p002,Voigt_Kampff_Test,Technology,appearsInContextOf,Affective_Turn,0.2625,1,,0.4136,machine,2,adjacent sentence
+ch05-p002/Rick_Deckard/Affective_Turn,5,ch05-p002,Rick_Deckard,Human,appearsInContextOf,Affective_Turn,0.2625,1,,0.4136,machine,2,adjacent sentence
+ch05-p005/Rick_Deckard/Embodied_Hybridity,5,ch05-p005,Rick_Deckard,Human,questions,Embodied_Hybridity,0.2528,1,question,0.226,machine,2,adjacent sentence
+ch05-p005/Voigt_Kampff_Test/Embodied_Hybridity,5,ch05-p005,Voigt_Kampff_Test,Technology,appearsInContextOf,Embodied_Hybridity,0.2528,1,,0.226,machine,2,adjacent sentence
+ch05-p020/Rick_Deckard/Feminist_Ethics,5,ch05-p020,Rick_Deckard,Human,appearsInContextOf,Feminist_Ethics,0.2678,1,,0.1915,machine,3,adjacent sentence
+ch05-p039/Eldon_Rosen/Cyborg_Theory,5,ch05-p039,Eldon_Rosen,Human,appearsInContextOf,Cyborg_Theory,0.3091,1,,0.3419,machine,1,sole sentence
+ch05-p044/Rick_Deckard/Cyborg_Theory,5,ch05-p044,Rick_Deckard,Human,appearsInContextOf,Cyborg_Theory,0.4146,1,,0.6181,machine,3,only entity in paragraph
+ch05-p044/Rick_Deckard/Transhumanism,5,ch05-p044,Rick_Deckard,Human,appearsInContextOf,Transhumanism,0.3,2,,0.6181,machine,3,only entity in paragraph
+ch05-p050/Rachael_Rosen/Animal_Ethics,5,ch05-p050,Rachael_Rosen,Android,appearsInContextOf,Animal_Ethics,0.2609,1,,0.2341,machine,1,sole sentence
+ch05-p050/Rick_Deckard/Animal_Ethics,5,ch05-p050,Rick_Deckard,Human,appearsInContextOf,Animal_Ethics,0.2609,1,,0.2341,machine,1,sole sentence
+ch05-p050/Rosen_Owl/Animal_Ethics,5,ch05-p050,Rosen_Owl,ElectricAnimal,symbolizes,Animal_Ethics,0.2609,1,,0.2341,machine,1,sole sentence
+ch05-p050/Rachael_Rosen/Embodied_Hybridity,5,ch05-p050,Rachael_Rosen,Android,appearsInContextOf,Embodied_Hybridity,0.2882,2,,0.2341,machine,1,sole sentence
+ch05-p050/Rick_Deckard/Embodied_Hybridity,5,ch05-p050,Rick_Deckard,Human,appearsInContextOf,Embodied_Hybridity,0.2882,2,,0.2341,machine,1,sole sentence
+ch05-p050/Rosen_Owl/Embodied_Hybridity,5,ch05-p050,Rosen_Owl,ElectricAnimal,symbolizes,Embodied_Hybridity,0.2882,2,,0.2341,machine,1,sole sentence
+ch05-p051/Rosen_Owl/Relational_Ontology,5,ch05-p051,Rosen_Owl,ElectricAnimal,symbolizes,Relational_Ontology,0.3229,1,,0.4477,machine,2,adjacent sentence
+ch05-p051/Rosen_Association/Relational_Ontology,5,ch05-p051,Rosen_Association,Technology,appearsInContextOf,Relational_Ontology,0.3229,1,,0.4477,machine,2,anchor sentence
+ch05-p051/Rosen_Association/Embodied_Hybridity,5,ch05-p051,Rosen_Association,Technology,appearsInContextOf,Embodied_Hybridity,0.353,2,,0.4477,machine,3,adjacent sentence
+ch05-p066/Rosen_Owl/EcoEthics,5,ch05-p066,Rosen_Owl,ElectricAnimal,symbolizes,EcoEthics,0.267,1,,0.2383,machine,3,adjacent sentence
+ch05-p069/Rachael_Rosen/Animal_Ethics,5,ch05-p069,Rachael_Rosen,Android,appearsInContextOf,Animal_Ethics,0.2714,1,,0.3715,machine,2,adjacent sentence
+ch05-p069/Rosen_Owl/Animal_Ethics,5,ch05-p069,Rosen_Owl,ElectricAnimal,symbolizes,Animal_Ethics,0.2714,1,,0.3715,machine,2,anchor sentence
+ch05-p069/Rosen_Owl/Posthuman_Animality,5,ch05-p069,Rosen_Owl,ElectricAnimal,symbolizes,Posthuman_Animality,0.2894,2,,0.3715,machine,3,adjacent sentence
+ch05-p069/San_Francisco/Posthuman_Animality,5,ch05-p069,San_Francisco,Place,contextualizes,Posthuman_Animality,0.2894,2,,0.3715,machine,3,adjacent sentence
+ch05-p069/Voigt_Kampff_Test/Posthuman_Animality,5,ch05-p069,Voigt_Kampff_Test,Technology,appearsInContextOf,Posthuman_Animality,0.2894,2,,0.3715,machine,3,adjacent sentence
+ch05-p085/Eldon_Rosen/Cognitive_Computing,5,ch05-p085,Eldon_Rosen,Human,appearsInContextOf,Cognitive_Computing,0.2533,1,,0.3548,machine,4,adjacent sentence
+ch06-p031/Mercerism/Relational_Ontology,6,ch06-p031,Mercerism,Technology,appearsInContextOf,Relational_Ontology,0.3462,1,,0.3524,machine,2,adjacent sentence
+ch06-p031/Empathy_Box/Cyborg_Theory,6,ch06-p031,Empathy_Box,Technology,appearsInContextOf,Cyborg_Theory,0.2705,2,,0.3524,machine,5,adjacent sentence
+ch06-p033/Empathy_Box/Networked_Affect,6,ch06-p033,Empathy_Box,Technology,appearsInContextOf,Networked_Affect,0.2538,1,,0.3472,machine,2,adjacent sentence
+ch06-p043/Rosen_Association/Cyborg_Theory,6,ch06-p043,Rosen_Association,Technology,appearsInContextOf,Cyborg_Theory,0.3074,1,,0.5721,machine,2,adjacent sentence
+ch06-p043/Rosen_Association/Embodied_Hybridity,6,ch06-p043,Rosen_Association,Technology,appearsInContextOf,Embodied_Hybridity,0.2833,2,,0.5721,machine,2,adjacent sentence
+ch07-p007/Cat/Embodied_Hybridity,7,ch07-p007,Cat,ElectricAnimal,symbolizes,Embodied_Hybridity,0.2633,1,,0.1648,machine,2,anchor sentence
+ch07-p011/Cat/Animal_Ethics,7,ch07-p011,Cat,ElectricAnimal,symbolizes,Animal_Ethics,0.3306,1,,0.1443,machine,3,adjacent sentence
+ch07-p011/John_Isidore/Animal_Ethics,7,ch07-p011,John_Isidore,Human,appearsInContextOf,Animal_Ethics,0.3306,1,,0.1443,machine,3,anchor sentence
+ch07-p011/Cat/Posthuman_Animality,7,ch07-p011,Cat,ElectricAnimal,symbolizes,Posthuman_Animality,0.2968,2,,0.1443,machine,3,adjacent sentence
+ch07-p011/John_Isidore/Posthuman_Animality,7,ch07-p011,John_Isidore,Human,appearsInContextOf,Posthuman_Animality,0.2968,2,,0.1443,machine,3,anchor sentence
+ch07-p016/Milt_Borogrove/Posthuman_Animality,7,ch07-p016,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.3637,1,,0.5878,machine,5,anchor sentence
+ch07-p016/Hannibal_Sloat/Posthuman_Animality,7,ch07-p016,Hannibal_Sloat,Human,appearsInContextOf,Posthuman_Animality,0.3637,1,,0.5878,machine,5,anchor sentence
+ch07-p016/John_Isidore/Posthuman_Animality,7,ch07-p016,John_Isidore,Human,appearsInContextOf,Posthuman_Animality,0.3637,1,,0.5878,machine,5,adjacent sentence
+ch07-p016/Milt_Borogrove/Affective_Turn,7,ch07-p016,Milt_Borogrove,Human,appearsInContextOf,Affective_Turn,0.254,2,,0.5878,machine,4,adjacent sentence
+ch07-p016/Hannibal_Sloat/Affective_Turn,7,ch07-p016,Hannibal_Sloat,Human,appearsInContextOf,Affective_Turn,0.254,2,,0.5878,machine,4,adjacent sentence
+ch07-p026/Hannibal_Sloat/EcoEthics,7,ch07-p026,Hannibal_Sloat,Human,appearsInContextOf,EcoEthics,0.2587,1,,0.3855,machine,4,adjacent sentence
+ch07-p026/Earth/EcoEthics,7,ch07-p026,Earth,Place,contextualizes,EcoEthics,0.2587,1,,0.3855,machine,4,anchor sentence
+ch07-p029/Milt_Borogrove/Posthuman_Animality,7,ch07-p029,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.3149,1,,0.2928,machine,4,adjacent sentence
+ch07-p040/Hannibal_Sloat/Posthuman_Animality,7,ch07-p040,Hannibal_Sloat,Human,appearsInContextOf,Posthuman_Animality,0.2809,2,,0.558,machine,3,anchor sentence
+ch07-p040/Cat/Posthuman_Animality,7,ch07-p040,Cat,ElectricAnimal,symbolizes,Posthuman_Animality,0.2809,2,,0.558,machine,3,anchor sentence
+ch07-p041/Cat/Posthuman_Animality,7,ch07-p041,Cat,ElectricAnimal,symbolizes,Posthuman_Animality,0.271,1,,0.1328,machine,3,anchor sentence
+ch07-p041/Milt_Borogrove/Posthuman_Animality,7,ch07-p041,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.271,1,,0.1328,machine,3,"pronoun, last named before anchor"
+ch07-p046/Milt_Borogrove/Posthuman_Animality,7,ch07-p046,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.263,1,,0.3047,machine,4,only entity in paragraph
+ch07-p048/John_Isidore/EcoEthics,7,ch07-p048,John_Isidore,Human,appearsInContextOf,EcoEthics,0.3088,1,,0.3107,machine,1,anchor sentence
+ch07-p048/John_Isidore/Embodied_Hybridity,7,ch07-p048,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.2864,2,,0.3107,machine,2,adjacent sentence
+ch07-p048/Cat/Embodied_Hybridity,7,ch07-p048,Cat,ElectricAnimal,symbolizes,Embodied_Hybridity,0.2864,2,,0.3107,machine,2,adjacent sentence
+ch07-p059/Hannibal_Sloat/Posthuman_Animality,7,ch07-p059,Hannibal_Sloat,Human,appearsInContextOf,Posthuman_Animality,0.2779,1,,0.2231,machine,2,adjacent sentence
+ch07-p067/Hannibal_Sloat/Posthuman_Animality,7,ch07-p067,Hannibal_Sloat,Human,appearsInContextOf,Posthuman_Animality,0.3114,1,,0.3989,machine,6,adjacent sentence
+ch07-p067/Milt_Borogrove/Posthuman_Animality,7,ch07-p067,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.3114,1,,0.3989,machine,6,adjacent sentence
+ch07-p067/Cat/Posthuman_Animality,7,ch07-p067,Cat,ElectricAnimal,symbolizes,Posthuman_Animality,0.3114,1,,0.3989,machine,6,adjacent sentence
+ch07-p067/Mrs_Pilsen/Posthuman_Animality,7,ch07-p067,Mrs_Pilsen,Human,appearsInContextOf,Posthuman_Animality,0.3114,1,,0.3989,machine,6,adjacent sentence
+ch07-p070/Cat/Embodied_Hybridity,7,ch07-p070,Cat,ElectricAnimal,symbolizes,Embodied_Hybridity,0.3537,1,,0.2651,machine,3,adjacent sentence
+ch07-p070/Cat/Posthuman_Animality,7,ch07-p070,Cat,ElectricAnimal,symbolizes,Posthuman_Animality,0.2886,2,,0.2651,machine,3,adjacent sentence
+ch07-p076/Milt_Borogrove/Animal_Ethics,7,ch07-p076,Milt_Borogrove,Human,appearsInContextOf,Animal_Ethics,0.3862,1,,0.2564,machine,4,only entity in paragraph
+ch07-p076/Milt_Borogrove/Posthuman_Animality,7,ch07-p076,Milt_Borogrove,Human,appearsInContextOf,Posthuman_Animality,0.3752,2,,0.2564,machine,4,only entity in paragraph
+ch07-p079/Hannibal_Sloat/Animal_Ethics,7,ch07-p079,Hannibal_Sloat,Human,appearsInContextOf,Animal_Ethics,0.2756,1,,0.1763,machine,2,adjacent sentence
+ch08-p021/Earth/EcoEthics,8,ch08-p021,Earth,Place,contextualizes,EcoEthics,0.29,1,,0.4554,machine,4,adjacent sentence
+ch08-p021/Buster_Friendly/EcoEthics,8,ch08-p021,Buster_Friendly,Android,appearsInContextOf,EcoEthics,0.29,1,,0.4554,machine,4,anchor sentence
+ch08-p021/Kipple/EcoEthics,8,ch08-p021,Kipple,Technology,appearsInContextOf,EcoEthics,0.29,1,,0.4554,machine,4,anchor sentence
+ch09-p045/Cat/Animal_Ethics,9,ch09-p045,Cat,ElectricAnimal,symbolizes,Animal_Ethics,0.3791,1,,0.1877,machine,1,anchor sentence
+ch09-p045/Luba_Luft/Animal_Ethics,9,ch09-p045,Luba_Luft,Android,appearsInContextOf,Animal_Ethics,0.3791,1,,0.1877,machine,1,anchor sentence
+ch10-p004/Officer_Crams/Cognitive_Computing,10,ch10-p004,Officer_Crams,Android,appearsInContextOf,Cognitive_Computing,0.2839,1,,0.3868,machine,1,anchor sentence
+ch10-p004/Rick_Deckard/Cognitive_Computing,10,ch10-p004,Rick_Deckard,Human,appearsInContextOf,Cognitive_Computing,0.2839,1,,0.3868,machine,1,anchor sentence
+ch10-p022/Nexus_6/Cognitive_Computing,10,ch10-p022,Nexus_6,Technology,appearsInContextOf,Cognitive_Computing,0.3043,1,,0.42,machine,3,anchor sentence
+ch10-p050/Rick_Deckard/Affective_Turn,10,ch10-p050,Rick_Deckard,Human,appearsInContextOf,Affective_Turn,0.2997,2,,0.5265,machine,3,adjacent sentence
+ch11-p014/Garland/Cognitive_Computing,11,ch11-p014,Garland,Android,appearsInContextOf,Cognitive_Computing,0.3516,1,,0.6284,machine,5,only entity in paragraph
+ch11-p014/Garland/Cyborg_Theory,11,ch11-p014,Garland,Android,appearsInContextOf,Cyborg_Theory,0.3227,2,,0.6284,machine,6,only entity in paragraph
+ch11-p022/Garland/PostAnthropocentrism,11,ch11-p022,Garland,Android,appearsInContextOf,PostAnthropocentrism,0.3151,1,,0.414,machine,2,adjacent sentence
+ch11-p022/Garland/Posthuman_Subjectivity,11,ch11-p022,Garland,Android,appearsInContextOf,Posthuman_Subjectivity,0.2783,2,,0.414,machine,2,adjacent sentence
+ch11-p046/Opera_House/Networked_Affect,11,ch11-p046,Opera_House,Place,contextualizes,Networked_Affect,0.254,1,,0.3793,machine,3,adjacent sentence
+ch11-p046/Phil_Resch/Networked_Affect,11,ch11-p046,Phil_Resch,Human,appearsInContextOf,Networked_Affect,0.254,1,,0.3793,machine,3,anchor sentence
+ch11-p046/Rick_Deckard/Networked_Affect,11,ch11-p046,Rick_Deckard,Human,appearsInContextOf,Networked_Affect,0.254,1,,0.3793,machine,3,adjacent sentence
+ch11-p049/Phil_Resch/Cognitive_Computing,11,ch11-p049,Phil_Resch,Human,appearsInContextOf,Cognitive_Computing,0.2698,1,,0.3801,machine,1,anchor sentence
+ch11-p049/Phil_Resch/Embodied_Hybridity,11,ch11-p049,Phil_Resch,Human,appearsInContextOf,Embodied_Hybridity,0.2785,2,,0.3801,machine,2,adjacent sentence
+ch12-p010/Phil_Resch/Animal_Ethics,12,ch12-p010,Phil_Resch,Human,appearsInContextOf,Animal_Ethics,0.324,1,,0.2018,machine,6,adjacent sentence
+ch12-p010/Phil_Resch/Embodied_Hybridity,12,ch12-p010,Phil_Resch,Human,appearsInContextOf,Embodied_Hybridity,0.3446,2,,0.2018,machine,7,only entity in paragraph
+ch12-p014/Luba_Luft/Embodied_Hybridity,12,ch12-p014,Luba_Luft,Android,appearsInContextOf,Embodied_Hybridity,0.2547,1,,0.4038,machine,1,sole sentence
+ch12-p019/Luba_Luft/Hybrid_Identity,12,ch12-p019,Luba_Luft,Android,appearsInContextOf,Hybrid_Identity,0.2674,1,,0.3766,machine,3,adjacent sentence
+ch12-p019/Luba_Luft/Cyborg_Theory,12,ch12-p019,Luba_Luft,Android,appearsInContextOf,Cyborg_Theory,0.3031,2,,0.3766,machine,3,adjacent sentence
+ch12-p029/Mars/Cyborg_Theory,12,ch12-p029,Mars,Place,contextualizes,Cyborg_Theory,0.3992,1,,0.5915,machine,8,anchor sentence
+ch12-p029/Phil_Resch/Cyborg_Theory,12,ch12-p029,Phil_Resch,Human,appearsInContextOf,Cyborg_Theory,0.3992,1,,0.5915,machine,8,"pronoun, last named before anchor"
+ch12-p029/Mars/Networked_Affect,12,ch12-p029,Mars,Place,contextualizes,Networked_Affect,0.3589,2,,0.5915,machine,8,anchor sentence
+ch12-p029/Phil_Resch/Networked_Affect,12,ch12-p029,Phil_Resch,Human,appearsInContextOf,Networked_Affect,0.3589,2,,0.5915,machine,8,"pronoun, last named before anchor"
+ch12-p077/Phil_Resch/Affective_Turn,12,ch12-p077,Phil_Resch,Human,questions,Affective_Turn,0.2988,1,questions,0.2821,machine,3,only entity in paragraph
+ch12-p077/Phil_Resch/Networked_Affect,12,ch12-p077,Phil_Resch,Human,appearsInContextOf,Networked_Affect,0.2784,2,,0.2821,machine,1,anchor sentence
+ch12-p081/Phil_Resch/Transhumanism,12,ch12-p081,Phil_Resch,Human,appearsInContextOf,Transhumanism,0.3541,1,,0.4866,machine,1,anchor sentence
+ch12-p081/Phil_Resch/PostAnthropocentrism,12,ch12-p081,Phil_Resch,Human,appearsInContextOf,PostAnthropocentrism,0.3501,2,,0.4866,machine,2,adjacent sentence
+ch12-p086/Phil_Resch/Posthuman_Subjectivity,12,ch12-p086,Phil_Resch,Human,appearsInContextOf,Posthuman_Subjectivity,0.3076,1,,0.4709,machine,1,adjacent sentence
+ch12-p086/Phil_Resch/Transhumanism,12,ch12-p086,Phil_Resch,Human,appearsInContextOf,Transhumanism,0.2931,2,,0.4709,machine,3,adjacent sentence
+ch12-p087/Rick_Deckard/Networked_Affect,12,ch12-p087,Rick_Deckard,Human,appearsInContextOf,Networked_Affect,0.3167,1,,0.3579,machine,1,anchor sentence
+ch12-p087/Rick_Deckard/Cyborg_Theory,12,ch12-p087,Rick_Deckard,Human,appearsInContextOf,Cyborg_Theory,0.259,2,,0.3579,machine,3,only entity in paragraph
+ch12-p089/Phil_Resch/Cognitive_Computing,12,ch12-p089,Phil_Resch,Human,appearsInContextOf,Cognitive_Computing,0.3627,1,,0.5555,machine,3,adjacent sentence
+ch12-p089/Phil_Resch/Cyborg_Theory,12,ch12-p089,Phil_Resch,Human,appearsInContextOf,Cyborg_Theory,0.3485,2,,0.5555,machine,6,"pronoun, last named before anchor"
+ch12-p090/Phil_Resch/Networked_Affect,12,ch12-p090,Phil_Resch,Human,appearsInContextOf,Networked_Affect,0.3406,1,,0.3584,machine,2,adjacent sentence
+ch12-p090/Phil_Resch/Animal_Ethics,12,ch12-p090,Phil_Resch,Human,appearsInContextOf,Animal_Ethics,0.2783,2,,0.3584,machine,2,adjacent sentence
+ch12-p099/Phil_Resch/Affective_Turn,12,ch12-p099,Phil_Resch,Human,appearsInContextOf,Affective_Turn,0.3437,1,,0.424,machine,10,anchor sentence
+ch12-p099/Rick_Deckard/Networked_Affect,12,ch12-p099,Rick_Deckard,Human,appearsInContextOf,Networked_Affect,0.3473,2,,0.424,machine,6,anchor sentence
+ch13-p020/Buster_Friendly/Posthuman_Ethics,13,ch13-p020,Buster_Friendly,Android,appearsInContextOf,Posthuman_Ethics,0.2713,1,,0.5861,machine,4,adjacent sentence
+ch13-p047/Earth/EcoEthics,13,ch13-p047,Earth,Place,contextualizes,EcoEthics,0.2739,1,,0.3407,machine,4,anchor sentence
+ch14-p003/Irmgard_Baty/Embodied_Hybridity,14,ch14-p003,Irmgard_Baty,Android,appearsInContextOf,Embodied_Hybridity,0.2597,1,,0.1704,machine,1,anchor sentence
+ch14-p003/John_Isidore/Embodied_Hybridity,14,ch14-p003,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.2597,1,,0.1704,machine,1,adjacent sentence
+ch14-p018/Pris_Stratton/Affective_Turn,14,ch14-p018,Pris_Stratton,Android,appearsInContextOf,Affective_Turn,0.2925,1,,0.4502,machine,4,adjacent sentence
+ch14-p032/Mercerism/Biopolitics,14,ch14-p032,Mercerism,Technology,appearsInContextOf,Biopolitics,0.2845,1,,0.3915,machine,1,adjacent sentence
+ch14-p054/Mercerism/Biopolitics,14,ch14-p054,Mercerism,Technology,appearsInContextOf,Biopolitics,0.2722,1,,0.5465,machine,3,anchor sentence
+ch14-p054/Pris_Stratton/Biopolitics,14,ch14-p054,Pris_Stratton,Android,appearsInContextOf,Biopolitics,0.2722,1,,0.5465,machine,3,anchor sentence
+ch14-p055/Pris_Stratton/Animal_Ethics,14,ch14-p055,Pris_Stratton,Android,appearsInContextOf,Animal_Ethics,0.4098,1,,0.3933,machine,2,adjacent sentence
+ch14-p055/Roy_Baty/EcoEthics,14,ch14-p055,Roy_Baty,Android,appearsInContextOf,EcoEthics,0.3289,2,,0.3933,machine,6,anchor sentence
+ch14-p056/John_Isidore/Embodied_Hybridity,14,ch14-p056,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.3375,1,,0.5197,machine,9,"pronoun, last named before anchor"
+ch14-p068/Roy_Baty/Posthuman_Ethics,14,ch14-p068,Roy_Baty,Android,appearsInContextOf,Posthuman_Ethics,0.2649,1,,0.508,machine,1,sole sentence
+ch14-p068/Pris_Stratton/Posthuman_Ethics,14,ch14-p068,Pris_Stratton,Android,appearsInContextOf,Posthuman_Ethics,0.2649,1,,0.508,machine,1,sole sentence
+ch14-p068/Roy_Baty/Animal_Ethics,14,ch14-p068,Roy_Baty,Android,appearsInContextOf,Animal_Ethics,0.2621,2,,0.508,machine,1,sole sentence
+ch14-p068/Pris_Stratton/Animal_Ethics,14,ch14-p068,Pris_Stratton,Android,appearsInContextOf,Animal_Ethics,0.2621,2,,0.508,machine,1,sole sentence
+ch14-p073/John_Isidore/Posthuman_Subjectivity,14,ch14-p073,John_Isidore,Human,appearsInContextOf,Posthuman_Subjectivity,0.3424,1,,0.4092,machine,3,"pronoun, last named before anchor"
+ch14-p073/John_Isidore/Cognitive_Computing,14,ch14-p073,John_Isidore,Human,appearsInContextOf,Cognitive_Computing,0.3022,2,,0.4092,machine,3,"pronoun, last named before anchor"
+ch15-p009/Rick_Deckard/Posthuman_Animality,15,ch15-p009,Rick_Deckard,Human,appearsInContextOf,Posthuman_Animality,0.2952,1,,0.1818,machine,4,"pronoun, last named before anchor"
+ch15-p014/Nubian_Goat/Animal_Ethics,15,ch15-p014,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.2821,1,,0.3104,machine,2,anchor sentence
+ch15-p017/Nubian_Goat/Animal_Ethics,15,ch15-p017,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.3386,1,,0.2494,machine,1,only entity in paragraph
+ch15-p017/Nubian_Goat/Posthuman_Animality,15,ch15-p017,Nubian_Goat,RealAnimal,symbolizes,Posthuman_Animality,0.3363,2,,0.2494,machine,1,only entity in paragraph
+ch15-p019/Nubian_Goat/Animal_Ethics,15,ch15-p019,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.3236,1,,0.3079,machine,1,sole sentence
+ch15-p019/Nubian_Goat/Posthuman_Animality,15,ch15-p019,Nubian_Goat,RealAnimal,symbolizes,Posthuman_Animality,0.2986,2,,0.3079,machine,1,sole sentence
+ch15-p021/Nubian_Goat/Animal_Ethics,15,ch15-p021,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.3124,1,,0.2735,machine,6,adjacent sentence
+ch15-p021/Cat/Animal_Ethics,15,ch15-p021,Cat,ElectricAnimal,symbolizes,Animal_Ethics,0.3124,1,,0.2735,machine,6,adjacent sentence
+ch15-p030/Nubian_Goat/Animal_Ethics,15,ch15-p030,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.282,1,,0.1743,machine,2,adjacent sentence
+ch15-p034/Nubian_Goat/Posthuman_Animality,15,ch15-p034,Nubian_Goat,RealAnimal,symbolizes,Posthuman_Animality,0.2576,1,,0.1611,machine,2,adjacent sentence
+ch15-p041/Iran_Deckard/Animal_Ethics,15,ch15-p041,Iran_Deckard,Human,appearsInContextOf,Animal_Ethics,0.3016,1,,0.3049,machine,2,adjacent sentence
+ch15-p041/Nubian_Goat/Animal_Ethics,15,ch15-p041,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.3016,1,,0.3049,machine,2,anchor sentence
+ch15-p043/Nubian_Goat/Animal_Ethics,15,ch15-p043,Nubian_Goat,RealAnimal,symbolizes,Animal_Ethics,0.2946,1,,0.3287,machine,2,adjacent sentence
+ch15-p043/Iran_Deckard/Animal_Ethics,15,ch15-p043,Iran_Deckard,Human,appearsInContextOf,Animal_Ethics,0.2946,1,,0.3287,machine,2,adjacent sentence
+ch15-p043/Rick_Deckard/Animal_Ethics,15,ch15-p043,Rick_Deckard,Human,appearsInContextOf,Animal_Ethics,0.2946,1,,0.3287,machine,2,adjacent sentence
+ch15-p056/Empathy_Box/Affective_Turn,15,ch15-p056,Empathy_Box,Technology,appearsInContextOf,Affective_Turn,0.3374,1,,0.3514,machine,1,anchor sentence
+ch15-p056/Iran_Deckard/Affective_Turn,15,ch15-p056,Iran_Deckard,Human,appearsInContextOf,Affective_Turn,0.3374,1,,0.3514,machine,1,anchor sentence
+ch15-p058/Rick_Deckard/Cyborg_Theory,15,ch15-p058,Rick_Deckard,Human,appearsInContextOf,Cyborg_Theory,0.3241,1,,0.3369,machine,3,anchor sentence
+ch15-p058/Empathy_Box/Networked_Affect,15,ch15-p058,Empathy_Box,Technology,appearsInContextOf,Networked_Affect,0.313,2,,0.3369,machine,1,anchor sentence
+ch15-p061/Mood_Organ/Networked_Affect,15,ch15-p061,Mood_Organ,Technology,appearsInContextOf,Networked_Affect,0.2555,1,,0.3585,machine,8,anchor sentence
+ch15-p092/Empathy_Box/Feminist_Ethics,15,ch15-p092,Empathy_Box,Technology,appearsInContextOf,Feminist_Ethics,0.2704,1,,0.4376,machine,1,anchor sentence
+ch15-p103/Empathy_Box/Embodied_Hybridity,15,ch15-p103,Empathy_Box,Technology,appearsInContextOf,Embodied_Hybridity,0.2878,1,,0.2246,machine,2,anchor sentence
+ch16-p002/Rick_Deckard/Cyborg_Theory,16,ch16-p002,Rick_Deckard,Human,appearsInContextOf,Cyborg_Theory,0.2826,1,,0.2839,machine,4,adjacent sentence
+ch16-p003/Roy_Baty/Embodied_Hybridity,16,ch16-p003,Roy_Baty,Android,appearsInContextOf,Embodied_Hybridity,0.3021,1,,0.4184,machine,2,adjacent sentence
+ch16-p003/Mercerism/Embodied_Hybridity,16,ch16-p003,Mercerism,Technology,appearsInContextOf,Embodied_Hybridity,0.3021,1,,0.4184,machine,2,adjacent sentence
+ch16-p004/Dave_Holden/Cyborg_Theory,16,ch16-p004,Dave_Holden,Human,appearsInContextOf,Cyborg_Theory,0.281,1,,0.4447,machine,11,"pronoun, last named before anchor"
+ch16-p028/Seattle/Posthuman_Subjectivity,16,ch16-p028,Seattle,Place,contextualizes,Posthuman_Subjectivity,0.2759,1,,0.3372,machine,8,only entity in paragraph
+ch16-p028/Seattle/Hybrid_Identity,16,ch16-p028,Seattle,Place,contextualizes,Hybrid_Identity,0.2738,2,,0.3372,machine,8,only entity in paragraph
+ch16-p029/Rachael_Rosen/Embodied_Hybridity,16,ch16-p029,Rachael_Rosen,Android,appearsInContextOf,Embodied_Hybridity,0.311,1,,0.2405,machine,2,adjacent sentence
+ch16-p035/Boneli_Test/Affective_Turn,16,ch16-p035,Boneli_Test,Technology,appearsInContextOf,Affective_Turn,0.2896,1,,0.5653,machine,7,only entity in paragraph
+ch16-p035/Boneli_Test/Posthuman_Subjectivity,16,ch16-p035,Boneli_Test,Technology,appearsInContextOf,Posthuman_Subjectivity,0.2723,2,,0.5653,machine,7,only entity in paragraph
+ch16-p058/Rick_Deckard/Feminist_Ethics,16,ch16-p058,Rick_Deckard,Human,appearsInContextOf,Feminist_Ethics,0.3282,1,,0.4716,machine,3,only entity in paragraph
+ch16-p058/Rick_Deckard/EcoEthics,16,ch16-p058,Rick_Deckard,Human,appearsInContextOf,EcoEthics,0.3185,2,,0.4716,machine,3,only entity in paragraph
+ch18-p005/John_Isidore/Affective_Turn,18,ch18-p005,John_Isidore,Human,appearsInContextOf,Affective_Turn,0.2917,1,,0.2127,machine,2,adjacent sentence
+ch18-p022/John_Isidore/Embodied_Hybridity,18,ch18-p022,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.2742,1,,0.3143,machine,4,adjacent sentence
+ch18-p039/Pris_Stratton/Embodied_Hybridity,18,ch18-p039,Pris_Stratton,Android,appearsInContextOf,Embodied_Hybridity,0.2554,1,,0.4031,machine,1,anchor sentence
+ch18-p039/Spider/Embodied_Hybridity,18,ch18-p039,Spider,RealAnimal,symbolizes,Embodied_Hybridity,0.2554,1,,0.4031,machine,1,anchor sentence
+ch18-p050/Irmgard_Baty/Relational_Ontology,18,ch18-p050,Irmgard_Baty,Android,appearsInContextOf,Relational_Ontology,0.3433,1,,0.649,machine,1,anchor sentence
+ch18-p050/Wilbur_Mercer/Relational_Ontology,18,ch18-p050,Wilbur_Mercer,Figure,appearsInContextOf,Relational_Ontology,0.3433,1,,0.649,machine,1,adjacent sentence
+ch18-p050/Irmgard_Baty/Networked_Affect,18,ch18-p050,Irmgard_Baty,Android,appearsInContextOf,Networked_Affect,0.3558,2,,0.649,machine,1,anchor sentence
+ch18-p050/Wilbur_Mercer/Networked_Affect,18,ch18-p050,Wilbur_Mercer,Figure,appearsInContextOf,Networked_Affect,0.3558,2,,0.649,machine,1,adjacent sentence
+ch18-p051/Irmgard_Baty/Feminist_Ethics,18,ch18-p051,Irmgard_Baty,Android,appearsInContextOf,Feminist_Ethics,0.2847,1,,0.4529,machine,1,anchor sentence
+ch18-p051/John_Isidore/Feminist_Ethics,18,ch18-p051,John_Isidore,Human,appearsInContextOf,Feminist_Ethics,0.2847,1,,0.4529,machine,1,adjacent sentence
+ch18-p051/Irmgard_Baty/Networked_Affect,18,ch18-p051,Irmgard_Baty,Android,appearsInContextOf,Networked_Affect,0.2665,2,,0.4529,machine,1,anchor sentence
+ch18-p051/John_Isidore/Networked_Affect,18,ch18-p051,John_Isidore,Human,appearsInContextOf,Networked_Affect,0.2665,2,,0.4529,machine,1,adjacent sentence
+ch18-p053/Mercerism/Feminist_Ethics,18,ch18-p053,Mercerism,Technology,appearsInContextOf,Feminist_Ethics,0.294,1,,0.3687,machine,5,adjacent sentence
+ch18-p053/Spider/Feminist_Ethics,18,ch18-p053,Spider,RealAnimal,symbolizes,Feminist_Ethics,0.294,1,,0.3687,machine,5,adjacent sentence
+ch18-p053/Mercerism/Posthuman_Ethics,18,ch18-p053,Mercerism,Technology,appearsInContextOf,Posthuman_Ethics,0.2557,2,,0.3687,machine,5,adjacent sentence
+ch18-p053/Spider/Posthuman_Ethics,18,ch18-p053,Spider,RealAnimal,symbolizes,Posthuman_Ethics,0.2557,2,,0.3687,machine,5,adjacent sentence
+ch18-p059/Irmgard_Baty/Cyborg_Theory,18,ch18-p059,Irmgard_Baty,Android,appearsInContextOf,Cyborg_Theory,0.3744,1,,0.5388,machine,3,only entity in paragraph
+ch18-p059/Irmgard_Baty/Networked_Affect,18,ch18-p059,Irmgard_Baty,Android,appearsInContextOf,Networked_Affect,0.3348,2,,0.5388,machine,3,only entity in paragraph
+ch18-p060/Pris_Stratton/Embodied_Hybridity,18,ch18-p060,Pris_Stratton,Android,appearsInContextOf,Embodied_Hybridity,0.2829,1,,0.3494,machine,1,anchor sentence
+ch18-p060/Spider/Embodied_Hybridity,18,ch18-p060,Spider,RealAnimal,symbolizes,Embodied_Hybridity,0.2829,1,,0.3494,machine,1,anchor sentence
+ch18-p060/John_Isidore/Embodied_Hybridity,18,ch18-p060,John_Isidore,Human,appearsInContextOf,Embodied_Hybridity,0.2829,1,,0.3494,machine,1,adjacent sentence
+ch18-p060/Spider/EcoEthics,18,ch18-p060,Spider,RealAnimal,symbolizes,EcoEthics,0.2612,2,,0.3494,machine,4,adjacent sentence
+ch18-p060/John_Isidore/EcoEthics,18,ch18-p060,John_Isidore,Human,appearsInContextOf,EcoEthics,0.2612,2,,0.3494,machine,4,"pronoun, last named before anchor"
+ch18-p063/Spider/Embodied_Hybridity,18,ch18-p063,Spider,RealAnimal,symbolizes,Embodied_Hybridity,0.2605,2,,0.3763,machine,5,adjacent sentence
+ch18-p063/Earth/Embodied_Hybridity,18,ch18-p063,Earth,Place,contextualizes,Embodied_Hybridity,0.2605,2,,0.3763,machine,5,anchor sentence
+ch19-p004/John_Isidore/Networked_Affect,19,ch19-p004,John_Isidore,Human,appearsInContextOf,Networked_Affect,0.2594,1,,0.3107,machine,2,adjacent sentence
+ch19-p022/Spider/Posthuman_Animality,19,ch19-p022,Spider,RealAnimal,symbolizes,Posthuman_Animality,0.2662,1,,0.2666,machine,11,adjacent sentence
+ch19-p030/Rachael_Rosen/Cyborg_Theory,19,ch19-p030,Rachael_Rosen,Android,appearsInContextOf,Cyborg_Theory,0.2821,1,,0.5016,machine,4,anchor sentence
+ch19-p030/Rachael_Rosen/Embodied_Hybridity,19,ch19-p030,Rachael_Rosen,Android,appearsInContextOf,Embodied_Hybridity,0.2573,2,,0.5016,machine,3,adjacent sentence
+ch20-p008/Rick_Deckard/EcoEthics,20,ch20-p008,Rick_Deckard,Human,appearsInContextOf,EcoEthics,0.3373,1,,0.5467,machine,2,adjacent sentence
+ch20-p008/Rick_Deckard/Posthuman_Animality,20,ch20-p008,Rick_Deckard,Human,appearsInContextOf,Posthuman_Animality,0.2561,2,,0.5467,machine,2,adjacent sentence
+ch21-p041/Wilbur_Mercer/Relational_Ontology,21,ch21-p041,Wilbur_Mercer,Figure,appearsInContextOf,Relational_Ontology,0.2656,1,,0.3498,machine,3,adjacent sentence
+ch21-p041/Empathy_Box/Relational_Ontology,21,ch21-p041,Empathy_Box,Technology,appearsInContextOf,Relational_Ontology,0.2656,1,,0.3498,machine,3,anchor sentence
+ch21-p041/Wilbur_Mercer/Networked_Affect,21,ch21-p041,Wilbur_Mercer,Figure,appearsInContextOf,Networked_Affect,0.2692,2,,0.3498,machine,3,adjacent sentence
+ch21-p041/Empathy_Box/Networked_Affect,21,ch21-p041,Empathy_Box,Technology,appearsInContextOf,Networked_Affect,0.2692,2,,0.3498,machine,3,anchor sentence
+ch22-p004/Wilbur_Mercer/Animal_Ethics,22,ch22-p004,Wilbur_Mercer,Figure,appearsInContextOf,Animal_Ethics,0.3285,1,,0.2997,machine,2,anchor sentence
+ch22-p004/Wilbur_Mercer/Posthuman_Animality,22,ch22-p004,Wilbur_Mercer,Figure,appearsInContextOf,Posthuman_Animality,0.2653,2,,0.2997,machine,2,anchor sentence
+ch22-p005/Electric_Toad/Embodied_Hybridity,22,ch22-p005,Electric_Toad,ElectricAnimal,symbolizes,Embodied_Hybridity,0.3026,1,,0.1668,machine,4,anchor sentence
+ch22-p010/Wilbur_Mercer/Embodied_Hybridity,22,ch22-p010,Wilbur_Mercer,Figure,appearsInContextOf,Embodied_Hybridity,0.2613,1,,0.3792,machine,2,adjacent sentence
+ch22-p014/Rick_Deckard/Networked_Affect,22,ch22-p014,Rick_Deckard,Human,appearsInContextOf,Networked_Affect,0.2627,1,,0.4842,machine,3,anchor sentence
+ch22-p030/Mood_Organ/Affective_Turn,22,ch22-p030,Mood_Organ,Technology,appearsInContextOf,Affective_Turn,0.2881,1,,0.3194,machine,1,anchor sentence
+ch22-p030/Mood_Organ/Networked_Affect,22,ch22-p030,Mood_Organ,Technology,appearsInContextOf,Networked_Affect,0.253,2,,0.3194,machine,1,anchor sentence
+ch22-p048/Mood_Organ/Affective_Turn,22,ch22-p048,Mood_Organ,Technology,appearsInContextOf,Affective_Turn,0.308,1,,0.247,machine,1,anchor sentence
+ch22-p048/Iran_Deckard/Affective_Turn,22,ch22-p048,Iran_Deckard,Human,appearsInContextOf,Affective_Turn,0.308,1,,0.247,machine,1,anchor sentence
+ch22-p051/Electric_Toad/Embodied_Hybridity,22,ch22-p051,Electric_Toad,ElectricAnimal,symbolizes,Embodied_Hybridity,0.3167,1,,0.1532,machine,2,adjacent sentence

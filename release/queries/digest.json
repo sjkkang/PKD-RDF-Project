@@ -1,0 +1,4972 @@
+{
+ "Q1_character_relation_concept": {
+  "title": "Q1. Which characters struggle with, question, or are linked to which concepts, and how often?",
+  "notes": [
+   "Paper Table 3 (query) and Table 4 (results). Counts are passage-level Mention nodes."
+  ],
+  "sparql": "# Q1. Which characters struggle with, question, or are linked to which concepts, and how often?\n# Paper Table 3 (query) and Table 4 (results). Counts are passage-level Mention nodes.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?char ?charLabel ?rel ?concept ?conceptLabel (COUNT(*) AS ?relCount)\nWHERE {\n  ?m a pkd:Mention ;\n     pkd:subject ?char ;\n     pkd:predicate ?rel ;\n     pkd:object ?concept ;\n     pkd:reviewStatus ?status .\n  ?char a ?cls .\n  FILTER(?cls IN (pkd:Human, pkd:Android, pkd:Figure))\n  FILTER(?rel IN (pkd:strugglesWith, pkd:appearsInContextOf, pkd:linkedTo, pkd:questions, pkd:exemplifies))\n  FILTER(?status != pkd:rejected)\n  ?char rdfs:label ?charLabel .\n  ?concept rdfs:label ?conceptLabel .\n}\nGROUP BY ?char ?charLabel ?rel ?concept ?conceptLabel\nORDER BY DESC(?relCount) ?charLabel\n",
+  "columns": [
+   "char",
+   "charLabel",
+   "rel",
+   "concept",
+   "conceptLabel",
+   "relCount"
+  ],
+  "rows": [
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "6"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove",
+    "charLabel": "Milt Borogrove",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "6"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat",
+    "charLabel": "Hannibal Sloat",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "5"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "5"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "5"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "4"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty",
+    "charLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "relCount": "3"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "3"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "3"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Harry_Bryant",
+    "charLabel": "Harry Bryant",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard",
+    "charLabel": "Iran Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard",
+    "charLabel": "Iran Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Transhumanism",
+    "conceptLabel": "Transhumanism",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton",
+    "charLabel": "Pris Stratton",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton",
+    "charLabel": "Pris Stratton",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology",
+    "conceptLabel": "Relational Ontology",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "relCount": "2"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Bill_Barbour",
+    "charLabel": "Barbour",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Buster_Friendly",
+    "charLabel": "Buster Friendly",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Buster_Friendly",
+    "charLabel": "Buster Friendly",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics",
+    "conceptLabel": "Posthuman Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Dave_Holden",
+    "charLabel": "Dave Holden",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Dave_Holden",
+    "charLabel": "Dave Holden",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Eldon_Rosen",
+    "charLabel": "Eldon Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Eldon_Rosen",
+    "charLabel": "Eldon Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland",
+    "charLabel": "Garland",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland",
+    "charLabel": "Garland",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/PostAnthropocentrism",
+    "conceptLabel": "Post-Anthropocentrism",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland",
+    "charLabel": "Garland",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland",
+    "charLabel": "Garland",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat",
+    "charLabel": "Hannibal Sloat",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat",
+    "charLabel": "Hannibal Sloat",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat",
+    "charLabel": "Hannibal Sloat",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Harry_Bryant",
+    "charLabel": "Harry Bryant",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard",
+    "charLabel": "Iran Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty",
+    "charLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology",
+    "conceptLabel": "Relational Ontology",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty",
+    "charLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty",
+    "charLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty",
+    "charLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "questions",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "questions",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore",
+    "charLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft",
+    "charLabel": "Luba Luft",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Hybrid_Identity",
+    "conceptLabel": "Hybrid Identity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft",
+    "charLabel": "Luba Luft",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft",
+    "charLabel": "Luba Luft",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft",
+    "charLabel": "Luba Luft",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove",
+    "charLabel": "Milt Borogrove",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove",
+    "charLabel": "Milt Borogrove",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Miss_Marsten",
+    "charLabel": "Miss Marsten",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Miss_Marsten",
+    "charLabel": "Miss Marsten",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Mrs_Pilsen",
+    "charLabel": "Mrs. Pilsen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Officer_Crams",
+    "charLabel": "Officer Crams",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/PostAnthropocentrism",
+    "conceptLabel": "Post-Anthropocentrism",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch",
+    "charLabel": "Phil Resch",
+    "rel": "questions",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton",
+    "charLabel": "Pris Stratton",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton",
+    "charLabel": "Pris Stratton",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics",
+    "conceptLabel": "Posthuman Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton",
+    "charLabel": "Pris Stratton",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Biopolitics",
+    "conceptLabel": "Biopolitics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology",
+    "conceptLabel": "Relational Ontology",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen",
+    "charLabel": "Rachael Rosen",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "questions",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cybernetic_Enhancement",
+    "conceptLabel": "Cybernetic Enhancement",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Transhumanism",
+    "conceptLabel": "Transhumanism",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard",
+    "charLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty",
+    "charLabel": "Roy Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty",
+    "charLabel": "Roy Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty",
+    "charLabel": "Roy Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty",
+    "charLabel": "Roy Baty",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics",
+    "conceptLabel": "Posthuman Ethics",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "relCount": "1"
+   },
+   {
+    "char": "https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer",
+    "charLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "relCount": "1"
+   }
+  ]
+ },
+ "Q2_concept_frequency": {
+  "title": "Q2. How often is each concept mentioned in the criticism and in the novel?",
+  "notes": [
+   "Paper Table 5. Units: 200-word segments of the 17 critical sources; paragraphs of the novel."
+  ],
+  "sparql": "# Q2. How often is each concept mentioned in the criticism and in the novel?\n# Paper Table 5. Units: 200-word segments of the 17 critical sources; paragraphs of the novel.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?concept ?conceptLabel\n       (COUNT(DISTINCT ?cs) AS ?criticismMentions)\n       (COUNT(DISTINCT ?np) AS ?novelMentions)\nWHERE {\n  ?concept a pkd:Concept ; rdfs:label ?conceptLabel .\n  OPTIONAL { ?concept pkd:isMentionedIn ?cs . ?cs pkd:inWork ?w . ?w a pkd:CriticalSource . }\n  OPTIONAL { ?concept pkd:isMentionedIn ?np . ?np pkd:inWork ?n . ?n a pkd:Novel . }\n}\nGROUP BY ?concept ?conceptLabel\nORDER BY DESC(?novelMentions)\n",
+  "columns": [
+   "concept",
+   "conceptLabel",
+   "criticismMentions",
+   "novelMentions"
+  ],
+  "rows": [
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity",
+    "conceptLabel": "Embodied Hybridity",
+    "criticismMentions": "147",
+    "novelMentions": "44"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality",
+    "conceptLabel": "Posthuman Animality",
+    "criticismMentions": "205",
+    "novelMentions": "42"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics",
+    "conceptLabel": "Animal Ethics",
+    "criticismMentions": "417",
+    "novelMentions": "39"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory",
+    "conceptLabel": "Cyborg Theory",
+    "criticismMentions": "288",
+    "novelMentions": "26"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics",
+    "conceptLabel": "Eco-Ethics",
+    "criticismMentions": "176",
+    "novelMentions": "25"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect",
+    "conceptLabel": "Networked Affect",
+    "criticismMentions": "235",
+    "novelMentions": "25"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn",
+    "conceptLabel": "Affective Turn",
+    "criticismMentions": "258",
+    "novelMentions": "18"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing",
+    "conceptLabel": "Cognitive Computing",
+    "criticismMentions": "447",
+    "novelMentions": "15"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "criticismMentions": "266",
+    "novelMentions": "8"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity",
+    "conceptLabel": "Posthuman Subjectivity",
+    "criticismMentions": "182",
+    "novelMentions": "8"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology",
+    "conceptLabel": "Relational Ontology",
+    "criticismMentions": "145",
+    "novelMentions": "5"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics",
+    "conceptLabel": "Posthuman Ethics",
+    "criticismMentions": "208",
+    "novelMentions": "4"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Transhumanism",
+    "conceptLabel": "Transhumanism",
+    "criticismMentions": "114",
+    "novelMentions": "4"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Posthumanism",
+    "conceptLabel": "Feminist Posthumanism",
+    "criticismMentions": "258",
+    "novelMentions": "3"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Hybrid_Identity",
+    "conceptLabel": "Hybrid Identity",
+    "criticismMentions": "121",
+    "novelMentions": "3"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Biopolitics",
+    "conceptLabel": "Biopolitics",
+    "criticismMentions": "250",
+    "novelMentions": "3"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/PostAnthropocentrism",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticismMentions": "305",
+    "novelMentions": "3"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cybernetic_Enhancement",
+    "conceptLabel": "Cybernetic Enhancement",
+    "criticismMentions": "335",
+    "novelMentions": "2"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Critical_Posthumanism",
+    "conceptLabel": "Critical Posthumanism",
+    "criticismMentions": "0",
+    "novelMentions": "0"
+   },
+   {
+    "concept": "https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthumanism",
+    "conceptLabel": "Posthumanism",
+    "criticismMentions": "0",
+    "novelMentions": "0"
+   }
+  ]
+ },
+ "Q3_concept_characters_events": {
+  "title": "Q3. Which characters and events are associated with a concept (default: Networked Affect)?",
+  "notes": [
+   "Paper section III: \"Queries targeting specific concepts like 'Networked Affect' automatically extracted",
+   "associated characters and events.\" Paper Table 2 used ?character ns1:exemplifies :Hybrid_Identity ; ns1:involvedIn ?event.",
+   "Generalised to any character-concept predicate; the event must share an evidence passage",
+   "with the mention, so the event is tied to the same moment in the text."
+  ],
+  "sparql": "# Q3. Which characters and events are associated with a concept (default: Networked Affect)?\n# Paper section III: \"Queries targeting specific concepts like 'Networked Affect' automatically extracted\n# associated characters and events.\" Paper Table 2 used ?character ns1:exemplifies :Hybrid_Identity ; ns1:involvedIn ?event.\n# Generalised to any character-concept predicate; the event must share an evidence passage\n# with the mention, so the event is tied to the same moment in the text.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX id: <https://sjkkang.github.io/PKD-RDF-Project/id/>\nSELECT ?characterLabel ?rel ?passage ?eventLabel\nWHERE {\n  VALUES ?concept { <https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect> }\n  ?m a pkd:Mention ; pkd:subject ?character ; pkd:predicate ?rel ;\n     pkd:object ?concept ; pkd:evidence ?passage .\n  ?character rdfs:label ?characterLabel .\n  OPTIONAL { ?character pkd:involvedIn ?event . ?event pkd:evidence ?passage ; rdfs:label ?eventLabel . }\n}\nORDER BY ?passage\n",
+  "columns": [
+   "characterLabel",
+   "rel",
+   "passage",
+   "eventLabel"
+  ],
+  "rows": [
+   {
+    "characterLabel": "Voigt-Kampff test",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015",
+    "eventLabel": "EmpathyTest ch.3 ¶15-15: Nexus-6 brain unit, Rick Deckard, Voigt-Kampff test, Mercerism"
+   },
+   {
+    "characterLabel": "Voigt-Kampff test",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015",
+    "eventLabel": "Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+   },
+   {
+    "characterLabel": "Mercerism",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015",
+    "eventLabel": "EmpathyTest ch.3 ¶15-15: Nexus-6 brain unit, Rick Deckard, Voigt-Kampff test, Mercerism"
+   },
+   {
+    "characterLabel": "Mercerism",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p015",
+    "eventLabel": "Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+   },
+   {
+    "characterLabel": "Mercerism",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch03-p019",
+    "eventLabel": "Fusion ch.3 ¶15-19: Rick Deckard, Mercerism, Wilbur Mercer, Nexus-6 brain unit"
+   },
+   {
+    "characterLabel": "Voigt-Kampff test",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch04-p016",
+    "eventLabel": "EmpathyTest ch.4 ¶12-16: Voigt-Kampff test, Rick Deckard, Dave Holden, Harry Bryant"
+   },
+   {
+    "characterLabel": "empathy box",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch06-p033",
+    "eventLabel": "Fusion ch.6 ¶31-33: empathy box, Mercerism, Wilbur Mercer"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046",
+    "eventLabel": "EmpathyTest ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046",
+    "eventLabel": "Retirement ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046",
+    "eventLabel": "EmpathyTest ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046",
+    "eventLabel": "Retirement ch.11 ¶46-46: Phil Resch, Rick Deckard, Luba Luft, Boneli Reflex-Arc test"
+   },
+   {
+    "characterLabel": "Opera House",
+    "rel": "contextualizes",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch11-p046",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p029",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Mars",
+    "rel": "contextualizes",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p029",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p077",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p087",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p090",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch12-p099",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "empathy box",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch15-p058",
+    "eventLabel": "Fusion ch.15 ¶54-59: Iran Deckard, empathy box, Rick Deckard, Wilbur Mercer"
+   },
+   {
+    "characterLabel": "Penfield mood organ",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch15-p061",
+    "eventLabel": "AnimalCare ch.15 ¶61-61: Rick Deckard, the black Nubian goat, Penfield mood organ"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p050",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p050",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p051",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p051",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch18-p059",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch19-p004",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch21-p041",
+    "eventLabel": "Fusion ch.21 ¶39-41: Wilbur Mercer, the black Nubian goat, Rachael Rosen, Rick Deckard"
+   },
+   {
+    "characterLabel": "empathy box",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch21-p041",
+    "eventLabel": "Fusion ch.21 ¶39-41: Wilbur Mercer, the black Nubian goat, Rachael Rosen, Rick Deckard"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch22-p014",
+    "eventLabel": ""
+   },
+   {
+    "characterLabel": "Penfield mood organ",
+    "rel": "appearsInContextOf",
+    "passage": "https://sjkkang.github.io/PKD-RDF-Project/id/passage/ch22-p030",
+    "eventLabel": ""
+   }
+  ]
+ },
+ "Q4_concept_linkage": {
+  "title": "Q4. Which concepts are discussed together in the criticism, and how?",
+  "notes": [
+   "Paper section IV, \"Linkage Analysis Between Concepts\". Weight = number of 200-word segments."
+  ],
+  "sparql": "# Q4. Which concepts are discussed together in the criticism, and how?\n# Paper section IV, \"Linkage Analysis Between Concepts\". Weight = number of 200-word segments.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?c1Label ?relation ?c2Label ?segments\nWHERE {\n  ?s a rdf:Statement ; rdf:subject ?c1 ; rdf:predicate ?relation ; rdf:object ?c2 ; pkd:weight ?segments .\n  ?c1 rdfs:label ?c1Label . ?c2 rdfs:label ?c2Label .\n}\nORDER BY DESC(?segments)\nLIMIT 40\n",
+  "columns": [
+   "c1Label",
+   "relation",
+   "c2Label",
+   "segments"
+  ],
+  "rows": [
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Animality",
+    "segments": "87"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Cybernetic Enhancement",
+    "segments": "71"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Cyborg Theory",
+    "segments": "67"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Networked Affect",
+    "segments": "50"
+   },
+   {
+    "c1Label": "Cybernetic Enhancement",
+    "relation": "relatedTo",
+    "c2Label": "Networked Affect",
+    "segments": "46"
+   },
+   {
+    "c1Label": "Cybernetic Enhancement",
+    "relation": "relatedTo",
+    "c2Label": "Cyborg Theory",
+    "segments": "44"
+   },
+   {
+    "c1Label": "Biopolitics",
+    "relation": "relatedTo",
+    "c2Label": "Post-Anthropocentrism",
+    "segments": "39"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "criticizes",
+    "c2Label": "Posthuman Animality",
+    "segments": "39"
+   },
+   {
+    "c1Label": "Feminist Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Feminist Posthumanism",
+    "segments": "38"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Feminist Ethics",
+    "segments": "33"
+   },
+   {
+    "c1Label": "Affective Turn",
+    "relation": "relatedTo",
+    "c2Label": "Networked Affect",
+    "segments": "32"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Post-Anthropocentrism",
+    "segments": "29"
+   },
+   {
+    "c1Label": "Post-Anthropocentrism",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Ethics",
+    "segments": "28"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Biopolitics",
+    "segments": "28"
+   },
+   {
+    "c1Label": "Affective Turn",
+    "relation": "relatedTo",
+    "c2Label": "Feminist Ethics",
+    "segments": "22"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Ethics",
+    "segments": "22"
+   },
+   {
+    "c1Label": "Feminist Posthumanism",
+    "relation": "relatedTo",
+    "c2Label": "Post-Anthropocentrism",
+    "segments": "21"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Relational Ontology",
+    "segments": "20"
+   },
+   {
+    "c1Label": "Biopolitics",
+    "relation": "relatedTo",
+    "c2Label": "Eco-Ethics",
+    "segments": "20"
+   },
+   {
+    "c1Label": "Affective Turn",
+    "relation": "relatedTo",
+    "c2Label": "Relational Ontology",
+    "segments": "20"
+   },
+   {
+    "c1Label": "Affective Turn",
+    "relation": "relatedTo",
+    "c2Label": "Cognitive Computing",
+    "segments": "19"
+   },
+   {
+    "c1Label": "Feminist Posthumanism",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Subjectivity",
+    "segments": "19"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Eco-Ethics",
+    "segments": "17"
+   },
+   {
+    "c1Label": "Feminist Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Ethics",
+    "segments": "17"
+   },
+   {
+    "c1Label": "Biopolitics",
+    "relation": "relatedTo",
+    "c2Label": "Feminist Ethics",
+    "segments": "17"
+   },
+   {
+    "c1Label": "Post-Anthropocentrism",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Subjectivity",
+    "segments": "16"
+   },
+   {
+    "c1Label": "Cyborg Theory",
+    "relation": "relatedTo",
+    "c2Label": "Feminist Posthumanism",
+    "segments": "16"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "criticizes",
+    "c2Label": "Post-Anthropocentrism",
+    "segments": "16"
+   },
+   {
+    "c1Label": "Biopolitics",
+    "relation": "relatedTo",
+    "c2Label": "Cybernetic Enhancement",
+    "segments": "15"
+   },
+   {
+    "c1Label": "Embodied Hybridity",
+    "relation": "relatedTo",
+    "c2Label": "Hybrid Identity",
+    "segments": "15"
+   },
+   {
+    "c1Label": "Cyborg Theory",
+    "relation": "relatedTo",
+    "c2Label": "Hybrid Identity",
+    "segments": "15"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Eco-Ethics",
+    "segments": "15"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Hybrid Identity",
+    "segments": "14"
+   },
+   {
+    "c1Label": "Cyborg Theory",
+    "relation": "relatedTo",
+    "c2Label": "Embodied Hybridity",
+    "segments": "14"
+   },
+   {
+    "c1Label": "Animal Ethics",
+    "relation": "criticizes",
+    "c2Label": "Feminist Ethics",
+    "segments": "14"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Embodied Hybridity",
+    "segments": "13"
+   },
+   {
+    "c1Label": "Eco-Ethics",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Ethics",
+    "segments": "13"
+   },
+   {
+    "c1Label": "Affective Turn",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Subjectivity",
+    "segments": "13"
+   },
+   {
+    "c1Label": "Feminist Posthumanism",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Ethics",
+    "segments": "12"
+   },
+   {
+    "c1Label": "Cognitive Computing",
+    "relation": "relatedTo",
+    "c2Label": "Posthuman Subjectivity",
+    "segments": "12"
+   }
+  ]
+ },
+ "Q5_concepts_by_chapter": {
+  "title": "Q5. How does the presence of each concept change across the novel's chapters?",
+  "notes": [],
+  "sparql": "# Q5. How does the presence of each concept change across the novel's chapters?\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?chapterNo ?conceptLabel (COUNT(DISTINCT ?p) AS ?passages)\nWHERE {\n  ?concept a pkd:Concept ; rdfs:label ?conceptLabel ; pkd:isMentionedIn ?p .\n  ?p pkd:inChapter ?ch . ?ch pkd:chapterNumber ?chapterNo .\n}\nGROUP BY ?chapterNo ?conceptLabel\nORDER BY ?chapterNo DESC(?passages)\n",
+  "columns": [
+   "chapterNo",
+   "conceptLabel",
+   "passages"
+  ],
+  "rows": [
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "6"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Animal Ethics",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Affective Turn",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Posthuman Subjectivity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "1",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Animal Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Feminist Posthumanism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "2",
+    "conceptLabel": "Hybrid Identity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Networked Affect",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "3",
+    "conceptLabel": "Animal Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Animal Ethics",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Networked Affect",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Affective Turn",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Cybernetic Enhancement",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Relational Ontology",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Animal Ethics",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Relational Ontology",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Transhumanism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Biopolitics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "6",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "6",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "6",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "6",
+    "conceptLabel": "Relational Ontology",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "7",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "10"
+   },
+   {
+    "chapterNo": "7",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "7",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "7",
+    "conceptLabel": "Animal Ethics",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "7",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "8",
+    "conceptLabel": "Feminist Posthumanism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "8",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "8",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "9",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "9",
+    "conceptLabel": "Animal Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "9",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "9",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "9",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "10",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "10",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "10",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Posthuman Subjectivity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "11",
+    "conceptLabel": "Post-Anthropocentrism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "6"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Networked Affect",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Animal Ethics",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Posthuman Subjectivity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Affective Turn",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Transhumanism",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Post-Anthropocentrism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "12",
+    "conceptLabel": "Hybrid Identity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "13",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "13",
+    "conceptLabel": "Posthuman Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "13",
+    "conceptLabel": "Feminist Posthumanism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "13",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Biopolitics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Animal Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Posthuman Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Posthuman Subjectivity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "14",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Animal Ethics",
+    "passages": "10"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "6"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Networked Affect",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Post-Anthropocentrism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Posthuman Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "15",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Posthuman Subjectivity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Cognitive Computing",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Hybrid Identity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "17",
+    "conceptLabel": "Transhumanism",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "17",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "17",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "17",
+    "conceptLabel": "Animal Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "4"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Networked Affect",
+    "passages": "3"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Feminist Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Relational Ontology",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Posthuman Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Affective Turn",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "18",
+    "conceptLabel": "Animal Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "20",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "20",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Eco-Ethics",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Relational Ontology",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Networked Affect",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "21",
+    "conceptLabel": "Cyborg Theory",
+    "passages": "1"
+   },
+   {
+    "chapterNo": "22",
+    "conceptLabel": "Embodied Hybridity",
+    "passages": "5"
+   },
+   {
+    "chapterNo": "22",
+    "conceptLabel": "Affective Turn",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "22",
+    "conceptLabel": "Posthuman Animality",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "22",
+    "conceptLabel": "Animal Ethics",
+    "passages": "2"
+   },
+   {
+    "chapterNo": "22",
+    "conceptLabel": "Networked Affect",
+    "passages": "2"
+   }
+  ]
+ },
+ "Q6_human_vs_android": {
+  "title": "Q6. Which concepts attach to human characters and which to android characters?",
+  "notes": [],
+  "sparql": "# Q6. Which concepts attach to human characters and which to android characters?\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?kind ?conceptLabel (COUNT(*) AS ?mentions) (COUNT(DISTINCT ?char) AS ?characters)\nWHERE {\n  ?m a pkd:Mention ; pkd:subject ?char ; pkd:object ?concept ; pkd:reviewStatus ?st .\n  FILTER(?st != pkd:rejected)\n  ?char a ?kind . FILTER(?kind IN (pkd:Human, pkd:Android, pkd:Figure))\n  ?concept rdfs:label ?conceptLabel .\n}\nGROUP BY ?kind ?conceptLabel\nORDER BY ?kind DESC(?mentions)\n",
+  "columns": [
+   "kind",
+   "conceptLabel",
+   "mentions",
+   "characters"
+  ],
+  "rows": [
+   {
+    "kind": "Android",
+    "conceptLabel": "Embodied Hybridity",
+    "mentions": "8",
+    "characters": "5"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Animal Ethics",
+    "mentions": "7",
+    "characters": "4"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Cyborg Theory",
+    "mentions": "4",
+    "characters": "4"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Posthuman Ethics",
+    "mentions": "3",
+    "characters": "3"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Networked Affect",
+    "mentions": "3",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Feminist Ethics",
+    "mentions": "2",
+    "characters": "2"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Eco-Ethics",
+    "mentions": "2",
+    "characters": "2"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Cognitive Computing",
+    "mentions": "2",
+    "characters": "2"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Relational Ontology",
+    "mentions": "2",
+    "characters": "2"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Affective Turn",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Posthuman Animality",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Post-Anthropocentrism",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Hybrid Identity",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Posthuman Subjectivity",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Android",
+    "conceptLabel": "Biopolitics",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Relational Ontology",
+    "mentions": "2",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Posthuman Animality",
+    "mentions": "2",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Animal Ethics",
+    "mentions": "2",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Networked Affect",
+    "mentions": "2",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Eco-Ethics",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Cognitive Computing",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Figure",
+    "conceptLabel": "Embodied Hybridity",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Posthuman Animality",
+    "mentions": "19",
+    "characters": "5"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Embodied Hybridity",
+    "mentions": "13",
+    "characters": "5"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Cyborg Theory",
+    "mentions": "12",
+    "characters": "6"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Affective Turn",
+    "mentions": "12",
+    "characters": "7"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Animal Ethics",
+    "mentions": "11",
+    "characters": "6"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Eco-Ethics",
+    "mentions": "10",
+    "characters": "3"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Networked Affect",
+    "mentions": "10",
+    "characters": "3"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Cognitive Computing",
+    "mentions": "7",
+    "characters": "5"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Posthuman Subjectivity",
+    "mentions": "4",
+    "characters": "4"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Transhumanism",
+    "mentions": "3",
+    "characters": "2"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Feminist Ethics",
+    "mentions": "3",
+    "characters": "2"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Post-Anthropocentrism",
+    "mentions": "1",
+    "characters": "1"
+   },
+   {
+    "kind": "Human",
+    "conceptLabel": "Cybernetic Enhancement",
+    "mentions": "1",
+    "characters": "1"
+   }
+  ]
+ },
+ "Q7_evidence": {
+  "title": "Q7. What is the evidence for one character-concept link (default: Rick Deckard, Cyborg Theory)?",
+  "notes": [
+   "Returns passage coordinates, score, cue and review status for every Mention behind the triple."
+  ],
+  "sparql": "# Q7. What is the evidence for one character-concept link (default: Rick Deckard, Cyborg Theory)?\n# Returns passage coordinates, score, cue and review status for every Mention behind the triple.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX id: <https://sjkkang.github.io/PKD-RDF-Project/id/>\nSELECT ?chapterNo ?paragraph ?rel ?similarity ?cue ?status ?posthumanScore\nWHERE {\n  VALUES (?char ?concept) { (<https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard> <https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory>) }\n  ?m a pkd:Mention ; pkd:subject ?char ; pkd:object ?concept ; pkd:predicate ?rel ;\n     pkd:evidence ?p ; pkd:similarity ?similarity ; pkd:cue ?cue ; pkd:reviewStatus ?status .\n  ?p pkd:paragraphNumber ?paragraph ; pkd:inChapter ?ch ; pkd:posthumanScore ?posthumanScore .\n  ?ch pkd:chapterNumber ?chapterNo .\n}\nORDER BY ?chapterNo ?paragraph\n",
+  "columns": [
+   "chapterNo",
+   "paragraph",
+   "rel",
+   "similarity",
+   "cue",
+   "status",
+   "posthumanScore"
+  ],
+  "rows": [
+   {
+    "chapterNo": "4",
+    "paragraph": "30",
+    "rel": "appearsInContextOf",
+    "similarity": "0.3906",
+    "cue": "",
+    "status": "machine",
+    "posthumanScore": "0.6081"
+   },
+   {
+    "chapterNo": "5",
+    "paragraph": "44",
+    "rel": "appearsInContextOf",
+    "similarity": "0.4146",
+    "cue": "",
+    "status": "machine",
+    "posthumanScore": "0.6181"
+   },
+   {
+    "chapterNo": "12",
+    "paragraph": "87",
+    "rel": "appearsInContextOf",
+    "similarity": "0.259",
+    "cue": "",
+    "status": "machine",
+    "posthumanScore": "0.3579"
+   },
+   {
+    "chapterNo": "15",
+    "paragraph": "58",
+    "rel": "appearsInContextOf",
+    "similarity": "0.3241",
+    "cue": "",
+    "status": "machine",
+    "posthumanScore": "0.3369"
+   },
+   {
+    "chapterNo": "16",
+    "paragraph": "2",
+    "rel": "appearsInContextOf",
+    "similarity": "0.2826",
+    "cue": "",
+    "status": "machine",
+    "posthumanScore": "0.2839"
+   }
+  ]
+ },
+ "Q8_events": {
+  "title": "Q8. Which events (tests, retirements, fusions, animal care, revelations) involve which characters?",
+  "notes": [],
+  "sparql": "# Q8. Which events (tests, retirements, fusions, animal care, revelations) involve which characters?\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?type ?chapterNo (COUNT(DISTINCT ?e) AS ?events) (GROUP_CONCAT(DISTINCT ?pLabel; separator=\"; \") AS ?participants)\nWHERE {\n  ?e a ?type ; pkd:occursInChapter ?ch ; pkd:participant ?p .\n  ?type rdfs:subClassOf pkd:Event .\n  ?ch pkd:chapterNumber ?chapterNo .\n  ?p rdfs:label ?pLabel .\n}\nGROUP BY ?type ?chapterNo\nORDER BY ?chapterNo ?type\n",
+  "columns": [
+   "type",
+   "chapterNo",
+   "events",
+   "participants"
+  ],
+  "rows": [
+   {
+    "type": "AnimalCare",
+    "chapterNo": "1",
+    "events": "6",
+    "participants": "Rick Deckard; Rick's electric sheep; Dave Holden; the cat; Barbour; Barbour's Percheron mare; Penfield mood organ"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "1",
+    "events": "1",
+    "participants": "Wilbur Mercer; Rick's electric sheep; the cat"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "1",
+    "events": "1",
+    "participants": "Penfield mood organ; Rick's electric sheep"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "2",
+    "events": "1",
+    "participants": "Wilbur Mercer; J. R. Isidore; empathy box"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "2",
+    "events": "2",
+    "participants": "Wilbur Mercer; J. R. Isidore; empathy box"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "3",
+    "events": "1",
+    "participants": "Rick's electric sheep"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "3",
+    "events": "2",
+    "participants": "Voigt-Kampff test; Rick Deckard; Nexus-6 brain unit; Mercerism"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "3",
+    "events": "1",
+    "participants": "Wilbur Mercer; Voigt-Kampff test; the Rosen owl; Rick Deckard; Nexus-6 brain unit; Mercerism"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "4",
+    "events": "2",
+    "participants": "the Rosen owl; Rachael Rosen; Barbour's Percheron mare"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "4",
+    "events": "6",
+    "participants": "Voigt-Kampff test; Rick Deckard; Max Polokov; Harry Bryant; Dave Holden; Nexus-6 brain unit; Rosen Association; Eldon Rosen; Rachael Rosen"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "4",
+    "events": "1",
+    "participants": "Voigt-Kampff test; Rick Deckard; Max Polokov; Harry Bryant; Dave Holden"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "5",
+    "events": "12",
+    "participants": "Rosen Association; Rick Deckard; Nexus-6 brain unit; Harry Bryant; Eldon Rosen; Voigt-Kampff test; Rachael Rosen; the Rosen owl"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "5",
+    "events": "3",
+    "participants": "the Rosen owl; Rosen Association; Rick Deckard; Rachael Rosen; Eldon Rosen; Nexus-6 brain unit; Voigt-Kampff test"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "5",
+    "events": "2",
+    "participants": "Voigt-Kampff test; Rick Deckard; Eldon Rosen; Rachael Rosen"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "6",
+    "events": "2",
+    "participants": "Wilbur Mercer; Mercerism; empathy box; J. R. Isidore"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "7",
+    "events": "4",
+    "participants": "Milt Borogrove; J. R. Isidore; the cat; Hannibal Sloat"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "7",
+    "events": "1",
+    "participants": "J. R. Isidore; Hannibal Sloat; empathy box; Buster Friendly"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "8",
+    "events": "3",
+    "participants": "Voigt-Kampff test; Rick Deckard; Max Polokov; Dave Holden"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "8",
+    "events": "3",
+    "participants": "Rick Deckard; Max Polokov; Dave Holden; Luba Luft; Harry Bryant"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "9",
+    "events": "4",
+    "participants": "Voigt-Kampff test; Rick Deckard; Luba Luft; Dave Holden"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "9",
+    "events": "1",
+    "participants": "Rick Deckard; Officer Crams"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "9",
+    "events": "3",
+    "participants": "Rick Deckard; Officer Crams; Luba Luft"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "10",
+    "events": "5",
+    "participants": "Voigt-Kampff test; Rick Deckard; Phil Resch; Max Polokov; Garland; Boneli Reflex-Arc test; Officer Crams; Luba Luft"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "10",
+    "events": "1",
+    "participants": "Rick Deckard; Phil Resch; Max Polokov; Luba Luft; Garland"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "11",
+    "events": "3",
+    "participants": "Rick Deckard; Phil Resch; Officer Crams; Max Polokov; Garland; Boneli Reflex-Arc test; Luba Luft"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "11",
+    "events": "3",
+    "participants": "Rick Deckard; Phil Resch; Officer Crams; Max Polokov; Garland; Boneli Reflex-Arc test; Luba Luft"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "11",
+    "events": "2",
+    "participants": "Rick Deckard; Phil Resch"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "12",
+    "events": "7",
+    "participants": "Rick Deckard; Phil Resch; Luba Luft; Garland; Boneli Reflex-Arc test; Voigt-Kampff test; Nexus-6 brain unit"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "12",
+    "events": "2",
+    "participants": "Phil Resch; the black Nubian goat; Luba Luft; Rick Deckard"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "12",
+    "events": "4",
+    "participants": "Phil Resch; Luba Luft; Garland"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "14",
+    "events": "1",
+    "participants": "J. R. Isidore"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "14",
+    "events": "1",
+    "participants": "Roy Baty; Max Polokov; Luba Luft; Irmgard Baty; Garland; Dave Holden"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "14",
+    "events": "2",
+    "participants": "Roy Baty; J. R. Isidore; Pris Stratton; Mercerism"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "15",
+    "events": "10",
+    "participants": "Rick Deckard; the black Nubian goat; Iran Deckard; Harry Bryant; empathy box; Penfield mood organ; the cat; Rick's electric sheep"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "15",
+    "events": "1",
+    "participants": "Voigt-Kampff test"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "15",
+    "events": "5",
+    "participants": "Wilbur Mercer; Rick Deckard; Phil Resch; Mercerism; Iran Deckard; empathy box; the black Nubian goat; Harry Bryant"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "15",
+    "events": "2",
+    "participants": "Rachael Rosen; Nexus-6 brain unit"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "16",
+    "events": "1",
+    "participants": "the black Nubian goat"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "16",
+    "events": "2",
+    "participants": "Voigt-Kampff test; Nexus-6 brain unit; Boneli Reflex-Arc test; Rachael Rosen"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "16",
+    "events": "1",
+    "participants": "Roy Baty; Dave Holden"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "16",
+    "events": "3",
+    "participants": "Roy Baty; Rachael Rosen; Max Polokov; Garland; Pris Stratton"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "16",
+    "events": "1",
+    "participants": "Rachael Rosen; Pris Stratton; Nexus-6 brain unit"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "17",
+    "events": "1",
+    "participants": "Rachael Rosen; the black Nubian goat"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "17",
+    "events": "2",
+    "participants": "Roy Baty; Rachael Rosen; Pris Stratton; Irmgard Baty; Dave Holden"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "18",
+    "events": "2",
+    "participants": "Roy Baty; Pris Stratton; J. R. Isidore; empathy box"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "18",
+    "events": "2",
+    "participants": "Wilbur Mercer; Mercerism; kipple; Irmgard Baty; Buster Friendly; Al Jarry; the spider; Roy Baty"
+   },
+   {
+    "type": "EmpathyTest",
+    "chapterNo": "19",
+    "events": "1",
+    "participants": "Voigt-Kampff test; Roy Baty; Rick Deckard"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "19",
+    "events": "2",
+    "participants": "Wilbur Mercer; Rick Deckard; J. R. Isidore; Pris Stratton; empathy box"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "20",
+    "events": "1",
+    "participants": "the black Nubian goat; Iran Deckard"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "20",
+    "events": "1",
+    "participants": "Wilbur Mercer; Rick Deckard; Buster Friendly"
+   },
+   {
+    "type": "Fusion",
+    "chapterNo": "21",
+    "events": "3",
+    "participants": "Wilbur Mercer; Rick Deckard; Rachael Rosen; the black Nubian goat; empathy box"
+   },
+   {
+    "type": "Retirement",
+    "chapterNo": "21",
+    "events": "1",
+    "participants": "Wilbur Mercer; Rachael Rosen; the black Nubian goat"
+   },
+   {
+    "type": "Revelation",
+    "chapterNo": "21",
+    "events": "1",
+    "participants": "Wilbur Mercer"
+   },
+   {
+    "type": "AnimalCare",
+    "chapterNo": "22",
+    "events": "1",
+    "participants": "Iran Deckard; the toad"
+   }
+  ]
+ },
+ "Q9_concept_cooccurrence": {
+  "title": "Q9. Which concepts appear together, in the novel and in the criticism, more often than chance?",
+  "notes": [
+   "Paper section IV: \"not just the frequency of references but also ... which other concepts tend to co-occur\".",
+   "Lift > 1: the pair shares passages (novel) or 200-word segments (criticism) more than if independent."
+  ],
+  "sparql": "# Q9. Which concepts appear together, in the novel and in the criticism, more often than chance?\n# Paper section IV: \"not just the frequency of references but also ... which other concepts tend to co-occur\".\n# Lift > 1: the pair shares passages (novel) or 200-word segments (criticism) more than if independent.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?corpus ?aLabel ?bLabel ?units ?lift\nWHERE {\n  ?x a pkd:ConceptCooccurrence ; pkd:corpus ?corpus ; pkd:conceptA ?a ; pkd:conceptB ?b ;\n     pkd:count ?units ; pkd:lift ?lift .\n  FILTER(?units >= 3)\n  ?a rdfs:label ?aLabel . ?b rdfs:label ?bLabel .\n}\nORDER BY DESC(?lift)\nLIMIT 40\n",
+  "columns": [
+   "corpus",
+   "aLabel",
+   "bLabel",
+   "units",
+   "lift"
+  ],
+  "rows": [
+   {
+    "corpus": "novel",
+    "aLabel": "Affective Turn",
+    "bLabel": "Posthuman Subjectivity",
+    "units": "3",
+    "lift": "3.6458"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Animal Ethics",
+    "bLabel": "Posthuman Animality",
+    "units": "134",
+    "lift": "3.5175"
+   },
+   {
+    "corpus": "novel",
+    "aLabel": "Affective Turn",
+    "bLabel": "Networked Affect",
+    "units": "8",
+    "lift": "3.1111"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Embodied Hybridity",
+    "bLabel": "Hybrid Identity",
+    "units": "18",
+    "lift": "2.2709"
+   },
+   {
+    "corpus": "novel",
+    "aLabel": "Animal Ethics",
+    "bLabel": "Posthuman Animality",
+    "units": "20",
+    "lift": "2.1368"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cybernetic Enhancement",
+    "bLabel": "Networked Affect",
+    "units": "67",
+    "lift": "1.9098"
+   },
+   {
+    "corpus": "novel",
+    "aLabel": "Cognitive Computing",
+    "bLabel": "Cyborg Theory",
+    "units": "4",
+    "lift": "1.7949"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Post-Anthropocentrism",
+    "bLabel": "Posthuman Ethics",
+    "units": "49",
+    "lift": "1.7332"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Ethics",
+    "bLabel": "Feminist Posthumanism",
+    "units": "53",
+    "lift": "1.733"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cognitive Computing",
+    "bLabel": "Cyborg Theory",
+    "units": "94",
+    "lift": "1.6385"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Biopolitics",
+    "bLabel": "Post-Anthropocentrism",
+    "units": "54",
+    "lift": "1.5892"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Affective Turn",
+    "bLabel": "Relational Ontology",
+    "units": "26",
+    "lift": "1.5596"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Affective Turn",
+    "bLabel": "Networked Affect",
+    "units": "42",
+    "lift": "1.5545"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Posthumanism",
+    "bLabel": "Posthuman Subjectivity",
+    "units": "31",
+    "lift": "1.4815"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Biopolitics",
+    "bLabel": "Eco-Ethics",
+    "units": "29",
+    "lift": "1.479"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cognitive Computing",
+    "bLabel": "Cybernetic Enhancement",
+    "units": "97",
+    "lift": "1.4536"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cognitive Computing",
+    "bLabel": "Networked Affect",
+    "units": "67",
+    "lift": "1.4313"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Posthumanism",
+    "bLabel": "Transhumanism",
+    "units": "18",
+    "lift": "1.3733"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cyborg Theory",
+    "bLabel": "Hybrid Identity",
+    "units": "21",
+    "lift": "1.3523"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cybernetic Enhancement",
+    "bLabel": "Cyborg Theory",
+    "units": "56",
+    "lift": "1.3025"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Post-Anthropocentrism",
+    "bLabel": "Transhumanism",
+    "units": "20",
+    "lift": "1.2908"
+   },
+   {
+    "corpus": "novel",
+    "aLabel": "Eco-Ethics",
+    "bLabel": "Embodied Hybridity",
+    "units": "8",
+    "lift": "1.2727"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Eco-Ethics",
+    "bLabel": "Relational Ontology",
+    "units": "14",
+    "lift": "1.231"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Ethics",
+    "bLabel": "Posthuman Ethics",
+    "units": "30",
+    "lift": "1.2167"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Hybrid Identity",
+    "bLabel": "Relational Ontology",
+    "units": "9",
+    "lift": "1.1511"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Embodied Hybridity",
+    "bLabel": "Posthuman Animality",
+    "units": "15",
+    "lift": "1.117"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Eco-Ethics",
+    "bLabel": "Posthuman Ethics",
+    "units": "18",
+    "lift": "1.1034"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Animal Ethics",
+    "bLabel": "Feminist Ethics",
+    "units": "54",
+    "lift": "1.0924"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Post-Anthropocentrism",
+    "bLabel": "Posthuman Subjectivity",
+    "units": "27",
+    "lift": "1.0915"
+   },
+   {
+    "corpus": "novel",
+    "aLabel": "Cyborg Theory",
+    "bLabel": "Networked Affect",
+    "units": "4",
+    "lift": "1.0769"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Posthumanism",
+    "bLabel": "Post-Anthropocentrism",
+    "units": "37",
+    "lift": "1.0551"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cyborg Theory",
+    "bLabel": "Transhumanism",
+    "units": "15",
+    "lift": "1.0252"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Affective Turn",
+    "bLabel": "Feminist Ethics",
+    "units": "31",
+    "lift": "1.0136"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Feminist Posthumanism",
+    "bLabel": "Posthuman Ethics",
+    "units": "24",
+    "lift": "1.0036"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Networked Affect",
+    "bLabel": "Relational Ontology",
+    "units": "15",
+    "lift": "0.9878"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Posthuman Ethics",
+    "bLabel": "Posthuman Subjectivity",
+    "units": "16",
+    "lift": "0.9484"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cognitive Computing",
+    "bLabel": "Relational Ontology",
+    "units": "27",
+    "lift": "0.9348"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Animal Ethics",
+    "bLabel": "Post-Anthropocentrism",
+    "units": "52",
+    "lift": "0.9175"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Affective Turn",
+    "bLabel": "Posthuman Subjectivity",
+    "units": "18",
+    "lift": "0.8602"
+   },
+   {
+    "corpus": "criticism",
+    "aLabel": "Cyborg Theory",
+    "bLabel": "Embodied Hybridity",
+    "units": "16",
+    "lift": "0.8481"
+   }
+  ]
+ },
+ "Q10_thematic_clusters": {
+  "title": "Q10. Into which thematic clusters do the concepts fall, and how present is each concept in the novel?",
+  "notes": [
+   "Paper Figure 1 (Gephi clusters), as a graph query: Louvain communities of the co-occurrence network."
+  ],
+  "sparql": "# Q10. Into which thematic clusters do the concepts fall, and how present is each concept in the novel?\n# Paper Figure 1 (Gephi clusters), as a graph query: Louvain communities of the co-occurrence network.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?clusterLabel ?conceptLabel (COUNT(DISTINCT ?p) AS ?novelPassages)\nWHERE {\n  ?c pkd:inCluster ?cl ; rdfs:label ?conceptLabel .\n  ?cl rdfs:label ?clusterLabel .\n  OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?p .\n             ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> . }\n}\nGROUP BY ?clusterLabel ?conceptLabel\nORDER BY ?clusterLabel DESC(?novelPassages)\n",
+  "columns": [
+   "clusterLabel",
+   "conceptLabel",
+   "novelPassages"
+  ],
+  "rows": [
+   {
+    "clusterLabel": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+    "conceptLabel": "Embodied Hybridity",
+    "novelPassages": "44"
+   },
+   {
+    "clusterLabel": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+    "conceptLabel": "Posthuman Animality",
+    "novelPassages": "42"
+   },
+   {
+    "clusterLabel": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+    "conceptLabel": "Animal Ethics",
+    "novelPassages": "39"
+   },
+   {
+    "clusterLabel": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+    "conceptLabel": "Eco-Ethics",
+    "novelPassages": "25"
+   },
+   {
+    "clusterLabel": "Cluster 1: Embodied Hybridity / Posthuman Animality",
+    "conceptLabel": "Hybrid Identity",
+    "novelPassages": "3"
+   },
+   {
+    "clusterLabel": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+    "conceptLabel": "Feminist Ethics",
+    "novelPassages": "8"
+   },
+   {
+    "clusterLabel": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+    "conceptLabel": "Posthuman Ethics",
+    "novelPassages": "4"
+   },
+   {
+    "clusterLabel": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+    "conceptLabel": "Post-Anthropocentrism",
+    "novelPassages": "3"
+   },
+   {
+    "clusterLabel": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+    "conceptLabel": "Feminist Posthumanism",
+    "novelPassages": "3"
+   },
+   {
+    "clusterLabel": "Cluster 2: Feminist Ethics / Posthuman Ethics",
+    "conceptLabel": "Biopolitics",
+    "novelPassages": "3"
+   },
+   {
+    "clusterLabel": "Cluster 3: Networked Affect / Affective Turn",
+    "conceptLabel": "Networked Affect",
+    "novelPassages": "25"
+   },
+   {
+    "clusterLabel": "Cluster 3: Networked Affect / Affective Turn",
+    "conceptLabel": "Affective Turn",
+    "novelPassages": "18"
+   },
+   {
+    "clusterLabel": "Cluster 3: Networked Affect / Affective Turn",
+    "conceptLabel": "Posthuman Subjectivity",
+    "novelPassages": "8"
+   },
+   {
+    "clusterLabel": "Cluster 3: Networked Affect / Affective Turn",
+    "conceptLabel": "Relational Ontology",
+    "novelPassages": "5"
+   },
+   {
+    "clusterLabel": "Cluster 4: Cyborg Theory / Cognitive Computing",
+    "conceptLabel": "Cyborg Theory",
+    "novelPassages": "26"
+   },
+   {
+    "clusterLabel": "Cluster 4: Cyborg Theory / Cognitive Computing",
+    "conceptLabel": "Cognitive Computing",
+    "novelPassages": "15"
+   },
+   {
+    "clusterLabel": "Cluster 4: Cyborg Theory / Cognitive Computing",
+    "conceptLabel": "Transhumanism",
+    "novelPassages": "4"
+   },
+   {
+    "clusterLabel": "Cluster 4: Cyborg Theory / Cognitive Computing",
+    "conceptLabel": "Cybernetic Enhancement",
+    "novelPassages": "2"
+   }
+  ]
+ },
+ "Q11_bridge_characters": {
+  "title": "Q11. Which characters bridge thematic clusters?",
+  "notes": [
+   "Paper section IV: \"how certain characters, typically less well-studied, might serve as key bridges",
+   "connecting apparently unrelated thematic clusters\". Betweenness in the entity-concept network."
+  ],
+  "sparql": "# Q11. Which characters bridge thematic clusters?\n# Paper section IV: \"how certain characters, typically less well-studied, might serve as key bridges\n# connecting apparently unrelated thematic clusters\". Betweenness in the entity-concept network.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?label ?kind ?mentions ?concepts ?clustersReached ?betweenness\nWHERE {\n  ?s a pkd:CentralityScore ; pkd:about ?e ; pkd:betweenness ?betweenness ;\n     pkd:clusterSpan ?clustersReached ; pkd:degree ?concepts ; pkd:mentionCount ?mentions .\n  ?e rdfs:label ?label ; a ?cls .\n  FILTER(?cls IN (pkd:Human, pkd:Android, pkd:Figure, pkd:RealAnimal, pkd:ElectricAnimal, pkd:Place, pkd:Technology))\n  BIND(STRAFTER(STR(?cls), \"#\") AS ?kind)\n}\nORDER BY DESC(?betweenness)\nLIMIT 25\n",
+  "columns": [
+   "label",
+   "kind",
+   "mentions",
+   "concepts",
+   "clustersReached",
+   "betweenness"
+  ],
+  "rows": [
+   {
+    "label": "Rick Deckard",
+    "kind": "Human",
+    "mentions": "35",
+    "concepts": "12",
+    "clustersReached": "4",
+    "betweenness": "0.5148"
+   },
+   {
+    "label": "Phil Resch",
+    "kind": "Human",
+    "mentions": "18",
+    "concepts": "9",
+    "clustersReached": "4",
+    "betweenness": "0.0784"
+   },
+   {
+    "label": "Earth",
+    "kind": "Place",
+    "mentions": "12",
+    "concepts": "7",
+    "clustersReached": "3",
+    "betweenness": "0.0686"
+   },
+   {
+    "label": "J. R. Isidore",
+    "kind": "Human",
+    "mentions": "21",
+    "concepts": "9",
+    "clustersReached": "4",
+    "betweenness": "0.0435"
+   },
+   {
+    "label": "Mercerism",
+    "kind": "Technology",
+    "mentions": "9",
+    "concepts": "7",
+    "clustersReached": "3",
+    "betweenness": "0.0405"
+   },
+   {
+    "label": "Wilbur Mercer",
+    "kind": "Figure",
+    "mentions": "11",
+    "concepts": "7",
+    "clustersReached": "3",
+    "betweenness": "0.0269"
+   },
+   {
+    "label": "the cat",
+    "kind": "ElectricAnimal",
+    "mentions": "11",
+    "concepts": "3",
+    "clustersReached": "1",
+    "betweenness": "0.0215"
+   },
+   {
+    "label": "the spider",
+    "kind": "RealAnimal",
+    "mentions": "9",
+    "concepts": "6",
+    "clustersReached": "2",
+    "betweenness": "0.0171"
+   },
+   {
+    "label": "Pris Stratton",
+    "kind": "Android",
+    "mentions": "7",
+    "concepts": "5",
+    "clustersReached": "3",
+    "betweenness": "0.0087"
+   },
+   {
+    "label": "Rachael Rosen",
+    "kind": "Android",
+    "mentions": "10",
+    "concepts": "6",
+    "clustersReached": "4",
+    "betweenness": "0.0065"
+   },
+   {
+    "label": "Seattle",
+    "kind": "Place",
+    "mentions": "2",
+    "concepts": "2",
+    "clustersReached": "2",
+    "betweenness": "0.0006"
+   },
+   {
+    "label": "Garland",
+    "kind": "Android",
+    "mentions": "4",
+    "concepts": "4",
+    "clustersReached": "3",
+    "betweenness": "0.0006"
+   },
+   {
+    "label": "Luba Luft",
+    "kind": "Android",
+    "mentions": "4",
+    "concepts": "4",
+    "clustersReached": "2",
+    "betweenness": "0"
+   },
+   {
+    "label": "Rosen Association",
+    "kind": "Technology",
+    "mentions": "4",
+    "concepts": "3",
+    "clustersReached": "3",
+    "betweenness": "0"
+   },
+   {
+    "label": "the black Nubian goat",
+    "kind": "RealAnimal",
+    "mentions": "10",
+    "concepts": "2",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Nexus-6 brain unit",
+    "kind": "Technology",
+    "mentions": "6",
+    "concepts": "4",
+    "clustersReached": "2",
+    "betweenness": "0"
+   },
+   {
+    "label": "Mrs. Pilsen",
+    "kind": "Human",
+    "mentions": "1",
+    "concepts": "1",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Penfield mood organ",
+    "kind": "Technology",
+    "mentions": "6",
+    "concepts": "3",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Miss Marsten",
+    "kind": "Human",
+    "mentions": "2",
+    "concepts": "2",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Milt Borogrove",
+    "kind": "Human",
+    "mentions": "8",
+    "concepts": "3",
+    "clustersReached": "2",
+    "betweenness": "0"
+   },
+   {
+    "label": "San Francisco",
+    "kind": "Place",
+    "mentions": "1",
+    "concepts": "1",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Mars",
+    "kind": "Place",
+    "mentions": "2",
+    "concepts": "2",
+    "clustersReached": "2",
+    "betweenness": "0"
+   },
+   {
+    "label": "Voigt-Kampff test",
+    "kind": "Technology",
+    "mentions": "8",
+    "concepts": "5",
+    "clustersReached": "3",
+    "betweenness": "0"
+   },
+   {
+    "label": "kipple",
+    "kind": "Technology",
+    "mentions": "1",
+    "concepts": "1",
+    "clustersReached": "1",
+    "betweenness": "0"
+   },
+   {
+    "label": "Roy Baty",
+    "kind": "Android",
+    "mentions": "4",
+    "concepts": "4",
+    "clustersReached": "2",
+    "betweenness": "0"
+   }
+  ]
+ },
+ "Q12_novel_vs_criticism": {
+  "title": "Q12. Where do the novel and the criticism put their weight differently?",
+  "notes": [
+   "Paper section IV: \"the relative closeness of these concerns as they appear in criticism\" and Table 5,",
+   "here as shares: the percentage of novel passages and of critical segments mapped to each concept."
+  ],
+  "sparql": "# Q12. Where do the novel and the criticism put their weight differently?\n# Paper section IV: \"the relative closeness of these concerns as they appear in criticism\" and Table 5,\n# here as shares: the percentage of novel passages and of critical segments mapped to each concept.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?conceptLabel ?novelPassages ?novelShare ?criticismSegments ?criticismShare ?difference\nWHERE {\n  { SELECT (COUNT(DISTINCT ?p) AS ?nTot) WHERE {\n      ?cm a pkd:ConceptMention ; pkd:evidence ?p . ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } }\n  { SELECT (COUNT(DISTINCT ?s) AS ?cTot) WHERE {\n      ?cm a pkd:ConceptMention ; pkd:evidence ?s . ?s pkd:inWork ?w .\n      FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } }\n  ?c a pkd:Concept ; rdfs:label ?conceptLabel ; pkd:mappable true .\n  { SELECT ?c (COUNT(DISTINCT ?p) AS ?novelPassages) WHERE {\n      ?c a pkd:Concept .\n      OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?p .\n                 ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } } GROUP BY ?c }\n  { SELECT ?c (COUNT(DISTINCT ?s) AS ?criticismSegments) WHERE {\n      ?c a pkd:Concept .\n      OPTIONAL { ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?s . ?s pkd:inWork ?w .\n                 FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } } GROUP BY ?c }\n  BIND(ROUND(1000 * ?novelPassages / ?nTot) / 10 AS ?novelShare)\n  BIND(ROUND(1000 * ?criticismSegments / ?cTot) / 10 AS ?criticismShare)\n  BIND(?novelShare - ?criticismShare AS ?difference)\n}\nORDER BY DESC(?difference)\n",
+  "columns": [
+   "conceptLabel",
+   "novelPassages",
+   "novelShare",
+   "criticismSegments",
+   "criticismShare",
+   "difference"
+  ],
+  "rows": [
+   {
+    "conceptLabel": "Embodied Hybridity",
+    "novelPassages": "44",
+    "novelShare": "25.1",
+    "criticismSegments": "147",
+    "criticismShare": "6.6",
+    "difference": "18.5"
+   },
+   {
+    "conceptLabel": "Posthuman Animality",
+    "novelPassages": "42",
+    "novelShare": "24",
+    "criticismSegments": "205",
+    "criticismShare": "9.1",
+    "difference": "14.9"
+   },
+   {
+    "conceptLabel": "Eco-Ethics",
+    "novelPassages": "25",
+    "novelShare": "14.3",
+    "criticismSegments": "176",
+    "criticismShare": "7.8",
+    "difference": "6.5"
+   },
+   {
+    "conceptLabel": "Networked Affect",
+    "novelPassages": "25",
+    "novelShare": "14.3",
+    "criticismSegments": "235",
+    "criticismShare": "10.5",
+    "difference": "3.8"
+   },
+   {
+    "conceptLabel": "Animal Ethics",
+    "novelPassages": "39",
+    "novelShare": "22.3",
+    "criticismSegments": "417",
+    "criticismShare": "18.6",
+    "difference": "3.7"
+   },
+   {
+    "conceptLabel": "Cyborg Theory",
+    "novelPassages": "26",
+    "novelShare": "14.9",
+    "criticismSegments": "288",
+    "criticismShare": "12.8",
+    "difference": "2.1"
+   },
+   {
+    "conceptLabel": "Affective Turn",
+    "novelPassages": "18",
+    "novelShare": "10.3",
+    "criticismSegments": "258",
+    "criticismShare": "11.5",
+    "difference": "-1.2"
+   },
+   {
+    "conceptLabel": "Transhumanism",
+    "novelPassages": "4",
+    "novelShare": "2.3",
+    "criticismSegments": "114",
+    "criticismShare": "5.1",
+    "difference": "-2.8"
+   },
+   {
+    "conceptLabel": "Posthuman Subjectivity",
+    "novelPassages": "8",
+    "novelShare": "4.6",
+    "criticismSegments": "182",
+    "criticismShare": "8.1",
+    "difference": "-3.5"
+   },
+   {
+    "conceptLabel": "Relational Ontology",
+    "novelPassages": "5",
+    "novelShare": "2.9",
+    "criticismSegments": "145",
+    "criticismShare": "6.5",
+    "difference": "-3.6"
+   },
+   {
+    "conceptLabel": "Hybrid Identity",
+    "novelPassages": "3",
+    "novelShare": "1.7",
+    "criticismSegments": "121",
+    "criticismShare": "5.4",
+    "difference": "-3.7"
+   },
+   {
+    "conceptLabel": "Posthuman Ethics",
+    "novelPassages": "4",
+    "novelShare": "2.3",
+    "criticismSegments": "208",
+    "criticismShare": "9.3",
+    "difference": "-7"
+   },
+   {
+    "conceptLabel": "Feminist Ethics",
+    "novelPassages": "8",
+    "novelShare": "4.6",
+    "criticismSegments": "266",
+    "criticismShare": "11.9",
+    "difference": "-7.3"
+   },
+   {
+    "conceptLabel": "Biopolitics",
+    "novelPassages": "3",
+    "novelShare": "1.7",
+    "criticismSegments": "250",
+    "criticismShare": "11.1",
+    "difference": "-9.4"
+   },
+   {
+    "conceptLabel": "Feminist Posthumanism",
+    "novelPassages": "3",
+    "novelShare": "1.7",
+    "criticismSegments": "258",
+    "criticismShare": "11.5",
+    "difference": "-9.8"
+   },
+   {
+    "conceptLabel": "Cognitive Computing",
+    "novelPassages": "15",
+    "novelShare": "8.6",
+    "criticismSegments": "447",
+    "criticismShare": "19.9",
+    "difference": "-11.3"
+   },
+   {
+    "conceptLabel": "Post-Anthropocentrism",
+    "novelPassages": "3",
+    "novelShare": "1.7",
+    "criticismSegments": "305",
+    "criticismShare": "13.6",
+    "difference": "-11.9"
+   },
+   {
+    "conceptLabel": "Cybernetic Enhancement",
+    "novelPassages": "2",
+    "novelShare": "1.1",
+    "criticismSegments": "335",
+    "criticismShare": "14.9",
+    "difference": "-13.8"
+   }
+  ]
+ },
+ "Q13_critic_profiles": {
+  "title": "Q13. Which concepts does each critical source emphasise?",
+  "notes": [
+   "Paper section IV: \"what types of references predominate in scholarly work\" and the range of",
+   "interpretive positions. Share = segments of the source mapped to the concept / all its mapped segments."
+  ],
+  "sparql": "# Q13. Which concepts does each critical source emphasise?\n# Paper section IV: \"what types of references predominate in scholarly work\" and the range of\n# interpretive positions. Share = segments of the source mapped to the concept / all its mapped segments.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?source ?conceptLabel ?segments ?share\nWHERE {\n  { SELECT ?w (COUNT(DISTINCT ?s0) AS ?tot) WHERE {\n      ?cm0 a pkd:ConceptMention ; pkd:evidence ?s0 . ?s0 pkd:inWork ?w .\n      FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } GROUP BY ?w }\n  { SELECT ?w ?c (COUNT(DISTINCT ?s) AS ?segments) WHERE {\n      ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?s . ?s pkd:inWork ?w . } GROUP BY ?w ?c }\n  BIND(ROUND(1000 * ?segments / ?tot) / 10 AS ?share)\n  FILTER(?share >= 20)\n  ?c rdfs:label ?conceptLabel .\n  OPTIONAL { ?w dct:title ?t }\n  BIND(COALESCE(?t, STRAFTER(STR(?w), \"source/\")) AS ?source)\n}\nORDER BY ?source DESC(?share)\n",
+  "columns": [
+   "source",
+   "conceptLabel",
+   "segments",
+   "share"
+  ],
+  "rows": [
+   {
+    "source": "Beyond the Uncanny Valley: Masahiro Mori and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "28",
+    "share": "52.8"
+   },
+   {
+    "source": "Beyond the Uncanny Valley: Masahiro Mori and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Cognitive Computing",
+    "segments": "18",
+    "share": "34"
+   },
+   {
+    "source": "Beyond the Uncanny Valley: Masahiro Mori and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Hybrid Identity",
+    "segments": "13",
+    "share": "24.5"
+   },
+   {
+    "source": "Data and Dick's Deckard: Cyborg as Problematic Signifier",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "24",
+    "share": "75"
+   },
+   {
+    "source": "Data and Dick's Deckard: Cyborg as Problematic Signifier",
+    "conceptLabel": "Cognitive Computing",
+    "segments": "10",
+    "share": "31.3"
+   },
+   {
+    "source": "Do Androids Dream of Electric Sheep? Borders in the Anthropocene",
+    "conceptLabel": "Post-Anthropocentrism",
+    "segments": "16",
+    "share": "59.3"
+   },
+   {
+    "source": "Do Androids Dream of Electric Sheep? Borders in the Anthropocene",
+    "conceptLabel": "Biopolitics",
+    "segments": "12",
+    "share": "44.4"
+   },
+   {
+    "source": "Do Androids Have Nightmares About Electric Sheep? Science Fiction Portrayals of Trauma Manifestations in the Posthuman Subject",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "8",
+    "share": "33.3"
+   },
+   {
+    "source": "Do Androids Have Nightmares About Electric Sheep? Science Fiction Portrayals of Trauma Manifestations in the Posthuman Subject",
+    "conceptLabel": "Transhumanism",
+    "segments": "6",
+    "share": "25"
+   },
+   {
+    "source": "Do Androids Have Nightmares About Electric Sheep? Science Fiction Portrayals of Trauma Manifestations in the Posthuman Subject",
+    "conceptLabel": "Affective Turn",
+    "segments": "5",
+    "share": "20.8"
+   },
+   {
+    "source": "Do Androids Have Nightmares About Electric Sheep? Science Fiction Portrayals of Trauma Manifestations in the Posthuman Subject",
+    "conceptLabel": "Embodied Hybridity",
+    "segments": "5",
+    "share": "20.8"
+   },
+   {
+    "source": "Faith and Bad Faith in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Animal Ethics",
+    "segments": "9",
+    "share": "42.9"
+   },
+   {
+    "source": "Faith and Bad Faith in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Post-Anthropocentrism",
+    "segments": "5",
+    "share": "23.8"
+   },
+   {
+    "source": "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+    "conceptLabel": "Cognitive Computing",
+    "segments": "261",
+    "share": "41.1"
+   },
+   {
+    "source": "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+    "conceptLabel": "Cybernetic Enhancement",
+    "segments": "205",
+    "share": "32.3"
+   },
+   {
+    "source": "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "162",
+    "share": "25.5"
+   },
+   {
+    "source": "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+    "conceptLabel": "Networked Affect",
+    "segments": "141",
+    "share": "22.2"
+   },
+   {
+    "source": "Nonhuman Animals and Hope: Kazuo Ishiguro's Never Let Me Go and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Animal Ethics",
+    "segments": "30",
+    "share": "63.8"
+   },
+   {
+    "source": "Nonhuman Animals and Hope: Kazuo Ishiguro's Never Let Me Go and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Posthuman Animality",
+    "segments": "18",
+    "share": "38.3"
+   },
+   {
+    "source": "Nonhuman Animals and Hope: Kazuo Ishiguro's Never Let Me Go and Philip K. Dick's Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Feminist Ethics",
+    "segments": "10",
+    "share": "21.3"
+   },
+   {
+    "source": "Passionately Posthuman: From Feminist Disidentifications to Postdisciplinary Posthumanities",
+    "conceptLabel": "Animal Ethics",
+    "segments": "19",
+    "share": "79.2"
+   },
+   {
+    "source": "Passionately Posthuman: From Feminist Disidentifications to Postdisciplinary Posthumanities",
+    "conceptLabel": "Feminist Ethics",
+    "segments": "15",
+    "share": "62.5"
+   },
+   {
+    "source": "Posthuman Ethics with Cary Wolfe and Karen Barad: Animal Compassion as Trans-Species Entanglement",
+    "conceptLabel": "Animal Ethics",
+    "segments": "17",
+    "share": "44.7"
+   },
+   {
+    "source": "Posthuman Ethics with Cary Wolfe and Karen Barad: Animal Compassion as Trans-Species Entanglement",
+    "conceptLabel": "Feminist Ethics",
+    "segments": "15",
+    "share": "39.5"
+   },
+   {
+    "source": "Posthuman Ethics with Cary Wolfe and Karen Barad: Animal Compassion as Trans-Species Entanglement",
+    "conceptLabel": "Posthuman Ethics",
+    "segments": "12",
+    "share": "31.6"
+   },
+   {
+    "source": "Posthuman Ethics with Cary Wolfe and Karen Barad: Animal Compassion as Trans-Species Entanglement",
+    "conceptLabel": "Cognitive Computing",
+    "segments": "9",
+    "share": "23.7"
+   },
+   {
+    "source": "Posthuman Ethics: Embodiment and Cultural Theory",
+    "conceptLabel": "Animal Ethics",
+    "segments": "98",
+    "share": "30.5"
+   },
+   {
+    "source": "Posthuman Ethics: Embodiment and Cultural Theory",
+    "conceptLabel": "Affective Turn",
+    "segments": "76",
+    "share": "23.7"
+   },
+   {
+    "source": "Posthuman Sexuality: From Ahumanity to Cosmogenic Desire",
+    "conceptLabel": "Feminist Posthumanism",
+    "segments": "15",
+    "share": "71.4"
+   },
+   {
+    "source": "Posthuman Sexuality: From Ahumanity to Cosmogenic Desire",
+    "conceptLabel": "Feminist Ethics",
+    "segments": "10",
+    "share": "47.6"
+   },
+   {
+    "source": "Posthuman Sexuality: From Ahumanity to Cosmogenic Desire",
+    "conceptLabel": "Posthuman Subjectivity",
+    "segments": "6",
+    "share": "28.6"
+   },
+   {
+    "source": "Speciesism and Species Being in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Animal Ethics",
+    "segments": "21",
+    "share": "60"
+   },
+   {
+    "source": "Speciesism and Species Being in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Eco-Ethics",
+    "segments": "11",
+    "share": "31.4"
+   },
+   {
+    "source": "Speciesism and Species Being in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Post-Anthropocentrism",
+    "segments": "10",
+    "share": "28.6"
+   },
+   {
+    "source": "Speciesism and Species Being in Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Posthuman Animality",
+    "segments": "8",
+    "share": "22.9"
+   },
+   {
+    "source": "The Android and the Animal",
+    "conceptLabel": "Animal Ethics",
+    "segments": "12",
+    "share": "57.1"
+   },
+   {
+    "source": "The Android and the Animal",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "10",
+    "share": "47.6"
+   },
+   {
+    "source": "The Android and the Animal",
+    "conceptLabel": "Embodied Hybridity",
+    "segments": "5",
+    "share": "23.8"
+   },
+   {
+    "source": "The Posthuman",
+    "conceptLabel": "Post-Anthropocentrism",
+    "segments": "153",
+    "share": "41.5"
+   },
+   {
+    "source": "The Posthuman",
+    "conceptLabel": "Biopolitics",
+    "segments": "118",
+    "share": "32"
+   },
+   {
+    "source": "The Posthuman",
+    "conceptLabel": "Feminist Posthumanism",
+    "segments": "102",
+    "share": "27.6"
+   },
+   {
+    "source": "Theorizing Posthumanism",
+    "conceptLabel": "Feminist Posthumanism",
+    "segments": "16",
+    "share": "48.5"
+   },
+   {
+    "source": "Theorizing Posthumanism",
+    "conceptLabel": "Post-Anthropocentrism",
+    "segments": "9",
+    "share": "27.3"
+   },
+   {
+    "source": "Theorizing Posthumanism",
+    "conceptLabel": "Transhumanism",
+    "segments": "7",
+    "share": "21.2"
+   },
+   {
+    "source": "What Is Posthumanism?",
+    "conceptLabel": "Animal Ethics",
+    "segments": "164",
+    "share": "30.5"
+   },
+   {
+    "source": "Where Blade Runner Began: 50 Years of Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Cyborg Theory",
+    "segments": "4",
+    "share": "66.7"
+   },
+   {
+    "source": "Where Blade Runner Began: 50 Years of Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Biopolitics",
+    "segments": "3",
+    "share": "50"
+   },
+   {
+    "source": "Where Blade Runner Began: 50 Years of Do Androids Dream of Electric Sheep?",
+    "conceptLabel": "Cybernetic Enhancement",
+    "segments": "2",
+    "share": "33.3"
+   }
+  ]
+ },
+ "Q14_character_arc": {
+  "title": "Q14. How do a character's concept links change across the novel? (Rachael Rosen; replace the IRI for another.)",
+  "notes": [
+   "Paper section V: a triple such as \"Rachael exemplifies Hybrid Identity\" flattens \"the subtle ways her identity",
+   "evolves\"; chapter-anchored mentions recover the trajectory."
+  ],
+  "sparql": "# Q14. How do a character's concept links change across the novel? (Rachael Rosen; replace the IRI for another.)\n# Paper section V: a triple such as \"Rachael exemplifies Hybrid Identity\" flattens \"the subtle ways her identity\n# evolves\"; chapter-anchored mentions recover the trajectory.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?chapterNo ?conceptLabel ?rel (COUNT(*) AS ?mentions) (MAX(?sim) AS ?bestSimilarity)\nWHERE {\n  ?m a pkd:Mention ; pkd:subject <https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen> ;\n     pkd:predicate ?rel ; pkd:object ?c ; pkd:evidence ?p ; pkd:similarity ?sim ; pkd:reviewStatus ?st .\n  FILTER(?st != pkd:rejected)\n  ?p pkd:inChapter ?ch . ?ch pkd:chapterNumber ?chapterNo .\n  ?c rdfs:label ?conceptLabel .\n}\nGROUP BY ?chapterNo ?conceptLabel ?rel\nORDER BY ?chapterNo DESC(?mentions)\n",
+  "columns": [
+   "chapterNo",
+   "conceptLabel",
+   "rel",
+   "mentions",
+   "bestSimilarity"
+  ],
+  "rows": [
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Relational Ontology",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.2943"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Feminist Ethics",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.2972"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Posthuman Animality",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.3076"
+   },
+   {
+    "chapterNo": "4",
+    "conceptLabel": "Animal Ethics",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.3366"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Animal Ethics",
+    "rel": "appearsInContextOf",
+    "mentions": "2",
+    "bestSimilarity": "0.2714"
+   },
+   {
+    "chapterNo": "5",
+    "conceptLabel": "Embodied Hybridity",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.2882"
+   },
+   {
+    "chapterNo": "16",
+    "conceptLabel": "Embodied Hybridity",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.311"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Embodied Hybridity",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.2573"
+   },
+   {
+    "chapterNo": "19",
+    "conceptLabel": "Cyborg Theory",
+    "rel": "appearsInContextOf",
+    "mentions": "1",
+    "bestSimilarity": "0.2821"
+   }
+  ]
+ },
+ "Q15_concept_hierarchy": {
+  "title": "Q15. How do novel passages and critical segments add up along the concept hierarchy?",
+  "notes": [
+   "Paper section V asks for \"layered ontologies\". Concepts form a SKOS hierarchy (skos:broader); a passage",
+   "mapped to Animal Ethics also counts for Posthuman Ethics and Posthumanism. Umbrella concepts are reached",
+   "only this way."
+  ],
+  "sparql": "# Q15. How do novel passages and critical segments add up along the concept hierarchy?\n# Paper section V asks for \"layered ontologies\". Concepts form a SKOS hierarchy (skos:broader); a passage\n# mapped to Animal Ethics also counts for Posthuman Ethics and Posthumanism. Umbrella concepts are reached\n# only this way.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?conceptLabel ?broaderLabel ?novelPassages ?criticismSegments\nWHERE {\n  ?c a pkd:Concept ; rdfs:label ?conceptLabel .\n  OPTIONAL { ?c skos:broader ?b . ?b rdfs:label ?bl }\n  BIND(COALESCE(?bl, \"(top)\") AS ?broaderLabel)\n  { SELECT ?c (COUNT(DISTINCT ?p) AS ?novelPassages) WHERE {\n      ?c a pkd:Concept .\n      OPTIONAL { ?d skos:broader* ?c . ?cm a pkd:ConceptMention ; pkd:concept ?d ; pkd:evidence ?p .\n                 ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } } GROUP BY ?c }\n  { SELECT ?c (COUNT(DISTINCT ?s) AS ?criticismSegments) WHERE {\n      ?c a pkd:Concept .\n      OPTIONAL { ?d skos:broader* ?c . ?cm a pkd:ConceptMention ; pkd:concept ?d ; pkd:evidence ?s .\n                 ?s pkd:inWork ?w . FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } } GROUP BY ?c }\n}\nORDER BY DESC(?novelPassages)\n",
+  "columns": [
+   "conceptLabel",
+   "broaderLabel",
+   "novelPassages",
+   "criticismSegments"
+  ],
+  "rows": [
+   {
+    "conceptLabel": "Posthumanism",
+    "broaderLabel": "(top)",
+    "novelPassages": "175",
+    "criticismSegments": "2244"
+   },
+   {
+    "conceptLabel": "Posthuman Ethics",
+    "broaderLabel": "Posthumanism",
+    "novelPassages": "73",
+    "criticismSegments": "1058"
+   },
+   {
+    "conceptLabel": "Cyborg Theory",
+    "broaderLabel": "Posthumanism",
+    "novelPassages": "68",
+    "criticismSegments": "501"
+   },
+   {
+    "conceptLabel": "Critical Posthumanism",
+    "broaderLabel": "Posthumanism",
+    "novelPassages": "60",
+    "criticismSegments": "975"
+   },
+   {
+    "conceptLabel": "Post-Anthropocentrism",
+    "broaderLabel": "Critical Posthumanism",
+    "novelPassages": "45",
+    "criticismSegments": "507"
+   },
+   {
+    "conceptLabel": "Embodied Hybridity",
+    "broaderLabel": "Cyborg Theory",
+    "novelPassages": "44",
+    "criticismSegments": "147"
+   },
+   {
+    "conceptLabel": "Posthuman Animality",
+    "broaderLabel": "Post-Anthropocentrism",
+    "novelPassages": "42",
+    "criticismSegments": "205"
+   },
+   {
+    "conceptLabel": "Animal Ethics",
+    "broaderLabel": "Posthuman Ethics",
+    "novelPassages": "39",
+    "criticismSegments": "417"
+   },
+   {
+    "conceptLabel": "Affective Turn",
+    "broaderLabel": "Posthumanism",
+    "novelPassages": "35",
+    "criticismSegments": "451"
+   },
+   {
+    "conceptLabel": "Networked Affect",
+    "broaderLabel": "Affective Turn",
+    "novelPassages": "25",
+    "criticismSegments": "235"
+   },
+   {
+    "conceptLabel": "Eco-Ethics",
+    "broaderLabel": "Posthuman Ethics",
+    "novelPassages": "25",
+    "criticismSegments": "176"
+   },
+   {
+    "conceptLabel": "Transhumanism",
+    "broaderLabel": "Posthumanism",
+    "novelPassages": "21",
+    "criticismSegments": "783"
+   },
+   {
+    "conceptLabel": "Cognitive Computing",
+    "broaderLabel": "Transhumanism",
+    "novelPassages": "15",
+    "criticismSegments": "447"
+   },
+   {
+    "conceptLabel": "Feminist Ethics",
+    "broaderLabel": "Posthuman Ethics",
+    "novelPassages": "8",
+    "criticismSegments": "266"
+   },
+   {
+    "conceptLabel": "Posthuman Subjectivity",
+    "broaderLabel": "Critical Posthumanism",
+    "novelPassages": "8",
+    "criticismSegments": "182"
+   },
+   {
+    "conceptLabel": "Relational Ontology",
+    "broaderLabel": "Critical Posthumanism",
+    "novelPassages": "5",
+    "criticismSegments": "145"
+   },
+   {
+    "conceptLabel": "Biopolitics",
+    "broaderLabel": "Posthuman Ethics",
+    "novelPassages": "3",
+    "criticismSegments": "250"
+   },
+   {
+    "conceptLabel": "Feminist Posthumanism",
+    "broaderLabel": "Critical Posthumanism",
+    "novelPassages": "3",
+    "criticismSegments": "258"
+   },
+   {
+    "conceptLabel": "Hybrid Identity",
+    "broaderLabel": "Cyborg Theory",
+    "novelPassages": "3",
+    "criticismSegments": "121"
+   },
+   {
+    "conceptLabel": "Cybernetic Enhancement",
+    "broaderLabel": "Transhumanism",
+    "novelPassages": "2",
+    "criticismSegments": "335"
+   }
+  ]
+ },
+ "Q16_critics_vs_novel": {
+  "title": "Q16. How do the critics read each character, and does the novel's own text point the same way?",
+  "notes": [
+   "Connects the two halves of the graph, as the paper intended: segments of the nine essays on the novel",
+   "(and full-name mentions in the theory books) that name a character, by concept, beside the number of",
+   "the character's novel mentions for the same concept."
+  ],
+  "sparql": "# Q16. How do the critics read each character, and does the novel's own text point the same way?\n# Connects the two halves of the graph, as the paper intended: segments of the nine essays on the novel\n# (and full-name mentions in the theory books) that name a character, by concept, beside the number of\n# the character's novel mentions for the same concept.\nPREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?characterLabel ?conceptLabel ?criticalSegments ?sources ?novelMentions\nWHERE {\n  { SELECT ?e ?c (SUM(?w) AS ?criticalSegments) (COUNT(DISTINCT ?src) AS ?sources) WHERE {\n      ?r a pkd:CriticalReading ; pkd:character ?e ; pkd:concept ?c ; pkd:weight ?w ; pkd:inWork ?src . }\n    GROUP BY ?e ?c }\n  OPTIONAL { SELECT ?e ?c (COUNT(?m) AS ?nm) WHERE {\n      ?m a pkd:Mention ; pkd:subject ?e ; pkd:object ?c ; pkd:reviewStatus ?st . FILTER(?st != pkd:rejected) }\n    GROUP BY ?e ?c }\n  BIND(COALESCE(?nm, 0) AS ?novelMentions)\n  ?e rdfs:label ?characterLabel . ?c rdfs:label ?conceptLabel .\n}\nORDER BY ?characterLabel DESC(?criticalSegments)\n",
+  "columns": [
+   "characterLabel",
+   "conceptLabel",
+   "criticalSegments",
+   "sources",
+   "novelMentions"
+  ],
+  "rows": [
+   {
+    "characterLabel": "Al Jarry",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Al Jarry",
+    "conceptLabel": "Relational Ontology",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Barbour",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Barbour",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Buster Friendly",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Dave Holden",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Dave Holden",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Garland",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Garland",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Garland",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Hannibal Sloat",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Hannibal Sloat",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Hannibal Sloat",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Hannibal Sloat",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "5",
+    "sources": "4",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "5",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "5",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "4",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "2",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Iran Deckard",
+    "conceptLabel": "Cybernetic Enhancement",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "3"
+   },
+   {
+    "characterLabel": "Irmgard Baty",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "8",
+    "sources": "4",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "6",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "5",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "5",
+    "sources": "4",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "5"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "2",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "J. R. Isidore",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "4",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "4",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "3",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "3",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Luba Luft",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Max Polokov",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "2",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Max Polokov",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Max Polokov",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Max Polokov",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Milt Borogrove",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Milt Borogrove",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "4",
+    "sources": "4",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Phil Resch",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "4",
+    "sources": "4",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "3",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "3",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Relational Ontology",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Pris Stratton",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "4",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "3"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "3",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "3"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "2",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rachael Rosen",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "27",
+    "sources": "6",
+    "novelMentions": "4"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "15",
+    "sources": "3",
+    "novelMentions": "4"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "13",
+    "sources": "5",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "12",
+    "sources": "5",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "12",
+    "sources": "6",
+    "novelMentions": "5"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "11",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "10",
+    "sources": "4",
+    "novelMentions": "5"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "9",
+    "sources": "4",
+    "novelMentions": "4"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "7",
+    "sources": "5",
+    "novelMentions": "4"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "7",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "5",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "5",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Feminist Posthumanism",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Cybernetic Enhancement",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Posthuman Subjectivity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Rick Deckard",
+    "conceptLabel": "Relational Ontology",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Cybernetic Enhancement",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Roy Baty",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Biopolitics",
+    "criticalSegments": "4",
+    "sources": "3",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Eco-Ethics",
+    "criticalSegments": "4",
+    "sources": "2",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Animal Ethics",
+    "criticalSegments": "3",
+    "sources": "3",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Feminist Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Embodied Hybridity",
+    "criticalSegments": "2",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Networked Affect",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Relational Ontology",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Affective Turn",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Post-Anthropocentrism",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Posthuman Ethics",
+    "criticalSegments": "2",
+    "sources": "2",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Cognitive Computing",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "1"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Cyborg Theory",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Hybrid Identity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Posthuman Animality",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "2"
+   },
+   {
+    "characterLabel": "Wilbur Mercer",
+    "conceptLabel": "Posthuman Subjectivity",
+    "criticalSegments": "1",
+    "sources": "1",
+    "novelMentions": "0"
+   }
+  ]
+ }
+}

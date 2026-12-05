@@ -1,0 +1,10 @@
+# Q5. How does the presence of each concept change across the novel's chapters?
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?chapterNo ?conceptLabel (COUNT(DISTINCT ?p) AS ?passages)
+WHERE {
+  ?concept a pkd:Concept ; rdfs:label ?conceptLabel ; pkd:isMentionedIn ?p .
+  ?p pkd:inChapter ?ch . ?ch pkd:chapterNumber ?chapterNo .
+}
+GROUP BY ?chapterNo ?conceptLabel
+ORDER BY ?chapterNo DESC(?passages)

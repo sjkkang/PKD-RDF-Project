@@ -1,0 +1,17 @@
+# Q3. Which characters and events are associated with a concept (default: Networked Affect)?
+# Paper section III: "Queries targeting specific concepts like 'Networked Affect' automatically extracted
+# associated characters and events." Paper Table 2 used ?character ns1:exemplifies :Hybrid_Identity ; ns1:involvedIn ?event.
+# Generalised to any character-concept predicate; the event must share an evidence passage
+# with the mention, so the event is tied to the same moment in the text.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX id: <https://sjkkang.github.io/PKD-RDF-Project/id/>
+SELECT ?characterLabel ?rel ?passage ?eventLabel
+WHERE {
+  VALUES ?concept { <https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect> }
+  ?m a pkd:Mention ; pkd:subject ?character ; pkd:predicate ?rel ;
+     pkd:object ?concept ; pkd:evidence ?passage .
+  ?character rdfs:label ?characterLabel .
+  OPTIONAL { ?character pkd:involvedIn ?event . ?event pkd:evidence ?passage ; rdfs:label ?eventLabel . }
+}
+ORDER BY ?passage

@@ -1,0 +1,6 @@
+chapterNo,paragraph,rel,similarity,cue,status,posthumanScore
+4,30,appearsInContextOf,0.3906,,machine,0.6081
+5,44,appearsInContextOf,0.4146,,machine,0.6181
+12,87,appearsInContextOf,0.259,,machine,0.3579
+15,58,appearsInContextOf,0.3241,,machine,0.3369
+16,2,appearsInContextOf,0.2826,,machine,0.2839

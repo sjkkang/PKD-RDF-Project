@@ -1,0 +1,880 @@
+@prefix ns1: <http://example.org/posthuman#> .
+
+ns1:Ackers ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Al_Jarry ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Amanda ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:featuredIn ns1:mercerism .
+
+ns1:Amanda_Werner ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Ann ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Barbour ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Baty ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Boneli_ReflexArc_Test ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Booster ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Bryant ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Bufonidae ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Buster ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Buster_Friendly ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Busters ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Canada ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Celtic ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Colorado ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Cora_Mercer ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Cortot ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Crams ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:CroMagnon ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:DNS ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Daly_City ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Dave ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Dave_Holden ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Dave_Holdens ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Deckard ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Don_Giovanni ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Donna_Anna ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Drop ns1:linkedTo ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism .
+
+ns1:Earth ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:hostsEvent ns1:empathy_box,
+        ns1:mercerism,
+        ns1:penfield_mood_organ .
+
+ns1:East_Harmony ns1:contextualizes ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Eastern ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:Ed ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Ed_Smith ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Eldon ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Eldon_Rosen ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Elisabeth_Schwarzkopf ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Frank ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Friendly ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Funny ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Garland ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:George_Gleason ns1:linkedTo ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism .
+
+ns1:Gitchel ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Goodby ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Graveson ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Groucho ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Hall_of_Justice ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Hannibal_Sloat ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Hannibal_Sloats ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Hannibal_Sssloat ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Harry ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Harry_Bryant ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Harry_Bryants ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Hasking ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Hitler ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Ho_ho ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Holden ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Hollywood ns1:contextualizes ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:hostsEvent ns1:mercerism .
+
+ns1:Horace ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Horst ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Horst_Hartman ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:However ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Indiana ns1:contextualizes ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Institute_of_Special_Trade_Skills_of_America ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Interspace_Horizons_Day ns1:challenges ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Iran ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:hostsEvent ns1:empathy_box,
+        ns1:mercerism,
+        ns1:penfield_mood_organ .
+
+ns1:Iran_Deckard ns1:challenges ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:featuredIn ns1:penfield_mood_organ .
+
+ns1:Irmgard ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:Irmgard_Baty ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Irmgard_Batys ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Isidore ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:featuredIn ns1:mercerism ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:JR ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:J_R_Isidore ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Jarry ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:questions ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Jesus ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:John_Isidore ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Judy ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Jurassic ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Kampff ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Keerist ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Klugman ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Le_Nozze ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Leningrad ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Lisa_Della_Casa ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Lotte_Lehmann ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Luba ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Luba_Luft ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Luba_Lufts ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Luft ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Lurie_Kampff ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:Maggie_Klugman ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Mann ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Manx ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Mark ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Mars ns1:contextualizes ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Marsten ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Max_Polokov ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Mercer ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Mercerite ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Mexico ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Milt ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Milt_Borogrove ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Miss_Luft ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:penfield_mood_organ ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Miss_Rosen ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Mozart ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Muhe ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:New_America ns1:contextualizes ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:New_England ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:New_New_York ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Northern_California ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Oakes ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Officer_Crams ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:Pamina ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Penfield ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:penfield_mood_organ ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Pentagon ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:Percheron ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Phil_Resch ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Phil_Reschs ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Pilsen ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Polokov ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:penfield_mood_organ ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Polokovbetter ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Pris ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Pris_Stratton ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Proxima ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rachael ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:penfield_mood_organ ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rachael_Rosen ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rachael_RosenRachael ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rachael_Rosens ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Resch ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rick ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism,
+        ns1:penfield_mood_organ ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rick_Deckard ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Rosen ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Rosens ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:linkedTo ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism .
+
+ns1:Roy ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPostAnthropocentrism,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Roy_Baty ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:Russia ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Salander ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Salander_3 ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:San_Francisco ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Santa_Claus ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Seattle ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Siddons ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Sidney ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Sidneys_Animal__Fowl ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Sloat ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Suspends ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Tampico ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:The_Buster_Friendly_Show ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:The_Rosen_Associaion ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:The_Rosen_Association ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Titus_Corning ns1:linkedTo ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism .
+
+ns1:UN ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:featuredIn ns1:mercerism .
+
+ns1:US ns1:contextualizes ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:USA_Mongoose ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:Van_Ness_Pet_Hospitals ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Voigt ns1:linkedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:VoigtKampff ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:VoigtKampff_Empathy_Test ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:featuredIn ns1:mercerism .
+
+ns1:W4 ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:WPO ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:WPO_Ever ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:WWT ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:Wade_Cortot ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Washington ns1:contextualizes ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:Wilbur_Mercer ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:empathy_box,
+        ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Wild ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:Wyoming ns1:contextualizes ns1:httpexampleorgposthumanAnimal_Ethics .
+
+ns1:Zip_click_zip ns1:linkedTo ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism .
+
+ns1:android ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:androidRick_Deckard ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:respiringperspiringfor ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Antarctic_Circle ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Bay ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Buster_Friendly_Show ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Grozzi_Corporations ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Pavlov_Institute ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:the_Rand_Corporation ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:the_Rosen_Association ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:the_San_Francisco_Police_Department ns1:challenges ns1:httpexampleorgposthumanCritical_Posthumanism ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthumanism .
+
+ns1:the_Sol_System ns1:linkedTo ns1:httpexampleorgposthumanPosthuman_Ethics,
+        ns1:httpexampleorgposthumanPosthumanism ;
+    ns1:participatesIn ns1:mercerism ;
+    ns1:questions ns1:httpexampleorgposthumanCritical_Posthumanism,
+        ns1:httpexampleorgposthumanFeminist_Ethics .
+
+ns1:the_Soviet_Union ns1:contextualizes ns1:httpexampleorgposthumanCybernetic_Enhancement,
+        ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Synthetic_Freedom_Fighter ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics ;
+    ns1:connectedTo ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:the_Undeteriorated_Schizophrenic ns1:challenges ns1:httpexampleorgposthumanCybernetic_Enhancement ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:the_United_States ns1:contextualizes ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Van_Ness_Pet_Hospital ns1:challenges ns1:httpexampleorgposthumanAnimal_Ethics,
+        ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory,
+        ns1:httpexampleorgposthumanPosthuman_Ethics .
+
+ns1:the_War_Memorial_Opera_House ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:the_Western_Hemisphere ns1:contextualizes ns1:httpexampleorgposthumanCybernetic_Enhancement .
+
+ns1:the_preCivil_War_Southern ns1:challenges ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:connectedTo ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:vid ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:vita_incerta ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:questions ns1:httpexampleorgposthumanCyborg_Theory .
+
+ns1:ya ns1:linkedTo ns1:httpexampleorgposthumanPostAnthropocentrism ;
+    ns1:questions ns1:httpexampleorgposthumanPostAnthropocentrism .
+
+ns1:yearninghe ns1:linkedTo ns1:httpexampleorgposthumanCyborg_Theory ;
+    ns1:strugglesWith ns1:httpexampleorgposthumanCyborg_Theory .
+

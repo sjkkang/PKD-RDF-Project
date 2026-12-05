@@ -1,0 +1,41 @@
+corpus,aLabel,bLabel,units,lift
+novel,Affective Turn,Posthuman Subjectivity,3,3.6458
+criticism,Animal Ethics,Posthuman Animality,134,3.5175
+novel,Affective Turn,Networked Affect,8,3.1111
+criticism,Embodied Hybridity,Hybrid Identity,18,2.2709
+novel,Animal Ethics,Posthuman Animality,20,2.1368
+criticism,Cybernetic Enhancement,Networked Affect,67,1.9098
+novel,Cognitive Computing,Cyborg Theory,4,1.7949
+criticism,Post-Anthropocentrism,Posthuman Ethics,49,1.7332
+criticism,Feminist Ethics,Feminist Posthumanism,53,1.733
+criticism,Cognitive Computing,Cyborg Theory,94,1.6385
+criticism,Biopolitics,Post-Anthropocentrism,54,1.5892
+criticism,Affective Turn,Relational Ontology,26,1.5596
+criticism,Affective Turn,Networked Affect,42,1.5545
+criticism,Feminist Posthumanism,Posthuman Subjectivity,31,1.4815
+criticism,Biopolitics,Eco-Ethics,29,1.479
+criticism,Cognitive Computing,Cybernetic Enhancement,97,1.4536
+criticism,Cognitive Computing,Networked Affect,67,1.4313
+criticism,Feminist Posthumanism,Transhumanism,18,1.3733
+criticism,Cyborg Theory,Hybrid Identity,21,1.3523
+criticism,Cybernetic Enhancement,Cyborg Theory,56,1.3025
+criticism,Post-Anthropocentrism,Transhumanism,20,1.2908
+novel,Eco-Ethics,Embodied Hybridity,8,1.2727
+criticism,Eco-Ethics,Relational Ontology,14,1.231
+criticism,Feminist Ethics,Posthuman Ethics,30,1.2167
+criticism,Hybrid Identity,Relational Ontology,9,1.1511
+criticism,Embodied Hybridity,Posthuman Animality,15,1.117
+criticism,Eco-Ethics,Posthuman Ethics,18,1.1034
+criticism,Animal Ethics,Feminist Ethics,54,1.0924
+criticism,Post-Anthropocentrism,Posthuman Subjectivity,27,1.0915
+novel,Cyborg Theory,Networked Affect,4,1.0769
+criticism,Feminist Posthumanism,Post-Anthropocentrism,37,1.0551
+criticism,Cyborg Theory,Transhumanism,15,1.0252
+criticism,Affective Turn,Feminist Ethics,31,1.0136
+criticism,Feminist Posthumanism,Posthuman Ethics,24,1.0036
+criticism,Networked Affect,Relational Ontology,15,0.9878
+criticism,Posthuman Ethics,Posthuman Subjectivity,16,0.9484
+criticism,Cognitive Computing,Relational Ontology,27,0.9348
+criticism,Animal Ethics,Post-Anthropocentrism,52,0.9175
+criticism,Affective Turn,Posthuman Subjectivity,18,0.8602
+criticism,Cyborg Theory,Embodied Hybridity,16,0.8481

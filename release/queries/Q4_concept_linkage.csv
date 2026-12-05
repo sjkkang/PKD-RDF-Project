@@ -1,0 +1,41 @@
+c1Label,relation,c2Label,segments
+Animal Ethics,relatedTo,Posthuman Animality,87
+Cognitive Computing,relatedTo,Cybernetic Enhancement,71
+Cognitive Computing,relatedTo,Cyborg Theory,67
+Cognitive Computing,relatedTo,Networked Affect,50
+Cybernetic Enhancement,relatedTo,Networked Affect,46
+Cybernetic Enhancement,relatedTo,Cyborg Theory,44
+Biopolitics,relatedTo,Post-Anthropocentrism,39
+Animal Ethics,criticizes,Posthuman Animality,39
+Feminist Ethics,relatedTo,Feminist Posthumanism,38
+Animal Ethics,relatedTo,Feminist Ethics,33
+Affective Turn,relatedTo,Networked Affect,32
+Animal Ethics,relatedTo,Post-Anthropocentrism,29
+Post-Anthropocentrism,relatedTo,Posthuman Ethics,28
+Animal Ethics,relatedTo,Biopolitics,28
+Affective Turn,relatedTo,Feminist Ethics,22
+Animal Ethics,relatedTo,Posthuman Ethics,22
+Feminist Posthumanism,relatedTo,Post-Anthropocentrism,21
+Cognitive Computing,relatedTo,Relational Ontology,20
+Biopolitics,relatedTo,Eco-Ethics,20
+Affective Turn,relatedTo,Relational Ontology,20
+Affective Turn,relatedTo,Cognitive Computing,19
+Feminist Posthumanism,relatedTo,Posthuman Subjectivity,19
+Cognitive Computing,relatedTo,Eco-Ethics,17
+Feminist Ethics,relatedTo,Posthuman Ethics,17
+Biopolitics,relatedTo,Feminist Ethics,17
+Post-Anthropocentrism,relatedTo,Posthuman Subjectivity,16
+Cyborg Theory,relatedTo,Feminist Posthumanism,16
+Animal Ethics,criticizes,Post-Anthropocentrism,16
+Biopolitics,relatedTo,Cybernetic Enhancement,15
+Embodied Hybridity,relatedTo,Hybrid Identity,15
+Cyborg Theory,relatedTo,Hybrid Identity,15
+Animal Ethics,relatedTo,Eco-Ethics,15
+Cognitive Computing,relatedTo,Hybrid Identity,14
+Cyborg Theory,relatedTo,Embodied Hybridity,14
+Animal Ethics,criticizes,Feminist Ethics,14
+Cognitive Computing,relatedTo,Embodied Hybridity,13
+Eco-Ethics,relatedTo,Posthuman Ethics,13
+Affective Turn,relatedTo,Posthuman Subjectivity,13
+Feminist Posthumanism,relatedTo,Posthuman Ethics,12
+Cognitive Computing,relatedTo,Posthuman Subjectivity,12

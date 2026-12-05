@@ -1,0 +1,170 @@
+@prefix pkd:  <https://sjkkang.github.io/PKD-RDF-Project/ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+<https://sjkkang.github.io/PKD-RDF-Project/ontology>
+    a owl:Ontology ;
+    dct:title "PKD-RDF ontology (v1.1)"@en ;
+    dct:description """Ontology for the RDF knowledge graph of Philip K. Dick's
+Do Androids Dream of Electric Sheep? (1968) described in Kang, "Conceptual Mapping
+and AI-Driven Literary Criticism", Critique and Theory 30.1 (2025): 215-37.
+v1.1 keeps the paper's predicate names (strugglesWith, questions, exemplifies,
+linkedTo, isMentionedIn, relatedTo, criticizes, extends, involvedIn) and builds
+out the structure the paper's queries use: typed entities, passage coordinates,
+reified Mention nodes with scores and provenance, events, a concept hierarchy,
+and critical readings that connect the criticism to the characters."""@en ;
+    owl:versionInfo "1.1.0" ;
+    dct:creator "Sujin Kang" .
+
+# ---------------------------------------------------------------- classes
+
+pkd:Work a owl:Class ; rdfs:label "Work"@en ;
+    rdfs:comment "A literary or critical work."@en .
+pkd:Novel a owl:Class ; rdfs:subClassOf pkd:Work ; rdfs:label "Novel"@en .
+pkd:CriticalSource a owl:Class ; rdfs:subClassOf pkd:Work ; rdfs:label "Critical source"@en ;
+    rdfs:comment "A book, chapter or article of posthumanist theory or criticism on the novel. Only bibliographic data is stored, never its text."@en .
+
+pkd:Chapter a owl:Class ; rdfs:label "Chapter"@en .
+pkd:Passage a owl:Class ; rdfs:label "Passage"@en ;
+    rdfs:comment "A paragraph of a work, identified by chapter and paragraph number. The text itself is not published; pkd:textSha1 lets a reader with a copy check alignment."@en .
+
+pkd:Entity a owl:Class ; rdfs:label "Narrative entity"@en .
+pkd:Character a owl:Class ; rdfs:subClassOf pkd:Entity ; rdfs:label "Character"@en .
+pkd:Human a owl:Class ; rdfs:subClassOf pkd:Character ; rdfs:label "Human"@en .
+pkd:Android a owl:Class ; rdfs:subClassOf pkd:Character ; rdfs:label "Android"@en ;
+    rdfs:comment "A character revealed as an android by the end of the novel. Changing beliefs about status are out of scope for v1.1 (see v2)."@en .
+pkd:Figure a owl:Class ; rdfs:subClassOf pkd:Character ; rdfs:label "Figure"@en ;
+    rdfs:comment "A character whose ontological status the novel leaves open (e.g. Wilbur Mercer)."@en .
+pkd:Animal a owl:Class ; rdfs:subClassOf pkd:Entity ; rdfs:label "Animal"@en .
+pkd:RealAnimal a owl:Class ; rdfs:subClassOf pkd:Animal ; rdfs:label "Real animal"@en .
+pkd:ElectricAnimal a owl:Class ; rdfs:subClassOf pkd:Animal ; rdfs:label "Electric animal"@en .
+pkd:Place a owl:Class ; rdfs:subClassOf pkd:Entity ; rdfs:label "Place"@en .
+pkd:Technology a owl:Class ; rdfs:subClassOf pkd:Entity ; rdfs:label "Technology or institution"@en ;
+    rdfs:comment "Devices, tests and institutions of the storyworld (Voigt-Kampff test, empathy box, mood organ, Mercerism, Rosen Association)."@en .
+
+pkd:Concept a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "Posthumanist concept"@en .
+
+pkd:Mention a owl:Class ; rdfs:label "Mention"@en ;
+    rdfs:comment "A reified, scored character-concept link found in one passage: subject, predicate and object, plus the evidence passage, the similarity score, the lexical cue and the review status."@en .
+pkd:ConceptMention a owl:Class ; rdfs:label "Concept mention"@en ;
+    rdfs:comment "One passage of a work that a concept is mapped to."@en .
+
+pkd:Event a owl:Class ; rdfs:label "Event"@en .
+pkd:EmpathyTest a owl:Class ; rdfs:subClassOf pkd:Event ; rdfs:label "Empathy test (Voigt-Kampff / Boneli)"@en .
+pkd:Retirement a owl:Class ; rdfs:subClassOf pkd:Event ; rdfs:label "Retirement (killing of an android)"@en .
+pkd:Fusion a owl:Class ; rdfs:subClassOf pkd:Event ; rdfs:label "Empathy-box fusion with Mercer"@en .
+pkd:AnimalCare a owl:Class ; rdfs:subClassOf pkd:Event ; rdfs:label "Animal care, purchase or loss"@en .
+pkd:Revelation a owl:Class ; rdfs:subClassOf pkd:Event ; rdfs:label "Revelation of status"@en .
+
+pkd:ReviewStatus a owl:Class ; rdfs:label "Review status"@en .
+pkd:machine a pkd:ReviewStatus ; rdfs:label "machine-generated, not reviewed"@en .
+pkd:accepted a pkd:ReviewStatus ; rdfs:label "accepted by the researcher"@en .
+pkd:rejected a pkd:ReviewStatus ; rdfs:label "rejected by the researcher"@en .
+
+# ---------------------------------------------------------------- structural properties
+
+pkd:inWork a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:label "in work"@en ;
+    rdfs:range pkd:Work .
+pkd:inChapter a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:label "in chapter"@en ;
+    rdfs:domain pkd:Passage ; rdfs:range pkd:Chapter .
+pkd:occursInChapter a owl:ObjectProperty ; rdfs:label "occurs in chapter"@en ;
+    rdfs:domain pkd:Event ; rdfs:range pkd:Chapter .
+pkd:chapterNumber a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:paragraphNumber a owl:DatatypeProperty ; rdfs:domain pkd:Passage ; rdfs:range xsd:integer .
+pkd:textSha1 a owl:DatatypeProperty ; rdfs:domain pkd:Passage ; rdfs:range xsd:string .
+pkd:wordCount a owl:DatatypeProperty ; rdfs:domain pkd:Passage ; rdfs:range xsd:integer .
+pkd:posthumanScore a owl:DatatypeProperty ; rdfs:domain pkd:Passage ; rdfs:range xsd:decimal ;
+    rdfs:comment "Probability from the DistilBERT posthumanism classifier."@en .
+pkd:isPosthumanRelevant a owl:DatatypeProperty ; rdfs:domain pkd:Passage ; rdfs:range xsd:boolean .
+pkd:alias a owl:DatatypeProperty ; rdfs:domain pkd:Entity ; rdfs:range xsd:string .
+pkd:appearsIn a owl:ObjectProperty ; rdfs:label "appears in"@en ;
+    rdfs:domain pkd:Entity ; rdfs:range pkd:Passage .
+
+# ---------------------------------------------------------------- the paper's predicates
+
+pkd:characterConceptRelation a owl:ObjectProperty ; rdfs:label "character-concept relation"@en ;
+    rdfs:range pkd:Concept .
+pkd:strugglesWith a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "struggles with"@en .
+pkd:questions a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "questions"@en .
+pkd:exemplifies a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "exemplifies"@en .
+pkd:linkedTo a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "linked to"@en .
+pkd:symbolizes a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "symbolizes"@en ;
+    rdfs:domain pkd:Animal .
+pkd:contextualizes a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ; rdfs:label "contextualizes"@en ;
+    rdfs:domain pkd:Place .
+
+pkd:isMentionedIn a owl:ObjectProperty ; rdfs:label "is mentioned in"@en ;
+    rdfs:domain pkd:Concept ; rdfs:range pkd:Passage .
+pkd:conceptRelation a owl:ObjectProperty ; rdfs:label "concept-concept relation"@en ;
+    rdfs:domain pkd:Concept ; rdfs:range pkd:Concept .
+pkd:relatedTo a owl:SymmetricProperty ; rdfs:subPropertyOf pkd:conceptRelation, skos:related ; rdfs:label "related to"@en .
+pkd:criticizes a owl:ObjectProperty ; rdfs:subPropertyOf pkd:conceptRelation ; rdfs:label "criticizes"@en .
+pkd:extends a owl:ObjectProperty ; rdfs:subPropertyOf pkd:conceptRelation ; rdfs:label "extends"@en .
+pkd:involvedIn a owl:ObjectProperty ; rdfs:label "involved in"@en ;
+    rdfs:domain pkd:Entity ; rdfs:range pkd:Event .
+
+# ---------------------------------------------------------------- reification and provenance
+
+pkd:subject a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain pkd:Mention ; rdfs:range pkd:Entity .
+pkd:predicate a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain pkd:Mention .
+pkd:object a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain pkd:Mention ; rdfs:range pkd:Concept .
+pkd:concept a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:range pkd:Concept .
+pkd:evidence a owl:ObjectProperty ; rdfs:label "evidence passage"@en ; rdfs:range pkd:Passage .
+pkd:similarity a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Cosine similarity between the passage and the concept definition (all-MiniLM-L6-v2)."@en .
+pkd:rank a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:cue a owl:DatatypeProperty ; rdfs:range xsd:string ;
+    rdfs:comment "The lexical cue that set the predicate (e.g. 'doubt' -> questions). Empty for the default appearsInContextOf."@en .
+pkd:reviewStatus a owl:ObjectProperty ; rdfs:range pkd:ReviewStatus .
+pkd:participant a owl:ObjectProperty ; rdfs:domain pkd:Event ; rdfs:range pkd:Entity .
+pkd:weight a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:definitionSource a owl:DatatypeProperty ; rdfs:domain pkd:Concept ; rdfs:range xsd:string .
+
+# ---------------------------------------------------------------- network analysis (v1.1, pipeline/analyze.py)
+# The analyses of the 2025 paper's section IV: concept co-occurrence, thematic
+# clusters, and characters that bridge clusters. They are derived data: each
+# node carries prov:wasGeneratedBy the analysis activity.
+
+pkd:ConceptCooccurrence a owl:Class ; rdfs:label "Concept co-occurrence"@en ;
+    rdfs:comment "Two concepts mapped to the same novel passage or critical segment, with the number of such units and the lift (observed / expected under independence)."@en .
+pkd:ThematicCluster a owl:Class ; rdfs:label "Thematic cluster"@en ;
+    rdfs:comment "A Louvain community of the concept co-occurrence network (novel and criticism combined, cosine-normalised weights)."@en .
+pkd:CentralityScore a owl:Class ; rdfs:label "Centrality score"@en ;
+    rdfs:comment "Network measures of one entity in the entity-concept network built from non-rejected mentions."@en .
+
+pkd:conceptA a owl:ObjectProperty ; rdfs:domain pkd:ConceptCooccurrence ; rdfs:range pkd:Concept .
+pkd:conceptB a owl:ObjectProperty ; rdfs:domain pkd:ConceptCooccurrence ; rdfs:range pkd:Concept .
+pkd:corpus a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "'novel' or 'criticism'."@en .
+pkd:count a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:lift a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Observed co-occurrence divided by the count expected if the two concepts were independent; above 1 means they appear together more than chance."@en .
+pkd:inCluster a owl:ObjectProperty ; rdfs:domain pkd:Concept ; rdfs:range pkd:ThematicCluster .
+pkd:size a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:about a owl:ObjectProperty ; rdfs:domain pkd:CentralityScore ; rdfs:range pkd:Entity .
+pkd:degree a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:comment "Number of distinct concepts the entity is linked to."@en .
+pkd:mentionCount a owl:DatatypeProperty ; rdfs:range xsd:integer .
+pkd:betweenness a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Normalised betweenness centrality; edge length is 1 / number of mentions."@en .
+pkd:clusterSpan a owl:DatatypeProperty ; rdfs:range xsd:integer ;
+    rdfs:comment "Number of thematic clusters among the concepts the entity is linked to."@en .
+
+# ---------------------------------------------------------------- v1.1 graph revision (relations, attribution, critics)
+
+pkd:appearsInContextOf a owl:ObjectProperty ; rdfs:subPropertyOf pkd:characterConceptRelation ;
+    rdfs:label "appears in a passage about"@en ;
+    rdfs:comment "Default character-concept link: the entity is named in, or next to, the sentence of a paragraph that is closest to the concept's definition. It claims co-presence only; interpretive relations (questions, strugglesWith, exemplifies) are set only when a cue word occurs in that sentence window, and remain candidates until reviewed."@en .
+pkd:anchorSentence a owl:DatatypeProperty ; rdfs:domain pkd:Mention ; rdfs:range xsd:integer ;
+    rdfs:comment "Number of the sentence within the paragraph that is closest to the concept definition."@en .
+pkd:attribution a owl:DatatypeProperty ; rdfs:domain pkd:Mention ; rdfs:range xsd:string ;
+    rdfs:comment "Why the concept was attributed to this entity: anchor sentence, adjacent sentence, pronoun (last named before anchor), only entity in paragraph, sole sentence."@en .
+pkd:mappable a owl:DatatypeProperty ; rdfs:domain pkd:Concept ; rdfs:range xsd:boolean ;
+    rdfs:comment "False for umbrella concepts that passages are not mapped to directly; they are reached through skos:broader."@en .
+pkd:CriticalReading a owl:Class ; rdfs:label "Critical reading"@en ;
+    rdfs:comment "A critical source discusses a character in segments mapped to a concept; weight = number of such segments."@en .
+pkd:character a owl:ObjectProperty ; rdfs:domain pkd:CriticalReading ; rdfs:range pkd:Entity .
+pkd:discussedIn a owl:ObjectProperty ; rdfs:domain pkd:Entity ; rdfs:range pkd:Passage ;
+    rdfs:label "discussed in"@en ; rdfs:comment "The entity is named in a segment of a critical source."@en .

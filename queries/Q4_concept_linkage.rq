@@ -1,0 +1,12 @@
+# Q4. Which concepts are discussed together in the criticism, and how?
+# Paper section IV, "Linkage Analysis Between Concepts". Weight = number of 200-word segments.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?c1Label ?relation ?c2Label ?segments
+WHERE {
+  ?s a rdf:Statement ; rdf:subject ?c1 ; rdf:predicate ?relation ; rdf:object ?c2 ; pkd:weight ?segments .
+  ?c1 rdfs:label ?c1Label . ?c2 rdfs:label ?c2Label .
+}
+ORDER BY DESC(?segments)
+LIMIT 40

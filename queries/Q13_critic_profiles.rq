@@ -1,0 +1,20 @@
+# Q13. Which concepts does each critical source emphasise?
+# Paper section IV: "what types of references predominate in scholarly work" and the range of
+# interpretive positions. Share = segments of the source mapped to the concept / all its mapped segments.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT ?source ?conceptLabel ?segments ?share
+WHERE {
+  { SELECT ?w (COUNT(DISTINCT ?s0) AS ?tot) WHERE {
+      ?cm0 a pkd:ConceptMention ; pkd:evidence ?s0 . ?s0 pkd:inWork ?w .
+      FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } GROUP BY ?w }
+  { SELECT ?w ?c (COUNT(DISTINCT ?s) AS ?segments) WHERE {
+      ?cm a pkd:ConceptMention ; pkd:concept ?c ; pkd:evidence ?s . ?s pkd:inWork ?w . } GROUP BY ?w ?c }
+  BIND(ROUND(1000 * ?segments / ?tot) / 10 AS ?share)
+  FILTER(?share >= 20)
+  ?c rdfs:label ?conceptLabel .
+  OPTIONAL { ?w dct:title ?t }
+  BIND(COALESCE(?t, STRAFTER(STR(?w), "source/")) AS ?source)
+}
+ORDER BY ?source DESC(?share)

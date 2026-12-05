@@ -1,0 +1,13 @@
+# Q7. What is the evidence for one character-concept link (default: Rick Deckard, Cyborg Theory)?
+# Returns passage coordinates, score, cue and review status for every Mention behind the triple.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX id: <https://sjkkang.github.io/PKD-RDF-Project/id/>
+SELECT ?chapterNo ?paragraph ?rel ?similarity ?cue ?status ?posthumanScore
+WHERE {
+  VALUES (?char ?concept) { (<https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard> <https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory>) }
+  ?m a pkd:Mention ; pkd:subject ?char ; pkd:object ?concept ; pkd:predicate ?rel ;
+     pkd:evidence ?p ; pkd:similarity ?similarity ; pkd:cue ?cue ; pkd:reviewStatus ?status .
+  ?p pkd:paragraphNumber ?paragraph ; pkd:inChapter ?ch ; pkd:posthumanScore ?posthumanScore .
+  ?ch pkd:chapterNumber ?chapterNo .
+}
+ORDER BY ?chapterNo ?paragraph

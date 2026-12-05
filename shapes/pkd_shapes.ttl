@@ -1,0 +1,80 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix pkd:  <https://sjkkang.github.io/PKD-RDF-Project/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix shp:  <https://sjkkang.github.io/PKD-RDF-Project/shapes#> .
+
+# Every link in the graph must be traceable to a passage and a score.
+
+shp:MentionShape a sh:NodeShape ;
+    sh:targetClass pkd:Mention ;
+    sh:property [ sh:path pkd:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Entity ] ;
+    sh:property [ sh:path pkd:predicate ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( pkd:strugglesWith pkd:questions pkd:exemplifies pkd:appearsInContextOf pkd:linkedTo pkd:symbolizes pkd:contextualizes ) ] ;
+    sh:property [ sh:path pkd:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Concept ] ;
+    sh:property [ sh:path pkd:evidence ; sh:minCount 1 ; sh:class pkd:Passage ] ;
+    sh:property [ sh:path pkd:similarity ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:minInclusive 0 ; sh:maxInclusive 1 ] ;
+    sh:property [ sh:path pkd:cue ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path pkd:reviewStatus ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( pkd:machine pkd:accepted pkd:rejected ) ] .
+
+shp:PassageShape a sh:NodeShape ;
+    sh:targetClass pkd:Passage ;
+    sh:property [ sh:path pkd:inWork ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path pkd:paragraphNumber ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+    sh:property [ sh:path pkd:wordCount ; sh:minCount 1 ; sh:datatype xsd:integer ] .
+
+shp:NovelPassageShape a sh:NodeShape ;
+    sh:targetSubjectsOf pkd:posthumanScore ;
+    sh:property [ sh:path pkd:inChapter ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Chapter ] ;
+    sh:property [ sh:path pkd:textSha1 ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9a-f]{40}$" ] ;
+    sh:property [ sh:path pkd:posthumanScore ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:minInclusive 0 ; sh:maxInclusive 1 ] .
+
+shp:ConceptShape a sh:NodeShape ;
+    sh:targetClass pkd:Concept ;
+    sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path skos:scopeNote ; sh:minCount 1 ] ;
+    sh:property [ sh:path pkd:definitionSource ; sh:minCount 1 ] .
+
+shp:EntityShape a sh:NodeShape ;
+    sh:targetClass pkd:Entity ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] ;
+    sh:property [ sh:path pkd:alias ; sh:minCount 1 ] .
+
+shp:EventShape a sh:NodeShape ;
+    sh:targetClass pkd:Event ;
+    sh:property [ sh:path pkd:participant ; sh:minCount 1 ; sh:class pkd:Entity ] ;
+    sh:property [ sh:path pkd:evidence ; sh:minCount 1 ; sh:class pkd:Passage ] ;
+    sh:property [ sh:path pkd:occursInChapter ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Chapter ] .
+
+# No literal in the published graph may carry long text (guards against
+# copyrighted passages entering the release).
+shp:NoLongText a sh:NodeShape ;
+    sh:targetSubjectsOf rdfs:comment, skos:scopeNote, rdfs:label, pkd:cue ;
+    sh:property [ sh:path rdfs:label ; sh:maxLength 200 ] ;
+    sh:property [ sh:path skos:scopeNote ; sh:maxLength 400 ] ;
+    sh:property [ sh:path pkd:cue ; sh:maxLength 40 ] .
+
+shp:CooccurrenceShape a sh:NodeShape ;
+    sh:targetClass pkd:ConceptCooccurrence ;
+    sh:property [ sh:path pkd:conceptA ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Concept ] ;
+    sh:property [ sh:path pkd:conceptB ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Concept ] ;
+    sh:property [ sh:path pkd:corpus ; sh:minCount 1 ; sh:in ( "novel" "criticism" ) ] ;
+    sh:property [ sh:path pkd:count ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+    sh:property [ sh:path pkd:lift ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ] .
+
+shp:ClusterShape a sh:NodeShape ;
+    sh:targetClass pkd:ThematicCluster ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] ;
+    sh:property [ sh:path [ sh:inversePath pkd:inCluster ] ; sh:minCount 1 ; sh:class pkd:Concept ] .
+
+shp:CentralityShape a sh:NodeShape ;
+    sh:targetClass pkd:CentralityScore ;
+    sh:property [ sh:path pkd:about ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pkd:Entity ] ;
+    sh:property [ sh:path pkd:betweenness ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path pkd:clusterSpan ; sh:minCount 1 ; sh:datatype xsd:integer ] .

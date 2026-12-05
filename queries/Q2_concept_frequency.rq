@@ -1,0 +1,14 @@
+# Q2. How often is each concept mentioned in the criticism and in the novel?
+# Paper Table 5. Units: 200-word segments of the 17 critical sources; paragraphs of the novel.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?concept ?conceptLabel
+       (COUNT(DISTINCT ?cs) AS ?criticismMentions)
+       (COUNT(DISTINCT ?np) AS ?novelMentions)
+WHERE {
+  ?concept a pkd:Concept ; rdfs:label ?conceptLabel .
+  OPTIONAL { ?concept pkd:isMentionedIn ?cs . ?cs pkd:inWork ?w . ?w a pkd:CriticalSource . }
+  OPTIONAL { ?concept pkd:isMentionedIn ?np . ?np pkd:inWork ?n . ?n a pkd:Novel . }
+}
+GROUP BY ?concept ?conceptLabel
+ORDER BY DESC(?novelMentions)

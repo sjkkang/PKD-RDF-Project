@@ -1,0 +1,55 @@
+type,chapterNo,events,participants
+AnimalCare,1,6,Rick Deckard; Rick's electric sheep; Dave Holden; the cat; Barbour; Barbour's Percheron mare; Penfield mood organ
+Fusion,1,1,Wilbur Mercer; Rick's electric sheep; the cat
+Revelation,1,1,Penfield mood organ; Rick's electric sheep
+EmpathyTest,2,1,Wilbur Mercer; J. R. Isidore; empathy box
+Fusion,2,2,Wilbur Mercer; J. R. Isidore; empathy box
+AnimalCare,3,1,Rick's electric sheep
+EmpathyTest,3,2,Voigt-Kampff test; Rick Deckard; Nexus-6 brain unit; Mercerism
+Fusion,3,1,Wilbur Mercer; Voigt-Kampff test; the Rosen owl; Rick Deckard; Nexus-6 brain unit; Mercerism
+AnimalCare,4,2,the Rosen owl; Rachael Rosen; Barbour's Percheron mare
+EmpathyTest,4,6,Voigt-Kampff test; Rick Deckard; Max Polokov; Harry Bryant; Dave Holden; Nexus-6 brain unit; Rosen Association; Eldon Rosen; Rachael Rosen
+Retirement,4,1,Voigt-Kampff test; Rick Deckard; Max Polokov; Harry Bryant; Dave Holden
+EmpathyTest,5,12,Rosen Association; Rick Deckard; Nexus-6 brain unit; Harry Bryant; Eldon Rosen; Voigt-Kampff test; Rachael Rosen; the Rosen owl
+Retirement,5,3,the Rosen owl; Rosen Association; Rick Deckard; Rachael Rosen; Eldon Rosen; Nexus-6 brain unit; Voigt-Kampff test
+Revelation,5,2,Voigt-Kampff test; Rick Deckard; Eldon Rosen; Rachael Rosen
+Fusion,6,2,Wilbur Mercer; Mercerism; empathy box; J. R. Isidore
+AnimalCare,7,4,Milt Borogrove; J. R. Isidore; the cat; Hannibal Sloat
+Fusion,7,1,J. R. Isidore; Hannibal Sloat; empathy box; Buster Friendly
+EmpathyTest,8,3,Voigt-Kampff test; Rick Deckard; Max Polokov; Dave Holden
+Retirement,8,3,Rick Deckard; Max Polokov; Dave Holden; Luba Luft; Harry Bryant
+EmpathyTest,9,4,Voigt-Kampff test; Rick Deckard; Luba Luft; Dave Holden
+Retirement,9,1,Rick Deckard; Officer Crams
+Revelation,9,3,Rick Deckard; Officer Crams; Luba Luft
+EmpathyTest,10,5,Voigt-Kampff test; Rick Deckard; Phil Resch; Max Polokov; Garland; Boneli Reflex-Arc test; Officer Crams; Luba Luft
+Retirement,10,1,Rick Deckard; Phil Resch; Max Polokov; Luba Luft; Garland
+EmpathyTest,11,3,Rick Deckard; Phil Resch; Officer Crams; Max Polokov; Garland; Boneli Reflex-Arc test; Luba Luft
+Retirement,11,3,Rick Deckard; Phil Resch; Officer Crams; Max Polokov; Garland; Boneli Reflex-Arc test; Luba Luft
+Revelation,11,2,Rick Deckard; Phil Resch
+EmpathyTest,12,7,Rick Deckard; Phil Resch; Luba Luft; Garland; Boneli Reflex-Arc test; Voigt-Kampff test; Nexus-6 brain unit
+Retirement,12,2,Phil Resch; the black Nubian goat; Luba Luft; Rick Deckard
+Revelation,12,4,Phil Resch; Luba Luft; Garland
+EmpathyTest,14,1,J. R. Isidore
+Retirement,14,1,Roy Baty; Max Polokov; Luba Luft; Irmgard Baty; Garland; Dave Holden
+Revelation,14,2,Roy Baty; J. R. Isidore; Pris Stratton; Mercerism
+AnimalCare,15,10,Rick Deckard; the black Nubian goat; Iran Deckard; Harry Bryant; empathy box; Penfield mood organ; the cat; Rick's electric sheep
+EmpathyTest,15,1,Voigt-Kampff test
+Fusion,15,5,Wilbur Mercer; Rick Deckard; Phil Resch; Mercerism; Iran Deckard; empathy box; the black Nubian goat; Harry Bryant
+Retirement,15,2,Rachael Rosen; Nexus-6 brain unit
+AnimalCare,16,1,the black Nubian goat
+EmpathyTest,16,2,Voigt-Kampff test; Nexus-6 brain unit; Boneli Reflex-Arc test; Rachael Rosen
+Fusion,16,1,Roy Baty; Dave Holden
+Retirement,16,3,Roy Baty; Rachael Rosen; Max Polokov; Garland; Pris Stratton
+Revelation,16,1,Rachael Rosen; Pris Stratton; Nexus-6 brain unit
+AnimalCare,17,1,Rachael Rosen; the black Nubian goat
+Retirement,17,2,Roy Baty; Rachael Rosen; Pris Stratton; Irmgard Baty; Dave Holden
+Fusion,18,2,Roy Baty; Pris Stratton; J. R. Isidore; empathy box
+Revelation,18,2,Wilbur Mercer; Mercerism; kipple; Irmgard Baty; Buster Friendly; Al Jarry; the spider; Roy Baty
+EmpathyTest,19,1,Voigt-Kampff test; Roy Baty; Rick Deckard
+Fusion,19,2,Wilbur Mercer; Rick Deckard; J. R. Isidore; Pris Stratton; empathy box
+AnimalCare,20,1,the black Nubian goat; Iran Deckard
+Revelation,20,1,Wilbur Mercer; Rick Deckard; Buster Friendly
+Fusion,21,3,Wilbur Mercer; Rick Deckard; Rachael Rosen; the black Nubian goat; empathy box
+Retirement,21,1,Wilbur Mercer; Rachael Rosen; the black Nubian goat
+Revelation,21,1,Wilbur Mercer
+AnimalCare,22,1,Iran Deckard; the toad

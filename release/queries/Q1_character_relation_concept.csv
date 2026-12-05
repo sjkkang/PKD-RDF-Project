@@ -1,0 +1,93 @@
+char,charLabel,rel,concept,conceptLabel,relCount
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,6
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove,Milt Borogrove,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,6
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat,Hannibal Sloat,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,5
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,5
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,5
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect,Networked Affect,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect,Networked Affect,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,4
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty,Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect,Networked Affect,3
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,3
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,3
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Harry_Bryant,Harry Bryant,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard,Iran Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard,Iran Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect,Networked Affect,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Transhumanism,Transhumanism,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton,Pris Stratton,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton,Pris Stratton,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics,Feminist Ethics,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology,Relational Ontology,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Networked_Affect,Networked Affect,2
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Bill_Barbour,Barbour,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Buster_Friendly,Buster Friendly,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Buster_Friendly,Buster Friendly,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics,Posthuman Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Dave_Holden,Dave Holden,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Dave_Holden,Dave Holden,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Eldon_Rosen,Eldon Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Eldon_Rosen,Eldon Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland,Garland,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland,Garland,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/PostAnthropocentrism,Post-Anthropocentrism,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland,Garland,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Garland,Garland,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity,Posthuman Subjectivity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat,Hannibal Sloat,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat,Hannibal Sloat,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Hannibal_Sloat,Hannibal Sloat,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Harry_Bryant,Harry Bryant,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Iran_Deckard,Iran Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity,Posthuman Subjectivity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty,Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology,Relational Ontology,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty,Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty,Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Irmgard_Baty,Irmgard Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics,Feminist Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity,Posthuman Subjectivity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,questions,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics,Feminist Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,questions,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/John_Isidore,J. R. Isidore,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft,Luba Luft,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Hybrid_Identity,Hybrid Identity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft,Luba Luft,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft,Luba Luft,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Luba_Luft,Luba Luft,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove,Milt Borogrove,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Milt_Borogrove,Milt Borogrove,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Miss_Marsten,Miss Marsten,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Miss_Marsten,Miss Marsten,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Mrs_Pilsen,Mrs. Pilsen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Officer_Crams,Officer Crams,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity,Posthuman Subjectivity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/PostAnthropocentrism,Post-Anthropocentrism,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Phil_Resch,Phil Resch,questions,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton,Pris Stratton,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Affective_Turn,Affective Turn,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton,Pris Stratton,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics,Posthuman Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Pris_Stratton,Pris Stratton,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Biopolitics,Biopolitics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Animality,Posthuman Animality,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Relational_Ontology,Relational Ontology,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cyborg_Theory,Cyborg Theory,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen,Rachael Rosen,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Feminist_Ethics,Feminist Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,questions,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cybernetic_Enhancement,Cybernetic Enhancement,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Transhumanism,Transhumanism,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rick_Deckard,Rick Deckard,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Subjectivity,Posthuman Subjectivity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty,Roy Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty,Roy Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Animal_Ethics,Animal Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty,Roy Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Roy_Baty,Roy Baty,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Posthuman_Ethics,Posthuman Ethics,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Embodied_Hybridity,Embodied Hybridity,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/Cognitive_Computing,Cognitive Computing,1
+https://sjkkang.github.io/PKD-RDF-Project/id/entity/Wilbur_Mercer,Wilbur Mercer,appearsInContextOf,https://sjkkang.github.io/PKD-RDF-Project/id/concept/EcoEthics,Eco-Ethics,1

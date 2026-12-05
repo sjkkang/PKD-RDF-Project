@@ -1,27 +1,10 @@
-# NLP and AI models
-spacy>=3.4.0
-transformers>=4.20.0
-sentence-transformers>=2.2.0
-nltk>=3.7
-torch>=1.12.0
-tqdm>=4.64.0
-
-# Data processing and analysis
-pandas>=1.4.0
-numpy>=1.21.0
-scipy>=1.8.0
-
-# RDF & Semantic Web analysis
-rdflib>=6.0.0
-
-# Visualization 
-matplotlib>=3.5.0
-networkx>=2.8.0
-seaborn>=0.11.0
-
-# Machine learning
-scikit-learn>=1.1.0
-faiss-cpu>=1.7.0
-
-# Utilities
-urllib3>=1.26.0
+# v1.1 pipeline (Python 3.10+). The v1 list is kept in legacy/v1_2025/.
+rdflib>=7.0
+pyshacl>=0.26
+pyoxigraph>=0.4
+networkx>=3.0
+numpy>=1.26
+scikit-learn>=1.4
+onnxruntime>=1.17
+tokenizers>=0.15
+pytest>=8.0

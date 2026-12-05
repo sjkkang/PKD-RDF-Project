@@ -1,0 +1,15 @@
+# Q14. How do a character's concept links change across the novel? (Rachael Rosen; replace the IRI for another.)
+# Paper section V: a triple such as "Rachael exemplifies Hybrid Identity" flattens "the subtle ways her identity
+# evolves"; chapter-anchored mentions recover the trajectory.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?chapterNo ?conceptLabel ?rel (COUNT(*) AS ?mentions) (MAX(?sim) AS ?bestSimilarity)
+WHERE {
+  ?m a pkd:Mention ; pkd:subject <https://sjkkang.github.io/PKD-RDF-Project/id/entity/Rachael_Rosen> ;
+     pkd:predicate ?rel ; pkd:object ?c ; pkd:evidence ?p ; pkd:similarity ?sim ; pkd:reviewStatus ?st .
+  FILTER(?st != pkd:rejected)
+  ?p pkd:inChapter ?ch . ?ch pkd:chapterNumber ?chapterNo .
+  ?c rdfs:label ?conceptLabel .
+}
+GROUP BY ?chapterNo ?conceptLabel ?rel
+ORDER BY ?chapterNo DESC(?mentions)

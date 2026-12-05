@@ -1,0 +1,47 @@
+id,label,class,aliases
+Rick_Deckard,Rick Deckard,Human,Rick Deckard|Rick|Deckard|Mr. Deckard
+Iran_Deckard,Iran Deckard,Human,Iran
+John_Isidore,J. R. Isidore,Human,John Isidore|J. R. Isidore|J.R. Isidore|Isidore
+Harry_Bryant,Harry Bryant,Human,Harry Bryant|Inspector Bryant|Bryant
+Dave_Holden,Dave Holden,Human,Dave Holden|Holden|Dave
+Phil_Resch,Phil Resch,Human,Phil Resch|Resch|Phil
+Hannibal_Sloat,Hannibal Sloat,Human,Hannibal Sloat|Mr. Sloat|Sloat
+Milt_Borogrove,Milt Borogrove,Human,Milt Borogrove|Milt
+Eldon_Rosen,Eldon Rosen,Human,Eldon Rosen
+Bill_Barbour,Barbour,Human,Barbour
+Miss_Marsten,Miss Marsten,Human,Miss Marsten|Marsten
+Mrs_Pilsen,Mrs. Pilsen,Human,Mrs. Pilsen|Pilsen
+Al_Jarry,Al Jarry,Human,Al Jarry|Jarry
+Wilbur_Mercer,Wilbur Mercer,Figure,Wilbur Mercer|Mercer
+Buster_Friendly,Buster Friendly,Android,Buster Friendly|Buster
+Rachael_Rosen,Rachael Rosen,Android,Rachael Rosen|Rachael|Miss Rosen
+Pris_Stratton,Pris Stratton,Android,Pris Stratton|Pris
+Roy_Baty,Roy Baty,Android,Roy Baty|Roy
+Irmgard_Baty,Irmgard Baty,Android,Irmgard Baty|Irmgard|Mrs. Baty
+Luba_Luft,Luba Luft,Android,Luba Luft|Luba|Miss Luft|Luft
+Max_Polokov,Max Polokov,Android,Max Polokov|Polokov|Kadalyi
+Garland,Garland,Android,Inspector Garland|Garland
+Officer_Crams,Officer Crams,Android,Officer Crams|Crams
+Amanda_Werner,Amanda Werner,Android,Amanda Werner
+Nubian_Goat,the black Nubian goat,RealAnimal,goat
+Electric_Sheep,Rick's electric sheep,ElectricAnimal,electric sheep|sheep|Groucho
+Electric_Toad,the toad,ElectricAnimal,toad
+Spider,the spider,RealAnimal,spider
+Rosen_Owl,the Rosen owl,ElectricAnimal,owl
+Judy_Horse,Barbour's Percheron mare,RealAnimal,Percheron|Judy
+Cat,the cat,ElectricAnimal,cat
+San_Francisco,San Francisco,Place,San Francisco
+Earth,Earth,Place,Earth
+Mars,Mars,Place,Mars|Martian
+Seattle,Seattle,Place,Seattle
+Oregon,Oregon,Place,Oregon
+Hall_of_Justice,Hall of Justice,Place,Hall of Justice|Mission Street
+Opera_House,Opera House,Place,Opera House|War Memorial
+Voigt_Kampff_Test,Voigt-Kampff test,Technology,Voigt-Kampff|Voigt Kampff|Voigt
+Boneli_Test,Boneli Reflex-Arc test,Technology,Boneli
+Empathy_Box,empathy box,Technology,empathy box
+Mood_Organ,Penfield mood organ,Technology,mood organ|Penfield
+Mercerism,Mercerism,Technology,Mercerism|Mercerite
+Rosen_Association,Rosen Association,Technology,Rosen Association
+Nexus_6,Nexus-6 brain unit,Technology,Nexus-6|Nexus 6|Nexus
+Kipple,kipple,Technology,kipple

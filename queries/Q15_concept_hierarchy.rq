@@ -1,0 +1,22 @@
+# Q15. How do novel passages and critical segments add up along the concept hierarchy?
+# Paper section V asks for "layered ontologies". Concepts form a SKOS hierarchy (skos:broader); a passage
+# mapped to Animal Ethics also counts for Posthuman Ethics and Posthumanism. Umbrella concepts are reached
+# only this way.
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?conceptLabel ?broaderLabel ?novelPassages ?criticismSegments
+WHERE {
+  ?c a pkd:Concept ; rdfs:label ?conceptLabel .
+  OPTIONAL { ?c skos:broader ?b . ?b rdfs:label ?bl }
+  BIND(COALESCE(?bl, "(top)") AS ?broaderLabel)
+  { SELECT ?c (COUNT(DISTINCT ?p) AS ?novelPassages) WHERE {
+      ?c a pkd:Concept .
+      OPTIONAL { ?d skos:broader* ?c . ?cm a pkd:ConceptMention ; pkd:concept ?d ; pkd:evidence ?p .
+                 ?p pkd:inWork <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES> } } GROUP BY ?c }
+  { SELECT ?c (COUNT(DISTINCT ?s) AS ?criticismSegments) WHERE {
+      ?c a pkd:Concept .
+      OPTIONAL { ?d skos:broader* ?c . ?cm a pkd:ConceptMention ; pkd:concept ?d ; pkd:evidence ?s .
+                 ?s pkd:inWork ?w . FILTER(?w != <https://sjkkang.github.io/PKD-RDF-Project/id/work/DADoES>) } } GROUP BY ?c }
+}
+ORDER BY DESC(?novelPassages)

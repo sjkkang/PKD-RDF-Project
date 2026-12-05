@@ -1,0 +1,26 @@
+{
+ "method": "logistic regression on all-MiniLM-L6-v2 embeddings (light, portable refit of the paper's DistilBERT classifier)",
+ "seed": 20250215,
+ "n_positive": 134,
+ "n_negative": 151,
+ "heldout": {
+  "n": 57,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "novel": {
+  "paragraphs": 1526,
+  "relevant_at_0.5": 43,
+  "score_quantiles": {
+   "0.1": 0.1401,
+   "0.25": 0.1786,
+   "0.5": 0.236,
+   "0.75": 0.3098,
+   "0.9": 0.399,
+   "0.99": 0.5694
+  }
+ },
+ "v1_trainer_state": "distilbert-base-uncased, 5 epochs, batch 8, 155 steps, about 248 train / 61 eval examples, final eval loss 0.0015"
+}

@@ -1,0 +1,12 @@
+# Q8. Which events (tests, retirements, fusions, animal care, revelations) involve which characters?
+PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?type ?chapterNo (COUNT(DISTINCT ?e) AS ?events) (GROUP_CONCAT(DISTINCT ?pLabel; separator="; ") AS ?participants)
+WHERE {
+  ?e a ?type ; pkd:occursInChapter ?ch ; pkd:participant ?p .
+  ?type rdfs:subClassOf pkd:Event .
+  ?ch pkd:chapterNumber ?chapterNo .
+  ?p rdfs:label ?pLabel .
+}
+GROUP BY ?type ?chapterNo
+ORDER BY ?chapterNo ?type
