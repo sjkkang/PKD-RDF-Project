@@ -8468,6 +8468,10893 @@
    ]
   }
  ],
+ "why": {
+  "ch01-p016|Affective_Turn": {
+   "sim": 0.3501,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.8,
+   "n": 10,
+   "a": 6,
+   "asim": 0.4485,
+   "terms": [
+    [
+     "affect",
+     0.176
+    ],
+    [
+     "called",
+     0.036
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.326
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.256
+    ],
+    [
+     "EcoEthics",
+     0.255
+    ]
+   ]
+  },
+  "ch01-p016|Posthuman_Subjectivity": {
+   "sim": 0.3008,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.5,
+   "n": 10,
+   "a": 2,
+   "asim": 0.3303,
+   "terms": [
+    [
+     "intellectually",
+     0.106
+    ],
+    [
+     "feel",
+     0.068
+    ],
+    [
+     "although",
+     0.016
+    ],
+    [
+     "didn't",
+     0.014
+    ],
+    [
+     "emptiness",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.326
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.256
+    ],
+    [
+     "EcoEthics",
+     0.255
+    ]
+   ]
+  },
+  "ch01-p017|Affective_Turn": {
+   "sim": 0.305,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.5,
+   "n": 2,
+   "a": 2,
+   "asim": 0.2848,
+   "terms": [
+    [
+     "despair",
+     0.05
+    ],
+    [
+     "reality",
+     0.043
+    ],
+    [
+     "self-perpetuating",
+     0.033
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.284
+    ],
+    [
+     "EcoEthics",
+     0.212
+    ],
+    [
+     "PostAnthropocentrism",
+     0.195
+    ]
+   ]
+  },
+  "ch01-p017|Posthuman_Subjectivity": {
+   "sim": 0.284,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.3,
+   "n": 2,
+   "a": 2,
+   "asim": 0.4204,
+   "terms": [
+    [
+     "self-perpetuating",
+     0.099
+    ],
+    [
+     "reality",
+     0.078
+    ],
+    [
+     "total",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.284
+    ],
+    [
+     "EcoEthics",
+     0.212
+    ],
+    [
+     "PostAnthropocentrism",
+     0.195
+    ]
+   ]
+  },
+  "ch01-p024|Affective_Turn": {
+   "sim": 0.2744,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.8,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2647,
+   "terms": [
+    [
+     "instinctive",
+     0.05
+    ],
+    [
+     "bleakness",
+     0.011
+    ],
+    [
+     "soul",
+     0.01
+    ],
+    [
+     "overtones",
+     0.006
+    ],
+    [
+     "weight",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.243
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.221
+    ],
+    [
+     "Cognitive_Computing",
+     0.216
+    ]
+   ]
+  },
+  "ch01-p024|Networked_Affect": {
+   "sim": 0.2715,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.3,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2305,
+   "terms": [
+    [
+     "cortex",
+     0.072
+    ],
+    [
+     "wanting",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.243
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.221
+    ],
+    [
+     "Cognitive_Computing",
+     0.216
+    ]
+   ]
+  },
+  "ch01-p028|Posthuman_Animality": {
+   "sim": 0.2709,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.6,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2394,
+   "terms": [
+    [
+     "sheep",
+     0.041
+    ],
+    [
+     "venturing",
+     0.022
+    ],
+    [
+     "grazed",
+     0.019
+    ],
+    [
+     "discussion",
+     0.016
+    ],
+    [
+     "ajax",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.21
+    ],
+    [
+     "Animal_Ethics",
+     0.148
+    ],
+    [
+     "Cognitive_Computing",
+     0.131
+    ]
+   ]
+  },
+  "ch01-p029|Animal_Ethics": {
+   "sim": 0.3004,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.2,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3517,
+   "terms": [
+    [
+     "animals",
+     0.185
+    ],
+    [
+     "consisted",
+     0.017
+    ],
+    [
+     "nosed",
+     0.011
+    ],
+    [
+     "neighbors",
+     0.007
+    ],
+    [
+     "sheep",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Hybrid_Identity",
+     0.185
+    ],
+    [
+     "Embodied_Hybridity",
+     0.174
+    ],
+    [
+     "Cyborg_Theory",
+     0.164
+    ]
+   ]
+  },
+  "ch01-p029|Posthuman_Animality": {
+   "sim": 0.3279,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.4,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3589,
+   "terms": [
+    [
+     "animals",
+     0.133
+    ],
+    [
+     "fakes",
+     0.049
+    ],
+    [
+     "consisted",
+     0.021
+    ],
+    [
+     "sheep",
+     0.018
+    ],
+    [
+     "nosed",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Hybrid_Identity",
+     0.185
+    ],
+    [
+     "Embodied_Hybridity",
+     0.174
+    ],
+    [
+     "Cyborg_Theory",
+     0.164
+    ]
+   ]
+  },
+  "ch01-p035|Animal_Ethics": {
+   "sim": 0.2618,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.2,
+   "n": 8,
+   "a": 3,
+   "asim": 0.4679,
+   "terms": [
+    [
+     "animal",
+     0.164
+    ],
+    [
+     "god",
+     0.048
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.23
+    ],
+    [
+     "EcoEthics",
+     0.212
+    ],
+    [
+     "Feminist_Ethics",
+     0.197
+    ]
+   ]
+  },
+  "ch01-p038|Embodied_Hybridity": {
+   "sim": 0.3078,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.2,
+   "n": 5,
+   "a": 2,
+   "asim": 0.2555,
+   "terms": [
+    [
+     "animals",
+     0.157
+    ],
+    [
+     "fred",
+     0.014
+    ],
+    [
+     "case",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.22
+    ],
+    [
+     "Animal_Ethics",
+     0.195
+    ],
+    [
+     "EcoEthics",
+     0.182
+    ]
+   ]
+  },
+  "ch01-p044|Animal_Ethics": {
+   "sim": 0.2684,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.4,
+   "n": 10,
+   "a": 2,
+   "asim": 0.2405,
+   "terms": [
+    [
+     "sheep",
+     0.179
+    ],
+    [
+     "logic",
+     0.065
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.297
+    ],
+    [
+     "Embodied_Hybridity",
+     0.296
+    ],
+    [
+     "Relational_Ontology",
+     0.237
+    ]
+   ]
+  },
+  "ch01-p044|Posthuman_Animality": {
+   "sim": 0.2901,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.4,
+   "n": 10,
+   "a": 2,
+   "asim": 0.2462,
+   "terms": [
+    [
+     "sheep",
+     0.149
+    ],
+    [
+     "logic",
+     0.014
+    ],
+    [
+     "didn't",
+     0.011
+    ],
+    [
+     "i'd",
+     0.007
+    ],
+    [
+     "old",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.297
+    ],
+    [
+     "Embodied_Hybridity",
+     0.296
+    ],
+    [
+     "Relational_Ontology",
+     0.237
+    ]
+   ]
+  },
+  "ch01-p051|Animal_Ethics": {
+   "sim": 0.2564,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.1,
+   "n": 8,
+   "a": 5,
+   "asim": 0.2501,
+   "terms": [
+    [
+     "animal",
+     0.148
+    ],
+    [
+     "ruminate",
+     0.016
+    ],
+    [
+     "attentively",
+     0.009
+    ],
+    [
+     "oats",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.263
+    ],
+    [
+     "EcoEthics",
+     0.219
+    ],
+    [
+     "Biopolitics",
+     0.097
+    ]
+   ]
+  },
+  "ch01-p051|Posthuman_Animality": {
+   "sim": 0.2667,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.4,
+   "n": 8,
+   "a": 5,
+   "asim": 0.2434,
+   "terms": [
+    [
+     "animal",
+     0.114
+    ],
+    [
+     "ruminate",
+     0.034
+    ],
+    [
+     "oats",
+     0.022
+    ],
+    [
+     "attentively",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.263
+    ],
+    [
+     "EcoEthics",
+     0.219
+    ],
+    [
+     "Biopolitics",
+     0.097
+    ]
+   ]
+  },
+  "ch01-p056|Animal_Ethics": {
+   "sim": 0.3364,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.1,
+   "n": 4,
+   "a": 3,
+   "asim": 0.5401,
+   "terms": [
+    [
+     "animal",
+     0.289
+    ],
+    [
+     "people",
+     0.021
+    ],
+    [
+     "consider",
+     0.017
+    ],
+    [
+     "immoral",
+     0.016
+    ],
+    [
+     "care",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.248
+    ],
+    [
+     "Feminist_Ethics",
+     0.245
+    ],
+    [
+     "Posthuman_Ethics",
+     0.2
+    ]
+   ]
+  },
+  "ch01-p056|Posthuman_Animality": {
+   "sim": 0.2561,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.3,
+   "n": 4,
+   "a": 3,
+   "asim": 0.3364,
+   "terms": [
+    [
+     "animal",
+     0.209
+    ],
+    [
+     "people",
+     0.021
+    ],
+    [
+     "care",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.248
+    ],
+    [
+     "Feminist_Ethics",
+     0.245
+    ],
+    [
+     "Posthuman_Ethics",
+     0.2
+    ]
+   ]
+  },
+  "ch01-p057|Posthuman_Animality": {
+   "sim": 0.2575,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.5,
+   "n": 6,
+   "a": 2,
+   "asim": 0.2759,
+   "terms": [
+    [
+     "animal",
+     0.303
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.27
+    ],
+    [
+     "Animal_Ethics",
+     0.2
+    ],
+    [
+     "Cyborg_Theory",
+     0.192
+    ]
+   ]
+  },
+  "ch01-p057|EcoEthics": {
+   "sim": 0.2556,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 96.6,
+   "n": 6,
+   "a": 1,
+   "asim": 0.2108,
+   "terms": [
+    [
+     "futilely",
+     0.048
+    ],
+    [
+     "rick",
+     0.041
+    ],
+    [
+     "god",
+     0.028
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.27
+    ],
+    [
+     "Animal_Ethics",
+     0.2
+    ],
+    [
+     "Cyborg_Theory",
+     0.192
+    ]
+   ]
+  },
+  "ch02-p004|Hybrid_Identity": {
+   "sim": 0.3518,
+   "tau": 0.2526,
+   "mean": 0.0365,
+   "pct": 99.9,
+   "n": 16,
+   "a": 4,
+   "asim": 0.2853,
+   "terms": [
+    [
+     "subtypes",
+     0.028
+    ],
+    [
+     "understanding",
+     0.026
+    ],
+    [
+     "emigrant",
+     0.023
+    ],
+    [
+     "possession",
+     0.018
+    ],
+    [
+     "subtype",
+     0.017
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.382
+    ],
+    [
+     "Biopolitics",
+     0.353
+    ],
+    [
+     "EcoEthics",
+     0.338
+    ]
+   ]
+  },
+  "ch02-p004|Animal_Ethics": {
+   "sim": 0.3465,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.3,
+   "n": 16,
+   "a": 1,
+   "asim": 0.2645,
+   "terms": [
+    [
+     "owls",
+     0.043
+    ],
+    [
+     "birds",
+     0.023
+    ],
+    [
+     "grasped",
+     0.014
+    ],
+    [
+     "understood",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.382
+    ],
+    [
+     "Biopolitics",
+     0.353
+    ],
+    [
+     "EcoEthics",
+     0.338
+    ]
+   ]
+  },
+  "ch02-p007|Cyborg_Theory": {
+   "sim": 0.3785,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.5,
+   "n": 2,
+   "a": 2,
+   "asim": 0.4217,
+   "terms": [
+    [
+     "robot",
+     0.106
+    ],
+    [
+     "body",
+     0.021
+    ],
+    [
+     "loyal",
+     0.014
+    ],
+    [
+     "alonegiven",
+     0.009
+    ],
+    [
+     "hands",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.314
+    ],
+    [
+     "PostAnthropocentrism",
+     0.308
+    ],
+    [
+     "Cognitive_Computing",
+     0.258
+    ]
+   ]
+  },
+  "ch02-p007|Feminist_Posthumanism": {
+   "sim": 0.3155,
+   "tau": 0.2526,
+   "mean": 0.0583,
+   "pct": 99.7,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3017,
+   "terms": [
+    [
+     "alonegiven",
+     0.021
+    ],
+    [
+     "body",
+     0.016
+    ],
+    [
+     "servants",
+     0.013
+    ],
+    [
+     "man",
+     0.009
+    ],
+    [
+     "humanoid",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.314
+    ],
+    [
+     "PostAnthropocentrism",
+     0.308
+    ],
+    [
+     "Cognitive_Computing",
+     0.258
+    ]
+   ]
+  },
+  "ch02-p011|Posthuman_Animality": {
+   "sim": 0.3133,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.1,
+   "n": 13,
+   "a": 6,
+   "asim": 0.3094,
+   "terms": [
+    [
+     "human",
+     0.083
+    ],
+    [
+     "accepted",
+     0.038
+    ],
+    [
+     "false-animal",
+     0.031
+    ],
+    [
+     "gothic",
+     0.027
+    ],
+    [
+     "pet",
+     0.02
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.23
+    ],
+    [
+     "Animal_Ethics",
+     0.192
+    ],
+    [
+     "Cyborg_Theory",
+     0.191
+    ]
+   ]
+  },
+  "ch02-p014|EcoEthics": {
+   "sim": 0.2958,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 98.1,
+   "n": 12,
+   "a": 10,
+   "asim": 0.3028,
+   "terms": [
+    [
+     "greed",
+     0.083
+    ],
+    [
+     "world",
+     0.039
+    ],
+    [
+     "rein",
+     0.027
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.225
+    ],
+    [
+     "Posthuman_Animality",
+     0.217
+    ],
+    [
+     "Affective_Turn",
+     0.179
+    ]
+   ]
+  },
+  "ch02-p014|Embodied_Hybridity": {
+   "sim": 0.2735,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.9,
+   "n": 12,
+   "a": 6,
+   "asim": 0.2867,
+   "terms": [
+    [
+     "object",
+     0.053
+    ],
+    [
+     "emerge",
+     0.051
+    ],
+    [
+     "tangible",
+     0.021
+    ],
+    [
+     "every",
+     0.014
+    ],
+    [
+     "within",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.225
+    ],
+    [
+     "Posthuman_Animality",
+     0.217
+    ],
+    [
+     "Affective_Turn",
+     0.179
+    ]
+   ]
+  },
+  "ch02-p015|EcoEthics": {
+   "sim": 0.3663,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.8,
+   "n": 8,
+   "a": 3,
+   "asim": 0.2683,
+   "terms": [
+    [
+     "isidore",
+     0.148
+    ],
+    [
+     "thought",
+     0.111
+    ],
+    [
+     "question",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.265
+    ],
+    [
+     "Networked_Affect",
+     0.239
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.232
+    ]
+   ]
+  },
+  "ch02-p015|Embodied_Hybridity": {
+   "sim": 0.3403,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.3,
+   "n": 8,
+   "a": 2,
+   "asim": 0.3433,
+   "terms": [
+    [
+     "biological",
+     0.033
+    ],
+    [
+     "sensory",
+     0.031
+    ],
+    [
+     "generated",
+     0.012
+    ],
+    [
+     "identity",
+     0.007
+    ],
+    [
+     "apparatus",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.265
+    ],
+    [
+     "Networked_Affect",
+     0.239
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.232
+    ]
+   ]
+  },
+  "ch02-p017|EcoEthics": {
+   "sim": 0.3063,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 98.6,
+   "n": 7,
+   "a": 4,
+   "asim": 0.285,
+   "terms": [
+    [
+     "god",
+     0.021
+    ],
+    [
+     "thought",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Ethics",
+     0.24
+    ],
+    [
+     "Posthuman_Animality",
+     0.236
+    ],
+    [
+     "Animal_Ethics",
+     0.235
+    ]
+   ]
+  },
+  "ch02-p017|Embodied_Hybridity": {
+   "sim": 0.2637,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.2,
+   "n": 7,
+   "a": 7,
+   "asim": 0.2577,
+   "terms": [
+    [
+     "empathy",
+     0.045
+    ],
+    [
+     "living",
+     0.033
+    ],
+    [
+     "grasp",
+     0.027
+    ],
+    [
+     "handles",
+     0.027
+    ],
+    [
+     "black",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Ethics",
+     0.24
+    ],
+    [
+     "Posthuman_Animality",
+     0.236
+    ],
+    [
+     "Animal_Ethics",
+     0.235
+    ]
+   ]
+  },
+  "ch02-p018|Embodied_Hybridity": {
+   "sim": 0.2937,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.4,
+   "n": 9,
+   "a": 4,
+   "asim": 0.2716,
+   "terms": [
+    [
+     "tufts",
+     0.022
+    ],
+    [
+     "bonelike",
+     0.02
+    ],
+    [
+     "once",
+     0.014
+    ],
+    [
+     "visual",
+     0.013
+    ],
+    [
+     "ascent",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.214
+    ],
+    [
+     "Affective_Turn",
+     0.212
+    ],
+    [
+     "Posthuman_Animality",
+     0.208
+    ]
+   ]
+  },
+  "ch02-p018|EcoEthics": {
+   "sim": 0.2691,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.1,
+   "n": 9,
+   "a": 9,
+   "asim": 0.2607,
+   "terms": [
+    [
+     "empathy",
+     0.068
+    ],
+    [
+     "scraped",
+     0.015
+    ],
+    [
+     "earth's",
+     0.013
+    ],
+    [
+     "haze",
+     0.011
+    ],
+    [
+     "purchase",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.214
+    ],
+    [
+     "Affective_Turn",
+     0.212
+    ],
+    [
+     "Posthuman_Animality",
+     0.208
+    ]
+   ]
+  },
+  "ch02-p019|Cognitive_Computing": {
+   "sim": 0.343,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.7,
+   "n": 11,
+   "a": 3,
+   "asim": 0.3235,
+   "terms": [
+    [
+     "brain",
+     0.066
+    ],
+    [
+     "thoughts",
+     0.038
+    ],
+    [
+     "existences",
+     0.034
+    ],
+    [
+     "incorporated",
+     0.027
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.322
+    ],
+    [
+     "Posthuman_Animality",
+     0.272
+    ],
+    [
+     "Cyborg_Theory",
+     0.26
+    ]
+   ]
+  },
+  "ch02-p019|EcoEthics": {
+   "sim": 0.3401,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.7,
+   "n": 11,
+   "a": 3,
+   "asim": 0.2468,
+   "terms": [
+    [
+     "existences",
+     0.037
+    ],
+    [
+     "brain",
+     0.02
+    ],
+    [
+     "thoughts",
+     0.018
+    ],
+    [
+     "individual",
+     0.013
+    ],
+    [
+     "many",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.322
+    ],
+    [
+     "Posthuman_Animality",
+     0.272
+    ],
+    [
+     "Cyborg_Theory",
+     0.26
+    ]
+   ]
+  },
+  "ch02-p024|Animal_Ethics": {
+   "sim": 0.3665,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.5,
+   "n": 8,
+   "a": 5,
+   "asim": 0.364,
+   "terms": [
+    [
+     "donkey",
+     0.057
+    ],
+    [
+     "creatures",
+     0.049
+    ],
+    [
+     "extinct",
+     0.021
+    ],
+    [
+     "rotting",
+     0.017
+    ],
+    [
+     "important",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.317
+    ],
+    [
+     "Embodied_Hybridity",
+     0.261
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.235
+    ]
+   ]
+  },
+  "ch02-p024|Posthuman_Animality": {
+   "sim": 0.3472,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.6,
+   "n": 8,
+   "a": 5,
+   "asim": 0.2888,
+   "terms": [
+    [
+     "donkey",
+     0.038
+    ],
+    [
+     "creatures",
+     0.027
+    ],
+    [
+     "rotting",
+     0.017
+    ],
+    [
+     "extinct",
+     0.012
+    ],
+    [
+     "especially",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.317
+    ],
+    [
+     "Embodied_Hybridity",
+     0.261
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.235
+    ]
+   ]
+  },
+  "ch02-p025|Embodied_Hybridity": {
+   "sim": 0.2686,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.5,
+   "n": 9,
+   "a": 2,
+   "asim": 0.2954,
+   "terms": [
+    [
+     "bones",
+     0.033
+    ],
+    [
+     "flesh",
+     0.017
+    ],
+    [
+     "caterwauled",
+     0.017
+    ],
+    [
+     "mouths",
+     0.014
+    ],
+    [
+     "barked",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.228
+    ],
+    [
+     "Posthuman_Animality",
+     0.223
+    ],
+    [
+     "Animal_Ethics",
+     0.156
+    ]
+   ]
+  },
+  "ch03-p001|Posthuman_Animality": {
+   "sim": 0.2545,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.2,
+   "n": 6,
+   "a": 3,
+   "asim": 0.2569,
+   "terms": [
+    [
+     "zoo",
+     0.058
+    ],
+    [
+     "cage",
+     0.027
+    ],
+    [
+     "arrived",
+     0.019
+    ],
+    [
+     "attached",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.237
+    ],
+    [
+     "Embodied_Hybridity",
+     0.176
+    ],
+    [
+     "EcoEthics",
+     0.171
+    ]
+   ]
+  },
+  "ch03-p010|Cognitive_Computing": {
+   "sim": 0.3023,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.3,
+   "n": 13,
+   "a": 7,
+   "asim": 0.2749,
+   "terms": [
+    [
+     "brain",
+     0.274
+    ],
+    [
+     "unit",
+     0.036
+    ],
+    [
+     "it's",
+     0.021
+    ],
+    [
+     "way",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.237
+    ],
+    [
+     "Networked_Affect",
+     0.214
+    ],
+    [
+     "Cyborg_Theory",
+     0.205
+    ]
+   ]
+  },
+  "ch03-p014|Cognitive_Computing": {
+   "sim": 0.4019,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.9,
+   "n": 4,
+   "a": 2,
+   "asim": 0.3529,
+   "terms": [
+    [
+     "brain",
+     0.159
+    ],
+    [
+     "basic",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.25
+    ],
+    [
+     "Embodied_Hybridity",
+     0.235
+    ],
+    [
+     "EcoEthics",
+     0.182
+    ]
+   ]
+  },
+  "ch03-p014|Cyborg_Theory": {
+   "sim": 0.2832,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.6,
+   "n": 4,
+   "a": 2,
+   "asim": 0.3302,
+   "terms": [
+    [
+     "brain",
+     0.064
+    ],
+    [
+     "android",
+     0.052
+    ],
+    [
+     "reaction-postures",
+     0.022
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.25
+    ],
+    [
+     "Embodied_Hybridity",
+     0.235
+    ],
+    [
+     "EcoEthics",
+     0.182
+    ]
+   ]
+  },
+  "ch03-p015|Networked_Affect": {
+   "sim": 0.3272,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.1,
+   "n": 6,
+   "a": 5,
+   "asim": 0.3232,
+   "terms": [
+    [
+     "empathy",
+     0.175
+    ],
+    [
+     "scales",
+     0.03
+    ],
+    [
+     "emerged",
+     0.028
+    ],
+    [
+     "voigt-kampff",
+     0.025
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.314
+    ],
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.262
+    ]
+   ]
+  },
+  "ch03-p015|Cognitive_Computing": {
+   "sim": 0.315,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.5,
+   "n": 6,
+   "a": 2,
+   "asim": 0.3486,
+   "terms": [
+    [
+     "brain",
+     0.163
+    ],
+    [
+     "pragmatic",
+     0.018
+    ],
+    [
+     "evolved",
+     0.007
+    ],
+    [
+     "mankind",
+     0.005
+    ],
+    [
+     "beyond",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.314
+    ],
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.262
+    ]
+   ]
+  },
+  "ch03-p016|Animal_Ethics": {
+   "sim": 0.3673,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.6,
+   "n": 5,
+   "a": 2,
+   "asim": 0.4201,
+   "terms": [
+    [
+     "arachnids",
+     0.071
+    ],
+    [
+     "empathy",
+     0.039
+    ],
+    [
+     "human",
+     0.03
+    ],
+    [
+     "existed",
+     0.017
+    ],
+    [
+     "whereas",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.343
+    ],
+    [
+     "Networked_Affect",
+     0.257
+    ],
+    [
+     "Posthuman_Animality",
+     0.254
+    ]
+   ]
+  },
+  "ch03-p016|EcoEthics": {
+   "sim": 0.3609,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.7,
+   "n": 5,
+   "a": 2,
+   "asim": 0.3783,
+   "terms": [
+    [
+     "empathy",
+     0.072
+    ],
+    [
+     "human",
+     0.02
+    ],
+    [
+     "intelligence",
+     0.012
+    ],
+    [
+     "arachnids",
+     0.011
+    ],
+    [
+     "whereas",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.343
+    ],
+    [
+     "Networked_Affect",
+     0.257
+    ],
+    [
+     "Posthuman_Animality",
+     0.254
+    ]
+   ]
+  },
+  "ch03-p017|Posthuman_Animality": {
+   "sim": 0.4036,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.9,
+   "n": 7,
+   "a": 7,
+   "asim": 0.4002,
+   "terms": [
+    [
+     "herd",
+     0.039
+    ],
+    [
+     "owl",
+     0.038
+    ],
+    [
+     "man",
+     0.03
+    ],
+    [
+     "animal",
+     0.027
+    ],
+    [
+     "acquire",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.388
+    ],
+    [
+     "Networked_Affect",
+     0.345
+    ],
+    [
+     "Animal_Ethics",
+     0.314
+    ]
+   ]
+  },
+  "ch03-p017|Embodied_Hybridity": {
+   "sim": 0.4154,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.9,
+   "n": 7,
+   "a": 7,
+   "asim": 0.3554,
+   "terms": [
+    [
+     "owl",
+     0.056
+    ],
+    [
+     "man",
+     0.034
+    ],
+    [
+     "animal",
+     0.015
+    ],
+    [
+     "survival",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.388
+    ],
+    [
+     "Networked_Affect",
+     0.345
+    ],
+    [
+     "Animal_Ethics",
+     0.314
+    ]
+   ]
+  },
+  "ch03-p018|Embodied_Hybridity": {
+   "sim": 0.4041,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.8,
+   "n": 1,
+   "a": 1,
+   "asim": 0.4041,
+   "terms": [
+    [
+     "humanoid",
+     0.067
+    ],
+    [
+     "constituted",
+     0.029
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.276
+    ],
+    [
+     "Posthuman_Animality",
+     0.27
+    ],
+    [
+     "Hybrid_Identity",
+     0.256
+    ]
+   ]
+  },
+  "ch03-p018|Cyborg_Theory": {
+   "sim": 0.3396,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.3,
+   "n": 1,
+   "a": 1,
+   "asim": 0.3396,
+   "terms": [
+    [
+     "robot",
+     0.151
+    ],
+    [
+     "humanoid",
+     0.01
+    ],
+    [
+     "solitary",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.276
+    ],
+    [
+     "Posthuman_Animality",
+     0.27
+    ],
+    [
+     "Hybrid_Identity",
+     0.256
+    ]
+   ]
+  },
+  "ch03-p019|EcoEthics": {
+   "sim": 0.3283,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.2,
+   "n": 8,
+   "a": 8,
+   "asim": 0.3379,
+   "terms": [
+    [
+     "killed",
+     0.016
+    ],
+    [
+     "animals",
+     0.015
+    ],
+    [
+     "life",
+     0.012
+    ],
+    [
+     "form's",
+     0.009
+    ],
+    [
+     "epitomized",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.256
+    ],
+    [
+     "Cyborg_Theory",
+     0.25
+    ],
+    [
+     "Posthuman_Animality",
+     0.241
+    ]
+   ]
+  },
+  "ch03-p019|Networked_Affect": {
+   "sim": 0.2626,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.0,
+   "n": 8,
+   "a": 6,
+   "asim": 0.1952,
+   "terms": [
+    [
+     "sensed",
+     0.058
+    ],
+    [
+     "understanding",
+     0.03
+    ],
+    [
+     "evil",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.256
+    ],
+    [
+     "Cyborg_Theory",
+     0.25
+    ],
+    [
+     "Posthuman_Animality",
+     0.241
+    ]
+   ]
+  },
+  "ch03-p020|Posthuman_Animality": {
+   "sim": 0.2729,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.9,
+   "n": 4,
+   "a": 1,
+   "asim": 0.3844,
+   "terms": [
+    [
+     "animals",
+     0.079
+    ],
+    [
+     "seen",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.23
+    ],
+    [
+     "Animal_Ethics",
+     0.224
+    ],
+    [
+     "Cognitive_Computing",
+     0.178
+    ]
+   ]
+  },
+  "ch03-p020|Embodied_Hybridity": {
+   "sim": 0.2702,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.7,
+   "n": 4,
+   "a": 1,
+   "asim": 0.3404,
+   "terms": [
+    [
+     "animals",
+     0.052
+    ],
+    [
+     "seen",
+     0.012
+    ],
+    [
+     "ostrich",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.23
+    ],
+    [
+     "Animal_Ethics",
+     0.224
+    ],
+    [
+     "Cognitive_Computing",
+     0.178
+    ]
+   ]
+  },
+  "ch03-p023|Posthuman_Animality": {
+   "sim": 0.2584,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.8,
+   "n": 2,
+   "a": 2,
+   "asim": 0.372,
+   "terms": [
+    [
+     "animals",
+     0.285
+    ],
+    [
+     "bawling",
+     0.024
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.247
+    ],
+    [
+     "Embodied_Hybridity",
+     0.245
+    ],
+    [
+     "Networked_Affect",
+     0.229
+    ]
+   ]
+  },
+  "ch03-p038|Affective_Turn": {
+   "sim": 0.2663,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.6,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2113,
+   "terms": [
+    [
+     "felt",
+     0.1
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.204
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.14
+    ],
+    [
+     "Cyborg_Theory",
+     0.119
+    ]
+   ]
+  },
+  "ch04-p016|Networked_Affect": {
+   "sim": 0.4313,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.9,
+   "n": 7,
+   "a": 6,
+   "asim": 0.4743,
+   "terms": [
+    [
+     "affect",
+     0.315
+    ],
+    [
+     "called",
+     0.03
+    ],
+    [
+     "reveal",
+     0.021
+    ],
+    [
+     "specifically",
+     0.015
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.285
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.273
+    ],
+    [
+     "Transhumanism",
+     0.254
+    ]
+   ]
+  },
+  "ch04-p016|Affective_Turn": {
+   "sim": 0.3772,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.9,
+   "n": 7,
+   "a": 6,
+   "asim": 0.4814,
+   "terms": [
+    [
+     "affect",
+     0.352
+    ],
+    [
+     "reveal",
+     0.015
+    ],
+    [
+     "called",
+     0.01
+    ],
+    [
+     "specifically",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.285
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.273
+    ],
+    [
+     "Transhumanism",
+     0.254
+    ]
+   ]
+  },
+  "ch04-p019|Cybernetic_Enhancement": {
+   "sim": 0.2844,
+   "tau": 0.2526,
+   "mean": 0.0082,
+   "pct": 99.9,
+   "n": 5,
+   "a": 2,
+   "asim": 0.19,
+   "terms": [
+    [
+     "androids",
+     0.067
+    ],
+    [
+     "since",
+     0.028
+    ],
+    [
+     "encountered",
+     0.016
+    ],
+    [
+     "humans",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Transhumanism",
+     0.289
+    ],
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.267
+    ]
+   ]
+  },
+  "ch04-p019|Networked_Affect": {
+   "sim": 0.3359,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.3,
+   "n": 5,
+   "a": 2,
+   "asim": 0.3503,
+   "terms": [
+    [
+     "humans",
+     0.056
+    ],
+    [
+     "androids",
+     0.048
+    ],
+    [
+     "posing",
+     0.022
+    ],
+    [
+     "encountered",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Transhumanism",
+     0.289
+    ],
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.267
+    ]
+   ]
+  },
+  "ch04-p020|Embodied_Hybridity": {
+   "sim": 0.3026,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.0,
+   "n": 4,
+   "a": 2,
+   "asim": 0.2639,
+   "terms": [
+    [
+     "humanoid",
+     0.117
+    ],
+    [
+     "tested",
+     0.025
+    ],
+    [
+     "work",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.252
+    ],
+    [
+     "Posthuman_Animality",
+     0.246
+    ],
+    [
+     "Biopolitics",
+     0.232
+    ]
+   ]
+  },
+  "ch04-p020|Cyborg_Theory": {
+   "sim": 0.263,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 97.6,
+   "n": 4,
+   "a": 2,
+   "asim": 0.3311,
+   "terms": [
+    [
+     "robots",
+     0.058
+    ],
+    [
+     "humanoid",
+     0.058
+    ],
+    [
+     "work",
+     0.018
+    ],
+    [
+     "you'd",
+     0.014
+    ],
+    [
+     "tested",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.252
+    ],
+    [
+     "Posthuman_Animality",
+     0.246
+    ],
+    [
+     "Biopolitics",
+     0.232
+    ]
+   ]
+  },
+  "ch04-p023|Cyborg_Theory": {
+   "sim": 0.2722,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 97.8,
+   "n": 15,
+   "a": 7,
+   "asim": 0.354,
+   "terms": [
+    [
+     "robots",
+     0.046
+    ],
+    [
+     "analytical",
+     0.039
+    ],
+    [
+     "humanoid",
+     0.039
+    ],
+    [
+     "we'll",
+     0.018
+    ],
+    [
+     "never",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.243
+    ],
+    [
+     "Embodied_Hybridity",
+     0.214
+    ],
+    [
+     "Networked_Affect",
+     0.213
+    ]
+   ]
+  },
+  "ch04-p030|Cyborg_Theory": {
+   "sim": 0.3906,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.7,
+   "n": 2,
+   "a": 1,
+   "asim": 0.4201,
+   "terms": [
+    [
+     "robot",
+     0.038
+    ],
+    [
+     "machine",
+     0.029
+    ],
+    [
+     "humanoid",
+     0.026
+    ],
+    [
+     "benefit",
+     0.026
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.299
+    ],
+    [
+     "EcoEthics",
+     0.283
+    ],
+    [
+     "Cognitive_Computing",
+     0.278
+    ]
+   ]
+  },
+  "ch04-p030|Cybernetic_Enhancement": {
+   "sim": 0.2802,
+   "tau": 0.2526,
+   "mean": 0.0082,
+   "pct": 99.8,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2683,
+   "terms": [
+    [
+     "benefit",
+     0.062
+    ],
+    [
+     "fluctuate",
+     0.02
+    ],
+    [
+     "machine",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.299
+    ],
+    [
+     "EcoEthics",
+     0.283
+    ],
+    [
+     "Cognitive_Computing",
+     0.278
+    ]
+   ]
+  },
+  "ch04-p035|Embodied_Hybridity": {
+   "sim": 0.2994,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.8,
+   "n": 4,
+   "a": 4,
+   "asim": 0.2829,
+   "terms": [
+    [
+     "creatures",
+     0.041
+    ],
+    [
+     "sitting",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.244
+    ],
+    [
+     "Cyborg_Theory",
+     0.217
+    ],
+    [
+     "EcoEthics",
+     0.208
+    ]
+   ]
+  },
+  "ch04-p035|Posthuman_Animality": {
+   "sim": 0.2544,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.1,
+   "n": 4,
+   "a": 4,
+   "asim": 0.2315,
+   "terms": [
+    [
+     "creatures",
+     0.058
+    ],
+    [
+     "raccoon",
+     0.019
+    ],
+    [
+     "appeared",
+     0.008
+    ],
+    [
+     "case",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.244
+    ],
+    [
+     "Cyborg_Theory",
+     0.217
+    ],
+    [
+     "EcoEthics",
+     0.208
+    ]
+   ]
+  },
+  "ch04-p039|Animal_Ethics": {
+   "sim": 0.3366,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.1,
+   "n": 10,
+   "a": 4,
+   "asim": 0.2964,
+   "terms": [
+    [
+     "owls",
+     0.237
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.318
+    ],
+    [
+     "Embodied_Hybridity",
+     0.296
+    ],
+    [
+     "Cognitive_Computing",
+     0.189
+    ]
+   ]
+  },
+  "ch04-p039|Posthuman_Animality": {
+   "sim": 0.3076,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.9,
+   "n": 10,
+   "a": 4,
+   "asim": 0.2342,
+   "terms": [
+    [
+     "owls",
+     0.149
+    ],
+    [
+     "started",
+     0.022
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.318
+    ],
+    [
+     "Embodied_Hybridity",
+     0.296
+    ],
+    [
+     "Cognitive_Computing",
+     0.189
+    ]
+   ]
+  },
+  "ch04-p044|Animal_Ethics": {
+   "sim": 0.3073,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.5,
+   "n": 2,
+   "a": 2,
+   "asim": 0.2701,
+   "terms": [
+    [
+     "animal",
+     0.032
+    ],
+    [
+     "owls",
+     0.025
+    ],
+    [
+     "species",
+     0.015
+    ],
+    [
+     "obits",
+     0.011
+    ],
+    [
+     "reported",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.295
+    ],
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "Cognitive_Computing",
+     0.18
+    ]
+   ]
+  },
+  "ch04-p044|Posthuman_Animality": {
+   "sim": 0.2959,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.6,
+   "n": 2,
+   "a": 2,
+   "asim": 0.29,
+   "terms": [
+    [
+     "animal",
+     0.02
+    ],
+    [
+     "papes",
+     0.017
+    ],
+    [
+     "day-foxes",
+     0.014
+    ],
+    [
+     "owls",
+     0.012
+    ],
+    [
+     "obits",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.295
+    ],
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "Cognitive_Computing",
+     0.18
+    ]
+   ]
+  },
+  "ch04-p045|Animal_Ethics": {
+   "sim": 0.3918,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.9,
+   "n": 8,
+   "a": 1,
+   "asim": 0.4137,
+   "terms": [
+    [
+     "animal",
+     0.19
+    ],
+    [
+     "sheep",
+     0.025
+    ],
+    [
+     "care",
+     0.017
+    ],
+    [
+     "real",
+     0.012
+    ],
+    [
+     "lived",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.395
+    ],
+    [
+     "EcoEthics",
+     0.39
+    ],
+    [
+     "Cognitive_Computing",
+     0.328
+    ]
+   ]
+  },
+  "ch04-p045|Cyborg_Theory": {
+   "sim": 0.4082,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.8,
+   "n": 8,
+   "a": 6,
+   "asim": 0.4264,
+   "terms": [
+    [
+     "robot",
+     0.176
+    ],
+    [
+     "electric",
+     0.026
+    ],
+    [
+     "pondered",
+     0.011
+    ],
+    [
+     "animal",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.395
+    ],
+    [
+     "EcoEthics",
+     0.39
+    ],
+    [
+     "Cognitive_Computing",
+     0.328
+    ]
+   ]
+  },
+  "ch04-p047|Animal_Ethics": {
+   "sim": 0.3673,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.7,
+   "n": 4,
+   "a": 4,
+   "asim": 0.3467,
+   "terms": [
+    [
+     "animal",
+     0.346
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.285
+    ],
+    [
+     "EcoEthics",
+     0.224
+    ],
+    [
+     "Relational_Ontology",
+     0.155
+    ]
+   ]
+  },
+  "ch04-p047|Posthuman_Animality": {
+   "sim": 0.2695,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.5,
+   "n": 4,
+   "a": 4,
+   "asim": 0.271,
+   "terms": [
+    [
+     "animal",
+     0.243
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.285
+    ],
+    [
+     "EcoEthics",
+     0.224
+    ],
+    [
+     "Relational_Ontology",
+     0.155
+    ]
+   ]
+  },
+  "ch04-p063|Relational_Ontology": {
+   "sim": 0.2943,
+   "tau": 0.2526,
+   "mean": 0.0265,
+   "pct": 99.5,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2596,
+   "terms": [
+    [
+     "empathy",
+     0.27
+    ],
+    [
+     "seen",
+     0.022
+    ],
+    [
+     "i've",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.237
+    ],
+    [
+     "Networked_Affect",
+     0.235
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.225
+    ]
+   ]
+  },
+  "ch04-p063|Feminist_Ethics": {
+   "sim": 0.2972,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.7,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2708,
+   "terms": [
+    [
+     "empathy",
+     0.252
+    ],
+    [
+     "seen",
+     0.013
+    ],
+    [
+     "administered",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.237
+    ],
+    [
+     "Networked_Affect",
+     0.235
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.225
+    ]
+   ]
+  },
+  "ch04-p064|Affective_Turn": {
+   "sim": 0.2704,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.8,
+   "n": 6,
+   "a": 2,
+   "asim": 0.4372,
+   "terms": [
+    [
+     "blushing",
+     0.033
+    ],
+    [
+     "autonomic",
+     0.029
+    ],
+    [
+     "stimulus",
+     0.02
+    ],
+    [
+     "primary",
+     0.014
+    ],
+    [
+     "morally",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.234
+    ],
+    [
+     "Cyborg_Theory",
+     0.139
+    ],
+    [
+     "Cognitive_Computing",
+     0.125
+    ]
+   ]
+  },
+  "ch04-p066|Networked_Affect": {
+   "sim": 0.3649,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.8,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3719,
+   "terms": [
+    [
+     "stimuli-questions",
+     0.224
+    ],
+    [
+     "engendered",
+     0.091
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.323
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.317
+    ],
+    [
+     "Posthuman_Animality",
+     0.31
+    ]
+   ]
+  },
+  "ch04-p066|Cognitive_Computing": {
+   "sim": 0.3518,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.8,
+   "n": 3,
+   "a": 1,
+   "asim": 0.378,
+   "terms": [
+    [
+     "stimuli-questions",
+     0.253
+    ],
+    [
+     "engendered",
+     0.094
+    ],
+    [
+     "they're",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.323
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.317
+    ],
+    [
+     "Posthuman_Animality",
+     0.31
+    ]
+   ]
+  },
+  "ch05-p002|Affective_Turn": {
+   "sim": 0.2625,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.5,
+   "n": 8,
+   "a": 2,
+   "asim": 0.2753,
+   "terms": [
+    [
+     "reaction",
+     0.159
+    ],
+    [
+     "possible",
+     0.011
+    ],
+    [
+     "express",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.246
+    ],
+    [
+     "Embodied_Hybridity",
+     0.197
+    ],
+    [
+     "Posthuman_Animality",
+     0.161
+    ]
+   ]
+  },
+  "ch05-p005|Embodied_Hybridity": {
+   "sim": 0.2528,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.0,
+   "n": 2,
+   "a": 2,
+   "asim": 0.208,
+   "terms": [
+    [
+     "butterfly",
+     0.068
+    ],
+    [
+     "boy",
+     0.02
+    ],
+    [
+     "jar",
+     0.013
+    ],
+    [
+     "including",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.117
+    ],
+    [
+     "Posthuman_Animality",
+     0.114
+    ],
+    [
+     "Hybrid_Identity",
+     0.107
+    ]
+   ]
+  },
+  "ch05-p007|Embodied_Hybridity": {
+   "sim": 0.2576,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.6,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2576,
+   "terms": [
+    [
+     "wasp",
+     0.087
+    ],
+    [
+     "discover",
+     0.008
+    ],
+    [
+     "watching",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.16
+    ],
+    [
+     "Cognitive_Computing",
+     0.135
+    ],
+    [
+     "PostAnthropocentrism",
+     0.121
+    ]
+   ]
+  },
+  "ch05-p020|Feminist_Ethics": {
+   "sim": 0.2678,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.3,
+   "n": 3,
+   "a": 3,
+   "asim": 0.287,
+   "terms": [
+    [
+     "abortion",
+     0.212
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.141
+    ],
+    [
+     "Hybrid_Identity",
+     0.125
+    ],
+    [
+     "PostAnthropocentrism",
+     0.116
+    ]
+   ]
+  },
+  "ch05-p024|Animal_Ethics": {
+   "sim": 0.2772,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.7,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3093,
+   "terms": [
+    [
+     "bull",
+     0.067
+    ],
+    [
+     "drawings",
+     0.06
+    ],
+    [
+     "gore",
+     0.02
+    ],
+    [
+     "cape",
+     0.02
+    ],
+    [
+     "trying",
+     0.015
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.22
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.134
+    ],
+    [
+     "Transhumanism",
+     0.106
+    ]
+   ]
+  },
+  "ch05-p024|Posthuman_Animality": {
+   "sim": 0.2928,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.5,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2993,
+   "terms": [
+    [
+     "matador",
+     0.039
+    ],
+    [
+     "bull",
+     0.031
+    ],
+    [
+     "drawings",
+     0.019
+    ],
+    [
+     "trying",
+     0.018
+    ],
+    [
+     "usually",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.22
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.134
+    ],
+    [
+     "Transhumanism",
+     0.106
+    ]
+   ]
+  },
+  "ch05-p039|Cyborg_Theory": {
+   "sim": 0.3091,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.0,
+   "n": 1,
+   "a": 1,
+   "asim": 0.3091,
+   "terms": [
+    [
+     "human",
+     0.131
+    ],
+    [
+     "designating",
+     0.044
+    ],
+    [
+     "android",
+     0.028
+    ],
+    [
+     "rosen",
+     0.007
+    ],
+    [
+     "asked",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.243
+    ],
+    [
+     "Cognitive_Computing",
+     0.217
+    ],
+    [
+     "Transhumanism",
+     0.201
+    ]
+   ]
+  },
+  "ch05-p044|Cyborg_Theory": {
+   "sim": 0.4146,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.9,
+   "n": 3,
+   "a": 3,
+   "asim": 0.4052,
+   "terms": [
+    [
+     "robots",
+     0.074
+    ],
+    [
+     "evolve",
+     0.055
+    ],
+    [
+     "organization",
+     0.028
+    ],
+    [
+     "point",
+     0.014
+    ],
+    [
+     "humanoid",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.321
+    ],
+    [
+     "Cognitive_Computing",
+     0.312
+    ],
+    [
+     "EcoEthics",
+     0.308
+    ]
+   ]
+  },
+  "ch05-p044|Transhumanism": {
+   "sim": 0.3,
+   "tau": 0.2526,
+   "mean": 0.0233,
+   "pct": 99.8,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3047,
+   "terms": [
+    [
+     "organization",
+     0.048
+    ],
+    [
+     "evolve",
+     0.029
+    ],
+    [
+     "humanoid",
+     0.019
+    ],
+    [
+     "point",
+     0.013
+    ],
+    [
+     "production",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.321
+    ],
+    [
+     "Cognitive_Computing",
+     0.312
+    ],
+    [
+     "EcoEthics",
+     0.308
+    ]
+   ]
+  },
+  "ch05-p045|Biopolitics": {
+   "sim": 0.2789,
+   "tau": 0.2526,
+   "mean": 0.0571,
+   "pct": 99.5,
+   "n": 11,
+   "a": 8,
+   "asim": 0.2012,
+   "terms": [
+    [
+     "humans",
+     0.037
+    ],
+    [
+     "police",
+     0.026
+    ],
+    [
+     "underdeveloped",
+     0.026
+    ],
+    [
+     "authentic",
+     0.013
+    ],
+    [
+     "innocent",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.246
+    ],
+    [
+     "Posthuman_Ethics",
+     0.23
+    ],
+    [
+     "Networked_Affect",
+     0.199
+    ]
+   ]
+  },
+  "ch05-p050|Animal_Ethics": {
+   "sim": 0.2609,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.2,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2609,
+   "terms": [
+    [
+     "owl",
+     0.191
+    ]
+   ],
+   "alt": [
+    [
+     "Relational_Ontology",
+     0.228
+    ],
+    [
+     "EcoEthics",
+     0.226
+    ],
+    [
+     "Hybrid_Identity",
+     0.208
+    ]
+   ]
+  },
+  "ch05-p050|Embodied_Hybridity": {
+   "sim": 0.2882,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.2,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2882,
+   "terms": [
+    [
+     "owl",
+     0.127
+    ]
+   ],
+   "alt": [
+    [
+     "Relational_Ontology",
+     0.228
+    ],
+    [
+     "EcoEthics",
+     0.226
+    ],
+    [
+     "Hybrid_Identity",
+     0.208
+    ]
+   ]
+  },
+  "ch05-p051|Relational_Ontology": {
+   "sim": 0.3229,
+   "tau": 0.2526,
+   "mean": 0.0265,
+   "pct": 99.7,
+   "n": 4,
+   "a": 2,
+   "asim": 0.1802,
+   "terms": [
+    [
+     "understood",
+     0.041
+    ],
+    [
+     "association",
+     0.018
+    ],
+    [
+     "meant",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.298
+    ],
+    [
+     "Animal_Ethics",
+     0.261
+    ],
+    [
+     "Posthuman_Animality",
+     0.257
+    ]
+   ]
+  },
+  "ch05-p051|Embodied_Hybridity": {
+   "sim": 0.353,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.5,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2586,
+   "terms": [
+    [
+     "body",
+     0.037
+    ],
+    [
+     "leisurely",
+     0.015
+    ],
+    [
+     "every",
+     0.011
+    ],
+    [
+     "manifested",
+     0.009
+    ],
+    [
+     "part",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.298
+    ],
+    [
+     "Animal_Ethics",
+     0.261
+    ],
+    [
+     "Posthuman_Animality",
+     0.257
+    ]
+   ]
+  },
+  "ch05-p063|Animal_Ethics": {
+   "sim": 0.2961,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.0,
+   "n": 5,
+   "a": 5,
+   "asim": 0.3135,
+   "terms": [
+    [
+     "offspring",
+     0.118
+    ],
+    [
+     "understood",
+     0.056
+    ],
+    [
+     "ours",
+     0.041
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.252
+    ],
+    [
+     "Hybrid_Identity",
+     0.222
+    ],
+    [
+     "Relational_Ontology",
+     0.212
+    ]
+   ]
+  },
+  "ch05-p063|Embodied_Hybridity": {
+   "sim": 0.3275,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.0,
+   "n": 5,
+   "a": 5,
+   "asim": 0.3354,
+   "terms": [
+    [
+     "offspring",
+     0.163
+    ],
+    [
+     "understood",
+     0.065
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.252
+    ],
+    [
+     "Hybrid_Identity",
+     0.222
+    ],
+    [
+     "Relational_Ontology",
+     0.212
+    ]
+   ]
+  },
+  "ch05-p066|EcoEthics": {
+   "sim": 0.267,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 96.9,
+   "n": 3,
+   "a": 3,
+   "asim": 0.1748,
+   "terms": [
+    [
+     "agree",
+     0.124
+    ],
+    [
+     "won't",
+     0.025
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.239
+    ],
+    [
+     "Embodied_Hybridity",
+     0.238
+    ],
+    [
+     "Posthuman_Animality",
+     0.176
+    ]
+   ]
+  },
+  "ch05-p069|Animal_Ethics": {
+   "sim": 0.2714,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.5,
+   "n": 5,
+   "a": 2,
+   "asim": 0.238,
+   "terms": [
+    [
+     "owl",
+     0.253
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.305
+    ],
+    [
+     "PostAnthropocentrism",
+     0.18
+    ],
+    [
+     "EcoEthics",
+     0.178
+    ]
+   ]
+  },
+  "ch05-p069|Posthuman_Animality": {
+   "sim": 0.2894,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.3,
+   "n": 5,
+   "a": 3,
+   "asim": 0.2424,
+   "terms": [
+    [
+     "brood",
+     0.208
+    ],
+    [
+     "insist",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.305
+    ],
+    [
+     "PostAnthropocentrism",
+     0.18
+    ],
+    [
+     "EcoEthics",
+     0.178
+    ]
+   ]
+  },
+  "ch05-p085|Cognitive_Computing": {
+   "sim": 0.2533,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 98.2,
+   "n": 4,
+   "a": 4,
+   "asim": 0.2813,
+   "terms": [
+    [
+     "memories",
+     0.129
+    ],
+    [
+     "false",
+     0.01
+    ],
+    [
+     "idea",
+     0.006
+    ],
+    [
+     "times",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.12
+    ],
+    [
+     "Networked_Affect",
+     0.078
+    ],
+    [
+     "Cyborg_Theory",
+     0.064
+    ]
+   ]
+  },
+  "ch06-p031|Relational_Ontology": {
+   "sim": 0.3462,
+   "tau": 0.2526,
+   "mean": 0.0265,
+   "pct": 99.9,
+   "n": 6,
+   "a": 2,
+   "asim": 0.3478,
+   "terms": [
+    [
+     "relation",
+     0.316
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.245
+    ],
+    [
+     "Feminist_Ethics",
+     0.236
+    ],
+    [
+     "Embodied_Hybridity",
+     0.235
+    ]
+   ]
+  },
+  "ch06-p031|Cyborg_Theory": {
+   "sim": 0.2705,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 97.8,
+   "n": 6,
+   "a": 5,
+   "asim": 0.2605,
+   "terms": [
+    [
+     "fusion",
+     0.211
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.245
+    ],
+    [
+     "Feminist_Ethics",
+     0.236
+    ],
+    [
+     "Embodied_Hybridity",
+     0.235
+    ]
+   ]
+  },
+  "ch06-p033|Networked_Affect": {
+   "sim": 0.2538,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 97.6,
+   "n": 9,
+   "a": 2,
+   "asim": 0.2866,
+   "terms": [
+    [
+     "humans",
+     0.035
+    ],
+    [
+     "alone",
+     0.023
+    ],
+    [
+     "extension",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.226
+    ],
+    [
+     "Affective_Turn",
+     0.209
+    ],
+    [
+     "Relational_Ontology",
+     0.208
+    ]
+   ]
+  },
+  "ch06-p043|Cyborg_Theory": {
+   "sim": 0.3074,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.8,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3654,
+   "terms": [
+    [
+     "humanoid",
+     0.044
+    ],
+    [
+     "robots",
+     0.039
+    ],
+    [
+     "system's",
+     0.024
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.247
+    ],
+    [
+     "Cognitive_Computing",
+     0.241
+    ],
+    [
+     "Transhumanism",
+     0.222
+    ]
+   ]
+  },
+  "ch06-p043|Embodied_Hybridity": {
+   "sim": 0.2833,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 96.5,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3399,
+   "terms": [
+    [
+     "humanoid",
+     0.091
+    ],
+    [
+     "colonization",
+     0.045
+    ],
+    [
+     "system's",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.247
+    ],
+    [
+     "Cognitive_Computing",
+     0.241
+    ],
+    [
+     "Transhumanism",
+     0.222
+    ]
+   ]
+  },
+  "ch07-p007|Embodied_Hybridity": {
+   "sim": 0.2633,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.2,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2703,
+   "terms": [
+    [
+     "cat",
+     0.052
+    ],
+    [
+     "panted",
+     0.041
+    ],
+    [
+     "cage",
+     0.018
+    ],
+    [
+     "plastic",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.252
+    ],
+    [
+     "Animal_Ethics",
+     0.25
+    ],
+    [
+     "EcoEthics",
+     0.195
+    ]
+   ]
+  },
+  "ch07-p011|Animal_Ethics": {
+   "sim": 0.3306,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.0,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3341,
+   "terms": [
+    [
+     "animal",
+     0.149
+    ],
+    [
+     "created",
+     0.024
+    ],
+    [
+     "cage",
+     0.012
+    ],
+    [
+     "total",
+     0.008
+    ],
+    [
+     "true",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.264
+    ],
+    [
+     "EcoEthics",
+     0.192
+    ],
+    [
+     "PostAnthropocentrism",
+     0.136
+    ]
+   ]
+  },
+  "ch07-p011|Posthuman_Animality": {
+   "sim": 0.2968,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.7,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2801,
+   "terms": [
+    [
+     "animal",
+     0.1
+    ],
+    [
+     "isidore",
+     0.024
+    ],
+    [
+     "created",
+     0.023
+    ],
+    [
+     "cage",
+     0.019
+    ],
+    [
+     "crawled",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.264
+    ],
+    [
+     "EcoEthics",
+     0.192
+    ],
+    [
+     "PostAnthropocentrism",
+     0.136
+    ]
+   ]
+  },
+  "ch07-p016|Posthuman_Animality": {
+   "sim": 0.3637,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.7,
+   "n": 11,
+   "a": 5,
+   "asim": 0.3592,
+   "terms": [
+    [
+     "animals",
+     0.114
+    ],
+    [
+     "milt",
+     0.018
+    ],
+    [
+     "sufferings",
+     0.016
+    ],
+    [
+     "synthetic",
+     0.012
+    ],
+    [
+     "borogrove",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.292
+    ],
+    [
+     "Embodied_Hybridity",
+     0.281
+    ],
+    [
+     "PostAnthropocentrism",
+     0.256
+    ]
+   ]
+  },
+  "ch07-p016|Affective_Turn": {
+   "sim": 0.254,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.2,
+   "n": 11,
+   "a": 4,
+   "asim": 0.2714,
+   "terms": [
+    [
+     "emotional",
+     0.189
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.292
+    ],
+    [
+     "Embodied_Hybridity",
+     0.281
+    ],
+    [
+     "PostAnthropocentrism",
+     0.256
+    ]
+   ]
+  },
+  "ch07-p026|EcoEthics": {
+   "sim": 0.2587,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 96.7,
+   "n": 10,
+   "a": 4,
+   "asim": 0.2052,
+   "terms": [
+    [
+     "earth",
+     0.056
+    ],
+    [
+     "emigrate",
+     0.047
+    ],
+    [
+     "life",
+     0.034
+    ],
+    [
+     "doomed",
+     0.014
+    ],
+    [
+     "remaining",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.223
+    ],
+    [
+     "Embodied_Hybridity",
+     0.22
+    ],
+    [
+     "Animal_Ethics",
+     0.195
+    ]
+   ]
+  },
+  "ch07-p029|Posthuman_Animality": {
+   "sim": 0.3149,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.2,
+   "n": 6,
+   "a": 4,
+   "asim": 0.2915,
+   "terms": [
+    [
+     "animal",
+     0.119
+    ],
+    [
+     "false",
+     0.031
+    ],
+    [
+     "cage",
+     0.022
+    ],
+    [
+     "however",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.223
+    ],
+    [
+     "Embodied_Hybridity",
+     0.221
+    ],
+    [
+     "PostAnthropocentrism",
+     0.171
+    ]
+   ]
+  },
+  "ch07-p040|EcoEthics": {
+   "sim": 0.3375,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.5,
+   "n": 11,
+   "a": 1,
+   "asim": 0.2851,
+   "terms": [
+    [
+     "life",
+     0.156
+    ],
+    [
+     "superior",
+     0.055
+    ],
+    [
+     "another",
+     0.025
+    ],
+    [
+     "system",
+     0.021
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.271
+    ],
+    [
+     "Posthuman_Ethics",
+     0.211
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.21
+    ]
+   ]
+  },
+  "ch07-p040|Posthuman_Animality": {
+   "sim": 0.2809,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.1,
+   "n": 11,
+   "a": 3,
+   "asim": 0.2196,
+   "terms": [
+    [
+     "cat",
+     0.074
+    ],
+    [
+     "examining",
+     0.038
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.271
+    ],
+    [
+     "Posthuman_Ethics",
+     0.211
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.21
+    ]
+   ]
+  },
+  "ch07-p041|Posthuman_Animality": {
+   "sim": 0.271,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.7,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2343,
+   "terms": [
+    [
+     "animal",
+     0.105
+    ],
+    [
+     "seeing",
+     0.03
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.232
+    ],
+    [
+     "Animal_Ethics",
+     0.216
+    ],
+    [
+     "EcoEthics",
+     0.114
+    ]
+   ]
+  },
+  "ch07-p046|Posthuman_Animality": {
+   "sim": 0.263,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.0,
+   "n": 5,
+   "a": 4,
+   "asim": 0.2479,
+   "terms": [
+    [
+     "animals",
+     0.113
+    ],
+    [
+     "living",
+     0.016
+    ],
+    [
+     "owning",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.173
+    ],
+    [
+     "Animal_Ethics",
+     0.14
+    ],
+    [
+     "Cyborg_Theory",
+     0.139
+    ]
+   ]
+  },
+  "ch07-p048|EcoEthics": {
+   "sim": 0.3088,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 98.7,
+   "n": 4,
+   "a": 1,
+   "asim": 0.2311,
+   "terms": [
+    [
+     "life",
+     0.14
+    ],
+    [
+     "a-all",
+     0.05
+    ],
+    [
+     "pointed",
+     0.045
+    ],
+    [
+     "according",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.24
+    ],
+    [
+     "Posthuman_Animality",
+     0.238
+    ],
+    [
+     "Biopolitics",
+     0.211
+    ]
+   ]
+  },
+  "ch07-p048|Embodied_Hybridity": {
+   "sim": 0.2864,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.1,
+   "n": 4,
+   "a": 2,
+   "asim": 0.2441,
+   "terms": [
+    [
+     "a-a-animals",
+     0.194
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.24
+    ],
+    [
+     "Posthuman_Animality",
+     0.238
+    ],
+    [
+     "Biopolitics",
+     0.211
+    ]
+   ]
+  },
+  "ch07-p059|Posthuman_Animality": {
+   "sim": 0.2779,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.0,
+   "n": 2,
+   "a": 2,
+   "asim": 0.2531,
+   "terms": [
+    [
+     "dog",
+     0.068
+    ],
+    [
+     "manure",
+     0.052
+    ],
+    [
+     "skin",
+     0.027
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.206
+    ],
+    [
+     "PostAnthropocentrism",
+     0.154
+    ],
+    [
+     "Animal_Ethics",
+     0.148
+    ]
+   ]
+  },
+  "ch07-p067|Posthuman_Animality": {
+   "sim": 0.3114,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.1,
+   "n": 7,
+   "a": 6,
+   "asim": 0.309,
+   "terms": [
+    [
+     "sex",
+     0.059
+    ],
+    [
+     "subtype",
+     0.04
+    ],
+    [
+     "dead",
+     0.033
+    ],
+    [
+     "abyssinian",
+     0.03
+    ],
+    [
+     "manx",
+     0.028
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.238
+    ],
+    [
+     "EcoEthics",
+     0.217
+    ],
+    [
+     "Posthuman_Ethics",
+     0.196
+    ]
+   ]
+  },
+  "ch07-p070|Embodied_Hybridity": {
+   "sim": 0.3537,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.5,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3733,
+   "terms": [
+    [
+     "animal",
+     0.15
+    ],
+    [
+     "handcrafted",
+     0.042
+    ],
+    [
+     "repeated",
+     0.02
+    ],
+    [
+     "detail",
+     0.02
+    ],
+    [
+     "superb",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.288
+    ],
+    [
+     "EcoEthics",
+     0.268
+    ],
+    [
+     "Animal_Ethics",
+     0.238
+    ]
+   ]
+  },
+  "ch07-p070|Posthuman_Animality": {
+   "sim": 0.2886,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.2,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3237,
+   "terms": [
+    [
+     "animal",
+     0.212
+    ],
+    [
+     "handcrafted",
+     0.028
+    ],
+    [
+     "faithfully",
+     0.022
+    ],
+    [
+     "repeated",
+     0.019
+    ],
+    [
+     "detail",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.288
+    ],
+    [
+     "EcoEthics",
+     0.268
+    ],
+    [
+     "Animal_Ethics",
+     0.238
+    ]
+   ]
+  },
+  "ch07-p076|Animal_Ethics": {
+   "sim": 0.3862,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.8,
+   "n": 4,
+   "a": 4,
+   "asim": 0.4017,
+   "terms": [
+    [
+     "animal",
+     0.403
+    ],
+    [
+     "close",
+     0.039
+    ],
+    [
+     "false",
+     0.034
+    ],
+    [
+     "see",
+     0.025
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.264
+    ],
+    [
+     "PostAnthropocentrism",
+     0.219
+    ],
+    [
+     "EcoEthics",
+     0.168
+    ]
+   ]
+  },
+  "ch07-p076|Posthuman_Animality": {
+   "sim": 0.3752,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.8,
+   "n": 4,
+   "a": 4,
+   "asim": 0.3901,
+   "terms": [
+    [
+     "animal",
+     0.306
+    ],
+    [
+     "see",
+     0.032
+    ],
+    [
+     "once",
+     0.023
+    ],
+    [
+     "false",
+     0.014
+    ],
+    [
+     "real",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.264
+    ],
+    [
+     "PostAnthropocentrism",
+     0.219
+    ],
+    [
+     "EcoEthics",
+     0.168
+    ]
+   ]
+  },
+  "ch07-p079|Animal_Ethics": {
+   "sim": 0.2756,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.6,
+   "n": 7,
+   "a": 2,
+   "asim": 0.4528,
+   "terms": [
+    [
+     "animals",
+     0.392
+    ],
+    [
+     "we're",
+     0.024
+    ],
+    [
+     "involved",
+     0.018
+    ],
+    [
+     "i'm",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.242
+    ],
+    [
+     "Embodied_Hybridity",
+     0.167
+    ],
+    [
+     "Networked_Affect",
+     0.107
+    ]
+   ]
+  },
+  "ch08-p021|EcoEthics": {
+   "sim": 0.29,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.8,
+   "n": 4,
+   "a": 4,
+   "asim": 0.2666,
+   "terms": [
+    [
+     "earth",
+     0.069
+    ],
+    [
+     "die",
+     0.028
+    ],
+    [
+     "planet",
+     0.018
+    ],
+    [
+     "friendly",
+     0.013
+    ],
+    [
+     "habitable",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.229
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.212
+    ],
+    [
+     "Biopolitics",
+     0.201
+    ]
+   ]
+  },
+  "ch08-p082|Cyborg_Theory": {
+   "sim": 0.3828,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.6,
+   "n": 2,
+   "a": 2,
+   "asim": 0.422,
+   "terms": [
+    [
+     "machines",
+     0.096
+    ],
+    [
+     "androids",
+     0.053
+    ],
+    [
+     "female",
+     0.018
+    ],
+    [
+     "knowing",
+     0.014
+    ],
+    [
+     "intellectually",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.284
+    ],
+    [
+     "Cognitive_Computing",
+     0.255
+    ],
+    [
+     "Networked_Affect",
+     0.243
+    ]
+   ]
+  },
+  "ch08-p082|Feminist_Posthumanism": {
+   "sim": 0.269,
+   "tau": 0.2526,
+   "mean": 0.0583,
+   "pct": 99.4,
+   "n": 2,
+   "a": 2,
+   "asim": 0.235,
+   "terms": [
+    [
+     "female",
+     0.067
+    ],
+    [
+     "machines",
+     0.039
+    ],
+    [
+     "intellectually",
+     0.029
+    ],
+    [
+     "emotionally",
+     0.007
+    ],
+    [
+     "seemed",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.284
+    ],
+    [
+     "Cognitive_Computing",
+     0.255
+    ],
+    [
+     "Networked_Affect",
+     0.243
+    ]
+   ]
+  },
+  "ch09-p041|Embodied_Hybridity": {
+   "sim": 0.3294,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.1,
+   "n": 7,
+   "a": 6,
+   "asim": 0.3377,
+   "terms": [
+    [
+     "wasp",
+     0.137
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.225
+    ],
+    [
+     "Animal_Ethics",
+     0.197
+    ],
+    [
+     "Cyborg_Theory",
+     0.174
+    ]
+   ]
+  },
+  "ch09-p041|Posthuman_Animality": {
+   "sim": 0.2601,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.9,
+   "n": 7,
+   "a": 7,
+   "asim": 0.2635,
+   "terms": [
+    [
+     "word",
+     0.025
+    ],
+    [
+     "alive",
+     0.022
+    ],
+    [
+     "that's",
+     0.013
+    ],
+    [
+     "tell",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.225
+    ],
+    [
+     "Animal_Ethics",
+     0.197
+    ],
+    [
+     "Cyborg_Theory",
+     0.174
+    ]
+   ]
+  },
+  "ch09-p044|Embodied_Hybridity": {
+   "sim": 0.2615,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.0,
+   "n": 8,
+   "a": 1,
+   "asim": 0.1918,
+   "terms": [
+    [
+     "eine",
+     0.028
+    ],
+    [
+     "wespe",
+     0.027
+    ],
+    [
+     "ach",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.177
+    ],
+    [
+     "Animal_Ethics",
+     0.14
+    ],
+    [
+     "Cognitive_Computing",
+     0.119
+    ]
+   ]
+  },
+  "ch09-p045|Animal_Ethics": {
+   "sim": 0.3791,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.7,
+   "n": 5,
+   "a": 1,
+   "asim": 0.2826,
+   "terms": [
+    [
+     "dog",
+     0.145
+    ],
+    [
+     "kill",
+     0.041
+    ],
+    [
+     "cat",
+     0.029
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.216
+    ],
+    [
+     "Cyborg_Theory",
+     0.144
+    ],
+    [
+     "EcoEthics",
+     0.126
+    ]
+   ]
+  },
+  "ch09-p045|Embodied_Hybridity": {
+   "sim": 0.2724,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.8,
+   "n": 5,
+   "a": 3,
+   "asim": 0.304,
+   "terms": [
+    [
+     "dog",
+     0.069
+    ],
+    [
+     "imitation",
+     0.039
+    ],
+    [
+     "guess",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.216
+    ],
+    [
+     "Cyborg_Theory",
+     0.144
+    ],
+    [
+     "EcoEthics",
+     0.126
+    ]
+   ]
+  },
+  "ch09-p051|Networked_Affect": {
+   "sim": 0.2946,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.7,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3146,
+   "terms": [
+    [
+     "social",
+     0.072
+    ],
+    [
+     "reaction",
+     0.051
+    ],
+    [
+     "emotional",
+     0.049
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.249
+    ],
+    [
+     "Posthuman_Ethics",
+     0.223
+    ],
+    [
+     "Feminist_Ethics",
+     0.214
+    ]
+   ]
+  },
+  "ch09-p051|Affective_Turn": {
+   "sim": 0.2683,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 98.6,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3123,
+   "terms": [
+    [
+     "emotional",
+     0.087
+    ],
+    [
+     "reaction",
+     0.058
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.249
+    ],
+    [
+     "Posthuman_Ethics",
+     0.223
+    ],
+    [
+     "Feminist_Ethics",
+     0.214
+    ]
+   ]
+  },
+  "ch10-p004|Cognitive_Computing": {
+   "sim": 0.2839,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 98.9,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2461,
+   "terms": [
+    [
+     "crams",
+     0.036
+    ],
+    [
+     "white",
+     0.03
+    ],
+    [
+     "familiar",
+     0.019
+    ],
+    [
+     "technician",
+     0.018
+    ],
+    [
+     "operated",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.174
+    ],
+    [
+     "Hybrid_Identity",
+     0.163
+    ],
+    [
+     "Embodied_Hybridity",
+     0.14
+    ]
+   ]
+  },
+  "ch10-p022|Cognitive_Computing": {
+   "sim": 0.3043,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.3,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2544,
+   "terms": [
+    [
+     "brain",
+     0.189
+    ],
+    [
+     "distinguishing",
+     0.022
+    ]
+   ],
+   "alt": [
+    [
+     "Hybrid_Identity",
+     0.202
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.169
+    ],
+    [
+     "Cyborg_Theory",
+     0.156
+    ]
+   ]
+  },
+  "ch10-p050|Networked_Affect": {
+   "sim": 0.3479,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.6,
+   "n": 14,
+   "a": 4,
+   "asim": 0.3294,
+   "terms": [
+    [
+     "social",
+     0.176
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.265
+    ],
+    [
+     "Cyborg_Theory",
+     0.249
+    ],
+    [
+     "Posthuman_Animality",
+     0.229
+    ]
+   ]
+  },
+  "ch10-p050|Affective_Turn": {
+   "sim": 0.2997,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.3,
+   "n": 14,
+   "a": 3,
+   "asim": 0.2457,
+   "terms": [
+    [
+     "empathic",
+     0.149
+    ],
+    [
+     "response",
+     0.073
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.265
+    ],
+    [
+     "Cyborg_Theory",
+     0.249
+    ],
+    [
+     "Posthuman_Animality",
+     0.229
+    ]
+   ]
+  },
+  "ch11-p014|Cognitive_Computing": {
+   "sim": 0.3516,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.7,
+   "n": 6,
+   "a": 5,
+   "asim": 0.3433,
+   "terms": [
+    [
+     "memory",
+     0.131
+    ],
+    [
+     "laid",
+     0.049
+    ],
+    [
+     "understand",
+     0.038
+    ],
+    [
+     "synthetic",
+     0.029
+    ],
+    [
+     "things",
+     0.026
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.277
+    ],
+    [
+     "Embodied_Hybridity",
+     0.268
+    ],
+    [
+     "Biopolitics",
+     0.253
+    ]
+   ]
+  },
+  "ch11-p014|Cyborg_Theory": {
+   "sim": 0.3227,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.1,
+   "n": 6,
+   "a": 6,
+   "asim": 0.4026,
+   "terms": [
+    [
+     "human",
+     0.271
+    ],
+    [
+     "thinks",
+     0.061
+    ],
+    [
+     "it's",
+     0.024
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.277
+    ],
+    [
+     "Embodied_Hybridity",
+     0.268
+    ],
+    [
+     "Biopolitics",
+     0.253
+    ]
+   ]
+  },
+  "ch11-p018|Cognitive_Computing": {
+   "sim": 0.2576,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 98.5,
+   "n": 4,
+   "a": 2,
+   "asim": 0.3126,
+   "terms": [
+    [
+     "brain",
+     0.196
+    ],
+    [
+     "unit",
+     0.032
+    ],
+    [
+     "don't",
+     0.008
+    ],
+    [
+     "tinkered",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.222
+    ],
+    [
+     "Embodied_Hybridity",
+     0.221
+    ],
+    [
+     "Networked_Affect",
+     0.206
+    ]
+   ]
+  },
+  "ch11-p022|PostAnthropocentrism": {
+   "sim": 0.3151,
+   "tau": 0.2526,
+   "mean": 0.0645,
+   "pct": 99.7,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3323,
+   "terms": [
+    [
+     "empathy",
+     0.186
+    ],
+    [
+     "believe",
+     0.06
+    ],
+    [
+     "called",
+     0.026
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.31
+    ],
+    [
+     "Posthuman_Ethics",
+     0.274
+    ],
+    [
+     "Feminist_Ethics",
+     0.26
+    ]
+   ]
+  },
+  "ch11-p022|Posthuman_Subjectivity": {
+   "sim": 0.2783,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.3,
+   "n": 2,
+   "a": 2,
+   "asim": 0.322,
+   "terms": [
+    [
+     "empathy",
+     0.257
+    ],
+    [
+     "believe",
+     0.043
+    ],
+    [
+     "called",
+     0.032
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.31
+    ],
+    [
+     "Posthuman_Ethics",
+     0.274
+    ],
+    [
+     "Feminist_Ethics",
+     0.26
+    ]
+   ]
+  },
+  "ch11-p046|Networked_Affect": {
+   "sim": 0.254,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 97.6,
+   "n": 8,
+   "a": 3,
+   "asim": 0.3296,
+   "terms": [
+    [
+     "gloomy",
+     0.031
+    ],
+    [
+     "thought",
+     0.026
+    ],
+    [
+     "attention",
+     0.025
+    ],
+    [
+     "phil",
+     0.019
+    ],
+    [
+     "reflex",
+     0.018
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.228
+    ],
+    [
+     "Cyborg_Theory",
+     0.223
+    ],
+    [
+     "PostAnthropocentrism",
+     0.21
+    ]
+   ]
+  },
+  "ch11-p049|Cognitive_Computing": {
+   "sim": 0.2698,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 98.8,
+   "n": 7,
+   "a": 1,
+   "asim": 0.2933,
+   "terms": [
+    [
+     "memory",
+     0.119
+    ],
+    [
+     "structures",
+     0.028
+    ],
+    [
+     "phil",
+     0.024
+    ],
+    [
+     "it's",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.224
+    ],
+    [
+     "Animal_Ethics",
+     0.207
+    ],
+    [
+     "EcoEthics",
+     0.182
+    ]
+   ]
+  },
+  "ch11-p049|Embodied_Hybridity": {
+   "sim": 0.2785,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 96.1,
+   "n": 7,
+   "a": 2,
+   "asim": 0.3156,
+   "terms": [
+    [
+     "animal",
+     0.173
+    ],
+    [
+     "thing",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.224
+    ],
+    [
+     "Animal_Ethics",
+     0.207
+    ],
+    [
+     "EcoEthics",
+     0.182
+    ]
+   ]
+  },
+  "ch12-p009|Animal_Ethics": {
+   "sim": 0.3428,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.3,
+   "n": 6,
+   "a": 6,
+   "asim": 0.4559,
+   "terms": [
+    [
+     "except",
+     0.139
+    ],
+    [
+     "reptiles",
+     0.108
+    ],
+    [
+     "insects",
+     0.049
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.31
+    ],
+    [
+     "Embodied_Hybridity",
+     0.284
+    ],
+    [
+     "PostAnthropocentrism",
+     0.176
+    ]
+   ]
+  },
+  "ch12-p009|Posthuman_Animality": {
+   "sim": 0.3109,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.0,
+   "n": 6,
+   "a": 5,
+   "asim": 0.3508,
+   "terms": [
+    [
+     "animals",
+     0.127
+    ],
+    [
+     "flourish",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.31
+    ],
+    [
+     "Embodied_Hybridity",
+     0.284
+    ],
+    [
+     "PostAnthropocentrism",
+     0.176
+    ]
+   ]
+  },
+  "ch12-p010|Animal_Ethics": {
+   "sim": 0.324,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.8,
+   "n": 10,
+   "a": 6,
+   "asim": 0.1851,
+   "terms": [
+    [
+     "creature",
+     0.068
+    ],
+    [
+     "painting",
+     0.027
+    ],
+    [
+     "showed",
+     0.013
+    ],
+    [
+     "mouth",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.265
+    ],
+    [
+     "Networked_Affect",
+     0.217
+    ],
+    [
+     "EcoEthics",
+     0.207
+    ]
+   ]
+  },
+  "ch12-p010|Embodied_Hybridity": {
+   "sim": 0.3446,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.4,
+   "n": 10,
+   "a": 7,
+   "asim": 0.2984,
+   "terms": [
+    [
+     "creature's",
+     0.06
+    ],
+    [
+     "woman",
+     0.022
+    ],
+    [
+     "air",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.265
+    ],
+    [
+     "Networked_Affect",
+     0.217
+    ],
+    [
+     "EcoEthics",
+     0.207
+    ]
+   ]
+  },
+  "ch12-p014|Embodied_Hybridity": {
+   "sim": 0.2547,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.2,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2547,
+   "terms": [
+    [
+     "bed",
+     0.023
+    ],
+    [
+     "drawing",
+     0.022
+    ],
+    [
+     "absorbed",
+     0.022
+    ],
+    [
+     "holding",
+     0.017
+    ],
+    [
+     "expression",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.235
+    ],
+    [
+     "Affective_Turn",
+     0.217
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.214
+    ]
+   ]
+  },
+  "ch12-p019|Hybrid_Identity": {
+   "sim": 0.2674,
+   "tau": 0.2526,
+   "mean": 0.0365,
+   "pct": 99.5,
+   "n": 4,
+   "a": 3,
+   "asim": 0.31,
+   "terms": [
+    [
+     "human",
+     0.163
+    ],
+    [
+     "you're",
+     0.039
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.257
+    ],
+    [
+     "Networked_Affect",
+     0.226
+    ],
+    [
+     "Transhumanism",
+     0.222
+    ]
+   ]
+  },
+  "ch12-p019|Cyborg_Theory": {
+   "sim": 0.3031,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.8,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2968,
+   "terms": [
+    [
+     "human",
+     0.196
+    ],
+    [
+     "you're",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.257
+    ],
+    [
+     "Networked_Affect",
+     0.226
+    ],
+    [
+     "Transhumanism",
+     0.222
+    ]
+   ]
+  },
+  "ch12-p029|Cyborg_Theory": {
+   "sim": 0.3992,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.7,
+   "n": 11,
+   "a": 8,
+   "asim": 0.3952,
+   "terms": [
+    [
+     "human",
+     0.078
+    ],
+    [
+     "imitating",
+     0.027
+    ],
+    [
+     "mars",
+     0.017
+    ],
+    [
+     "doing",
+     0.016
+    ],
+    [
+     "life",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.317
+    ],
+    [
+     "Cognitive_Computing",
+     0.316
+    ],
+    [
+     "EcoEthics",
+     0.298
+    ]
+   ]
+  },
+  "ch12-p029|Networked_Affect": {
+   "sim": 0.3589,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.7,
+   "n": 11,
+   "a": 8,
+   "asim": 0.343,
+   "terms": [
+    [
+     "human",
+     0.059
+    ],
+    [
+     "doing",
+     0.031
+    ],
+    [
+     "thoughts",
+     0.029
+    ],
+    [
+     "impulses",
+     0.027
+    ],
+    [
+     "mars",
+     0.024
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.317
+    ],
+    [
+     "Cognitive_Computing",
+     0.316
+    ],
+    [
+     "EcoEthics",
+     0.298
+    ]
+   ]
+  },
+  "ch12-p077|Affective_Turn": {
+   "sim": 0.2988,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.3,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3075,
+   "terms": [
+    [
+     "reaction",
+     0.042
+    ],
+    [
+     "verbal",
+     0.039
+    ],
+    [
+     "call",
+     0.03
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.197
+    ],
+    [
+     "Relational_Ontology",
+     0.158
+    ],
+    [
+     "Cognitive_Computing",
+     0.135
+    ]
+   ]
+  },
+  "ch12-p077|Networked_Affect": {
+   "sim": 0.2784,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.4,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2927,
+   "terms": [
+    [
+     "reflex",
+     0.118
+    ],
+    [
+     "fluctuations",
+     0.108
+    ],
+    [
+     "phil",
+     0.025
+    ],
+    [
+     "resch",
+     0.015
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.197
+    ],
+    [
+     "Relational_Ontology",
+     0.158
+    ],
+    [
+     "Cognitive_Computing",
+     0.135
+    ]
+   ]
+  },
+  "ch12-p081|Transhumanism": {
+   "sim": 0.3541,
+   "tau": 0.2526,
+   "mean": 0.0233,
+   "pct": 99.9,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2671,
+   "terms": [
+    [
+     "human",
+     0.07
+    ],
+    [
+     "race",
+     0.036
+    ],
+    [
+     "android",
+     0.036
+    ],
+    [
+     "renewed",
+     0.018
+    ],
+    [
+     "undergo",
+     0.017
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.304
+    ],
+    [
+     "Cyborg_Theory",
+     0.303
+    ],
+    [
+     "Biopolitics",
+     0.286
+    ]
+   ]
+  },
+  "ch12-p081|PostAnthropocentrism": {
+   "sim": 0.3501,
+   "tau": 0.2526,
+   "mean": 0.0645,
+   "pct": 99.9,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3364,
+   "terms": [
+    [
+     "ideology",
+     0.288
+    ],
+    [
+     "suggest",
+     0.032
+    ],
+    [
+     "since",
+     0.017
+    ],
+    [
+     "work",
+     0.014
+    ],
+    [
+     "account",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.304
+    ],
+    [
+     "Cyborg_Theory",
+     0.303
+    ],
+    [
+     "Biopolitics",
+     0.286
+    ]
+   ]
+  },
+  "ch12-p086|Posthuman_Subjectivity": {
+   "sim": 0.3076,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.7,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3165,
+   "terms": [
+    [
+     "ideology",
+     0.225
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.303
+    ],
+    [
+     "Biopolitics",
+     0.288
+    ],
+    [
+     "Hybrid_Identity",
+     0.264
+    ]
+   ]
+  },
+  "ch12-p086|Transhumanism": {
+   "sim": 0.2931,
+   "tau": 0.2526,
+   "mean": 0.0233,
+   "pct": 99.7,
+   "n": 3,
+   "a": 3,
+   "asim": 0.275,
+   "terms": [
+    [
+     "human",
+     0.102
+    ],
+    [
+     "race",
+     0.059
+    ],
+    [
+     "part",
+     0.043
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.303
+    ],
+    [
+     "Biopolitics",
+     0.288
+    ],
+    [
+     "Hybrid_Identity",
+     0.264
+    ]
+   ]
+  },
+  "ch12-p087|Networked_Affect": {
+   "sim": 0.3167,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.9,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2833,
+   "terms": [
+    [
+     "empathic",
+     0.128
+    ],
+    [
+     "ability",
+     0.021
+    ],
+    [
+     "role-taking",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.251
+    ],
+    [
+     "Affective_Turn",
+     0.212
+    ],
+    [
+     "EcoEthics",
+     0.199
+    ]
+   ]
+  },
+  "ch12-p087|Cyborg_Theory": {
+   "sim": 0.259,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 97.4,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2422,
+   "terms": [
+    [
+     "androids",
+     0.039
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.251
+    ],
+    [
+     "Affective_Turn",
+     0.212
+    ],
+    [
+     "EcoEthics",
+     0.199
+    ]
+   ]
+  },
+  "ch12-p089|Cognitive_Computing": {
+   "sim": 0.3627,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.9,
+   "n": 8,
+   "a": 3,
+   "asim": 0.4318,
+   "terms": [
+    [
+     "machine-as",
+     0.071
+    ],
+    [
+     "conscious",
+     0.028
+    ],
+    [
+     "psyche",
+     0.019
+    ],
+    [
+     "assumed",
+     0.016
+    ],
+    [
+     "experienced",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.32
+    ],
+    [
+     "Embodied_Hybridity",
+     0.263
+    ],
+    [
+     "Feminist_Ethics",
+     0.258
+    ]
+   ]
+  },
+  "ch12-p089|Cyborg_Theory": {
+   "sim": 0.3485,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.4,
+   "n": 8,
+   "a": 6,
+   "asim": 0.4533,
+   "terms": [
+    [
+     "artificial",
+     0.164
+    ],
+    [
+     "empathy",
+     0.048
+    ],
+    [
+     "toward",
+     0.043
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.32
+    ],
+    [
+     "Embodied_Hybridity",
+     0.263
+    ],
+    [
+     "Feminist_Ethics",
+     0.258
+    ]
+   ]
+  },
+  "ch12-p090|Networked_Affect": {
+   "sim": 0.3406,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.4,
+   "n": 2,
+   "a": 2,
+   "asim": 0.4119,
+   "terms": [
+    [
+     "empathic",
+     0.132
+    ],
+    [
+     "animals",
+     0.038
+    ],
+    [
+     "androids",
+     0.015
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Feminist_Ethics",
+     0.229
+    ],
+    [
+     "EcoEthics",
+     0.207
+    ]
+   ]
+  },
+  "ch12-p090|Animal_Ethics": {
+   "sim": 0.2783,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.8,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3331,
+   "terms": [
+    [
+     "animals",
+     0.162
+    ],
+    [
+     "empathic",
+     0.023
+    ],
+    [
+     "included",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Feminist_Ethics",
+     0.229
+    ],
+    [
+     "EcoEthics",
+     0.207
+    ]
+   ]
+  },
+  "ch12-p099|Affective_Turn": {
+   "sim": 0.3437,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.7,
+   "n": 10,
+   "a": 10,
+   "asim": 0.3422,
+   "terms": [
+    [
+     "reactions",
+     0.083
+    ],
+    [
+     "unnatural",
+     0.05
+    ],
+    [
+     "resch's",
+     0.04
+    ],
+    [
+     "unhuman",
+     0.018
+    ],
+    [
+     "there's",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Feminist_Ethics",
+     0.249
+    ],
+    [
+     "Relational_Ontology",
+     0.217
+    ]
+   ]
+  },
+  "ch12-p099|Networked_Affect": {
+   "sim": 0.3473,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.5,
+   "n": 10,
+   "a": 6,
+   "asim": 0.3229,
+   "terms": [
+    [
+     "empathy",
+     0.076
+    ],
+    [
+     "androids",
+     0.048
+    ],
+    [
+     "capable",
+     0.014
+    ],
+    [
+     "feeling",
+     0.013
+    ],
+    [
+     "specific",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.278
+    ],
+    [
+     "Feminist_Ethics",
+     0.249
+    ],
+    [
+     "Relational_Ontology",
+     0.217
+    ]
+   ]
+  },
+  "ch12-p100|Cyborg_Theory": {
+   "sim": 0.3395,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.3,
+   "n": 1,
+   "a": 1,
+   "asim": 0.3395,
+   "terms": [
+    [
+     "android",
+     0.111
+    ],
+    [
+     "human",
+     0.046
+    ],
+    [
+     "wondered",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.289
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.212
+    ],
+    [
+     "Embodied_Hybridity",
+     0.209
+    ]
+   ]
+  },
+  "ch12-p100|Cognitive_Computing": {
+   "sim": 0.2975,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.1,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2975,
+   "terms": [
+    [
+     "android",
+     0.077
+    ],
+    [
+     "wondered",
+     0.038
+    ],
+    [
+     "human",
+     0.02
+    ],
+    [
+     "wonder",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.289
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.212
+    ],
+    [
+     "Embodied_Hybridity",
+     0.209
+    ]
+   ]
+  },
+  "ch12-p102|Posthuman_Subjectivity": {
+   "sim": 0.4371,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.9,
+   "n": 3,
+   "a": 1,
+   "asim": 0.3982,
+   "terms": [
+    [
+     "authentic",
+     0.047
+    ],
+    [
+     "distinction",
+     0.045
+    ],
+    [
+     "living",
+     0.031
+    ],
+    [
+     "constructs",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.427
+    ],
+    [
+     "Networked_Affect",
+     0.383
+    ],
+    [
+     "Affective_Turn",
+     0.38
+    ]
+   ]
+  },
+  "ch12-p102|Cyborg_Theory": {
+   "sim": 0.4698,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.9,
+   "n": 3,
+   "a": 1,
+   "asim": 0.4947,
+   "terms": [
+    [
+     "constructs",
+     0.04
+    ],
+    [
+     "humanoid",
+     0.04
+    ],
+    [
+     "authentic",
+     0.014
+    ],
+    [
+     "living",
+     0.013
+    ],
+    [
+     "distinction",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.427
+    ],
+    [
+     "Networked_Affect",
+     0.383
+    ],
+    [
+     "Affective_Turn",
+     0.38
+    ]
+   ]
+  },
+  "ch13-p020|Posthuman_Ethics": {
+   "sim": 0.2713,
+   "tau": 0.2526,
+   "mean": 0.0357,
+   "pct": 99.6,
+   "n": 5,
+   "a": 4,
+   "asim": 0.3062,
+   "terms": [
+    [
+     "ethics",
+     0.232
+    ],
+    [
+     "it's",
+     0.012
+    ],
+    [
+     "accord",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.281
+    ],
+    [
+     "Feminist_Ethics",
+     0.262
+    ],
+    [
+     "PostAnthropocentrism",
+     0.253
+    ]
+   ]
+  },
+  "ch13-p020|EcoEthics": {
+   "sim": 0.328,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.1,
+   "n": 5,
+   "a": 5,
+   "asim": 0.2755,
+   "terms": [
+    [
+     "life",
+     0.057
+    ],
+    [
+     "man",
+     0.027
+    ],
+    [
+     "island",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.281
+    ],
+    [
+     "Feminist_Ethics",
+     0.262
+    ],
+    [
+     "PostAnthropocentrism",
+     0.253
+    ]
+   ]
+  },
+  "ch13-p043|Feminist_Posthumanism": {
+   "sim": 0.2721,
+   "tau": 0.2526,
+   "mean": 0.0583,
+   "pct": 99.5,
+   "n": 6,
+   "a": 1,
+   "asim": 0.3017,
+   "terms": [
+    [
+     "imagination",
+     0.159
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.254
+    ],
+    [
+     "Posthuman_Animality",
+     0.218
+    ],
+    [
+     "Cyborg_Theory",
+     0.215
+    ]
+   ]
+  },
+  "ch13-p043|Feminist_Ethics": {
+   "sim": 0.2553,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.0,
+   "n": 6,
+   "a": 1,
+   "asim": 0.3209,
+   "terms": [
+    [
+     "imagination",
+     0.146
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.254
+    ],
+    [
+     "Posthuman_Animality",
+     0.218
+    ],
+    [
+     "Cyborg_Theory",
+     0.215
+    ]
+   ]
+  },
+  "ch13-p047|EcoEthics": {
+   "sim": 0.2739,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.2,
+   "n": 5,
+   "a": 4,
+   "asim": 0.3106,
+   "terms": [
+    [
+     "earth",
+     0.121
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.203
+    ],
+    [
+     "Cyborg_Theory",
+     0.185
+    ],
+    [
+     "Relational_Ontology",
+     0.171
+    ]
+   ]
+  },
+  "ch14-p003|Embodied_Hybridity": {
+   "sim": 0.2597,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.7,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2416,
+   "terms": [
+    [
+     "food",
+     0.076
+    ],
+    [
+     "baty",
+     0.067
+    ],
+    [
+     "trotted",
+     0.025
+    ],
+    [
+     "lithely",
+     0.017
+    ],
+    [
+     "see",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.197
+    ],
+    [
+     "Animal_Ethics",
+     0.193
+    ],
+    [
+     "Affective_Turn",
+     0.182
+    ]
+   ]
+  },
+  "ch14-p018|Affective_Turn": {
+   "sim": 0.2925,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.1,
+   "n": 7,
+   "a": 4,
+   "asim": 0.347,
+   "terms": [
+    [
+     "mental",
+     0.068
+    ],
+    [
+     "processes",
+     0.036
+    ],
+    [
+     "abstractness",
+     0.03
+    ],
+    [
+     "peculiar",
+     0.028
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.219
+    ],
+    [
+     "Feminist_Ethics",
+     0.183
+    ],
+    [
+     "Embodied_Hybridity",
+     0.169
+    ]
+   ]
+  },
+  "ch14-p032|Biopolitics": {
+   "sim": 0.2845,
+   "tau": 0.2526,
+   "mean": 0.0571,
+   "pct": 99.7,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2438,
+   "terms": [
+    [
+     "killed",
+     0.051
+    ],
+    [
+     "deliberately",
+     0.04
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.136
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.126
+    ],
+    [
+     "EcoEthics",
+     0.123
+    ]
+   ]
+  },
+  "ch14-p054|Biopolitics": {
+   "sim": 0.2722,
+   "tau": 0.2526,
+   "mean": 0.0571,
+   "pct": 99.5,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2193,
+   "terms": [
+    [
+     "human",
+     0.08
+    ],
+    [
+     "mercerism",
+     0.055
+    ],
+    [
+     "pris",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.201
+    ],
+    [
+     "Posthuman_Ethics",
+     0.198
+    ],
+    [
+     "EcoEthics",
+     0.187
+    ]
+   ]
+  },
+  "ch14-p055|Animal_Ethics": {
+   "sim": 0.4098,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.9,
+   "n": 6,
+   "a": 2,
+   "asim": 0.5335,
+   "terms": [
+    [
+     "animals-even",
+     0.095
+    ],
+    [
+     "sacred",
+     0.051
+    ],
+    [
+     "spiders-are",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.292
+    ],
+    [
+     "Embodied_Hybridity",
+     0.283
+    ],
+    [
+     "Biopolitics",
+     0.24
+    ]
+   ]
+  },
+  "ch14-p055|EcoEthics": {
+   "sim": 0.3289,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.3,
+   "n": 6,
+   "a": 6,
+   "asim": 0.2659,
+   "terms": [
+    [
+     "organic",
+     0.063
+    ],
+    [
+     "baty",
+     0.028
+    ],
+    [
+     "door",
+     0.019
+    ],
+    [
+     "rustled",
+     0.01
+    ],
+    [
+     "eggs",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.292
+    ],
+    [
+     "Embodied_Hybridity",
+     0.283
+    ],
+    [
+     "Biopolitics",
+     0.24
+    ]
+   ]
+  },
+  "ch14-p056|Embodied_Hybridity": {
+   "sim": 0.3375,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.2,
+   "n": 9,
+   "a": 9,
+   "asim": 0.3008,
+   "terms": [
+    [
+     "entity",
+     0.084
+    ],
+    [
+     "obscurely",
+     0.017
+    ],
+    [
+     "mentational",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.244
+    ],
+    [
+     "Networked_Affect",
+     0.234
+    ],
+    [
+     "Hybrid_Identity",
+     0.21
+    ]
+   ]
+  },
+  "ch14-p068|Posthuman_Ethics": {
+   "sim": 0.2649,
+   "tau": 0.2526,
+   "mean": 0.0357,
+   "pct": 99.5,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2649,
+   "terms": [
+    [
+     "human",
+     0.152
+    ],
+    [
+     "word",
+     0.048
+    ],
+    [
+     "baty",
+     0.021
+    ],
+    [
+     "pris",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.31
+    ],
+    [
+     "EcoEthics",
+     0.279
+    ],
+    [
+     "PostAnthropocentrism",
+     0.264
+    ]
+   ]
+  },
+  "ch14-p068|Animal_Ethics": {
+   "sim": 0.2621,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.3,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2621,
+   "terms": [
+    [
+     "human",
+     0.193
+    ],
+    [
+     "word",
+     0.056
+    ],
+    [
+     "baty",
+     0.022
+    ],
+    [
+     "used",
+     0.02
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.31
+    ],
+    [
+     "EcoEthics",
+     0.279
+    ],
+    [
+     "PostAnthropocentrism",
+     0.264
+    ]
+   ]
+  },
+  "ch14-p073|Posthuman_Subjectivity": {
+   "sim": 0.3424,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.9,
+   "n": 6,
+   "a": 3,
+   "asim": 0.29,
+   "terms": [
+    [
+     "abstractly",
+     0.119
+    ],
+    [
+     "think",
+     0.053
+    ],
+    [
+     "words",
+     0.019
+    ],
+    [
+     "don't",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.232
+    ],
+    [
+     "Transhumanism",
+     0.217
+    ],
+    [
+     "Posthuman_Animality",
+     0.197
+    ]
+   ]
+  },
+  "ch14-p073|Cognitive_Computing": {
+   "sim": 0.3022,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.2,
+   "n": 6,
+   "a": 3,
+   "asim": 0.3485,
+   "terms": [
+    [
+     "abstractly",
+     0.121
+    ],
+    [
+     "think",
+     0.113
+    ],
+    [
+     "gesticulated",
+     0.027
+    ],
+    [
+     "words",
+     0.02
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.232
+    ],
+    [
+     "Transhumanism",
+     0.217
+    ],
+    [
+     "Posthuman_Animality",
+     0.197
+    ]
+   ]
+  },
+  "ch15-p009|Posthuman_Animality": {
+   "sim": 0.2952,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.6,
+   "n": 5,
+   "a": 4,
+   "asim": 0.3542,
+   "terms": [
+    [
+     "animals",
+     0.227
+    ],
+    [
+     "scent",
+     0.022
+    ],
+    [
+     "stakes",
+     0.008
+    ],
+    [
+     "anyhow",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.242
+    ],
+    [
+     "Animal_Ethics",
+     0.228
+    ],
+    [
+     "PostAnthropocentrism",
+     0.186
+    ]
+   ]
+  },
+  "ch15-p014|Animal_Ethics": {
+   "sim": 0.2821,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.9,
+   "n": 2,
+   "a": 2,
+   "asim": 0.4239,
+   "terms": [
+    [
+     "goat",
+     0.395
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.233
+    ],
+    [
+     "EcoEthics",
+     0.191
+    ],
+    [
+     "Embodied_Hybridity",
+     0.189
+    ]
+   ]
+  },
+  "ch15-p017|Animal_Ethics": {
+   "sim": 0.3386,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.2,
+   "n": 4,
+   "a": 1,
+   "asim": 0.333,
+   "terms": [
+    [
+     "rabbits",
+     0.252
+    ],
+    [
+     "mentioned",
+     0.085
+    ],
+    [
+     "thought",
+     0.028
+    ],
+    [
+     "much",
+     0.017
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.291
+    ],
+    [
+     "PostAnthropocentrism",
+     0.253
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.209
+    ]
+   ]
+  },
+  "ch15-p017|Posthuman_Animality": {
+   "sim": 0.3363,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.5,
+   "n": 4,
+   "a": 1,
+   "asim": 0.3081,
+   "terms": [
+    [
+     "rabbits",
+     0.209
+    ],
+    [
+     "thought",
+     0.049
+    ],
+    [
+     "mentioned",
+     0.039
+    ],
+    [
+     "much",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.291
+    ],
+    [
+     "PostAnthropocentrism",
+     0.253
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.209
+    ]
+   ]
+  },
+  "ch15-p019|Animal_Ethics": {
+   "sim": 0.3236,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.8,
+   "n": 1,
+   "a": 1,
+   "asim": 0.3236,
+   "terms": [
+    [
+     "animal",
+     0.118
+    ],
+    [
+     "goat",
+     0.058
+    ],
+    [
+     "anyone",
+     0.009
+    ],
+    [
+     "taught",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.214
+    ],
+    [
+     "EcoEthics",
+     0.196
+    ],
+    [
+     "PostAnthropocentrism",
+     0.177
+    ]
+   ]
+  },
+  "ch15-p019|Posthuman_Animality": {
+   "sim": 0.2986,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.8,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2986,
+   "terms": [
+    [
+     "animal",
+     0.068
+    ],
+    [
+     "goat",
+     0.047
+    ],
+    [
+     "taught",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.214
+    ],
+    [
+     "EcoEthics",
+     0.196
+    ],
+    [
+     "PostAnthropocentrism",
+     0.177
+    ]
+   ]
+  },
+  "ch15-p021|Animal_Ethics": {
+   "sim": 0.3124,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.6,
+   "n": 6,
+   "a": 6,
+   "asim": 0.3627,
+   "terms": [
+    [
+     "animalowner",
+     0.16
+    ],
+    [
+     "goat-especially",
+     0.062
+    ],
+    [
+     "advantages",
+     0.021
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.234
+    ],
+    [
+     "EcoEthics",
+     0.199
+    ],
+    [
+     "PostAnthropocentrism",
+     0.156
+    ]
+   ]
+  },
+  "ch15-p025|Animal_Ethics": {
+   "sim": 0.2532,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.0,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3395,
+   "terms": [
+    [
+     "animal",
+     0.34
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.206
+    ],
+    [
+     "PostAnthropocentrism",
+     0.171
+    ],
+    [
+     "EcoEthics",
+     0.152
+    ]
+   ]
+  },
+  "ch15-p030|Animal_Ethics": {
+   "sim": 0.282,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.8,
+   "n": 4,
+   "a": 2,
+   "asim": 0.3878,
+   "terms": [
+    [
+     "animal",
+     0.359
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.219
+    ],
+    [
+     "Embodied_Hybridity",
+     0.202
+    ],
+    [
+     "EcoEthics",
+     0.17
+    ]
+   ]
+  },
+  "ch15-p034|Posthuman_Animality": {
+   "sim": 0.2576,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.6,
+   "n": 2,
+   "a": 2,
+   "asim": 0.2651,
+   "terms": [
+    [
+     "goat",
+     0.106
+    ],
+    [
+     "perspicacity",
+     0.053
+    ],
+    [
+     "regarded",
+     0.029
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.241
+    ],
+    [
+     "Embodied_Hybridity",
+     0.228
+    ],
+    [
+     "EcoEthics",
+     0.098
+    ]
+   ]
+  },
+  "ch15-p041|Animal_Ethics": {
+   "sim": 0.3016,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.3,
+   "n": 4,
+   "a": 2,
+   "asim": 0.2776,
+   "terms": [
+    [
+     "goat",
+     0.126
+    ],
+    [
+     "cage",
+     0.032
+    ],
+    [
+     "circled",
+     0.013
+    ],
+    [
+     "peered",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.23
+    ],
+    [
+     "Embodied_Hybridity",
+     0.213
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.146
+    ]
+   ]
+  },
+  "ch15-p042|Animal_Ethics": {
+   "sim": 0.3073,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.4,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2812,
+   "terms": [
+    [
+     "animal",
+     0.303
+    ],
+    [
+     "value",
+     0.03
+    ],
+    [
+     "rarely",
+     0.008
+    ],
+    [
+     "genuine",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.175
+    ],
+    [
+     "Embodied_Hybridity",
+     0.144
+    ],
+    [
+     "Hybrid_Identity",
+     0.14
+    ]
+   ]
+  },
+  "ch15-p042|Posthuman_Animality": {
+   "sim": 0.2746,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.0,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2387,
+   "terms": [
+    [
+     "animal",
+     0.231
+    ],
+    [
+     "genuine",
+     0.016
+    ],
+    [
+     "value",
+     0.015
+    ],
+    [
+     "rarely",
+     0.013
+    ],
+    [
+     "enormous",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "PostAnthropocentrism",
+     0.175
+    ],
+    [
+     "Embodied_Hybridity",
+     0.144
+    ],
+    [
+     "Hybrid_Identity",
+     0.14
+    ]
+   ]
+  },
+  "ch15-p043|Animal_Ethics": {
+   "sim": 0.2946,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.0,
+   "n": 5,
+   "a": 2,
+   "asim": 0.3266,
+   "terms": [
+    [
+     "goat",
+     0.099
+    ],
+    [
+     "nubian",
+     0.063
+    ],
+    [
+     "black",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.229
+    ],
+    [
+     "Posthuman_Animality",
+     0.229
+    ],
+    [
+     "Hybrid_Identity",
+     0.201
+    ]
+   ]
+  },
+  "ch15-p056|Affective_Turn": {
+   "sim": 0.3374,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.7,
+   "n": 7,
+   "a": 1,
+   "asim": 0.3055,
+   "terms": [
+    [
+     "empathy",
+     0.083
+    ],
+    [
+     "gladness",
+     0.035
+    ],
+    [
+     "face",
+     0.033
+    ],
+    [
+     "animated",
+     0.03
+    ],
+    [
+     "switch",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.323
+    ],
+    [
+     "PostAnthropocentrism",
+     0.281
+    ],
+    [
+     "Animal_Ethics",
+     0.272
+    ]
+   ]
+  },
+  "ch15-p056|Networked_Affect": {
+   "sim": 0.3332,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.2,
+   "n": 7,
+   "a": 7,
+   "asim": 0.2802,
+   "terms": [
+    [
+     "feeling",
+     0.05
+    ],
+    [
+     "reach",
+     0.013
+    ],
+    [
+     "potential",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.323
+    ],
+    [
+     "PostAnthropocentrism",
+     0.281
+    ],
+    [
+     "Animal_Ethics",
+     0.272
+    ]
+   ]
+  },
+  "ch15-p058|Cyborg_Theory": {
+   "sim": 0.3241,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.2,
+   "n": 3,
+   "a": 3,
+   "asim": 0.2618,
+   "terms": [
+    [
+     "fusion",
+     0.195
+    ],
+    [
+     "hang",
+     0.022
+    ],
+    [
+     "gotten",
+     0.013
+    ],
+    [
+     "never",
+     0.008
+    ],
+    [
+     "really",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "EcoEthics",
+     0.275
+    ],
+    [
+     "Relational_Ontology",
+     0.254
+    ]
+   ]
+  },
+  "ch15-p058|Networked_Affect": {
+   "sim": 0.313,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.8,
+   "n": 3,
+   "a": 1,
+   "asim": 0.241,
+   "terms": [
+    [
+     "empathy",
+     0.176
+    ],
+    [
+     "formless",
+     0.021
+    ],
+    [
+     "streams",
+     0.021
+    ],
+    [
+     "showed",
+     0.017
+    ],
+    [
+     "screen",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.286
+    ],
+    [
+     "EcoEthics",
+     0.275
+    ],
+    [
+     "Relational_Ontology",
+     0.254
+    ]
+   ]
+  },
+  "ch15-p061|Networked_Affect": {
+   "sim": 0.2555,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 97.7,
+   "n": 11,
+   "a": 8,
+   "asim": 0.2515,
+   "terms": [
+    [
+     "organ",
+     0.038
+    ],
+    [
+     "mood",
+     0.03
+    ],
+    [
+     "understand",
+     0.019
+    ],
+    [
+     "means",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Subjectivity",
+     0.222
+    ],
+    [
+     "Affective_Turn",
+     0.208
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.186
+    ]
+   ]
+  },
+  "ch15-p092|Feminist_Ethics": {
+   "sim": 0.2704,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.5,
+   "n": 7,
+   "a": 1,
+   "asim": 0.2744,
+   "terms": [
+    [
+     "empathy",
+     0.14
+    ],
+    [
+     "wife",
+     0.045
+    ],
+    [
+     "crouched",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.245
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.224
+    ],
+    [
+     "Posthuman_Ethics",
+     0.223
+    ]
+   ]
+  },
+  "ch15-p094|EcoEthics": {
+   "sim": 0.3323,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.4,
+   "n": 3,
+   "a": 1,
+   "asim": 0.283,
+   "terms": [
+    [
+     "landscape",
+     0.047
+    ],
+    [
+     "desolation",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.199
+    ],
+    [
+     "Embodied_Hybridity",
+     0.184
+    ],
+    [
+     "Posthuman_Ethics",
+     0.144
+    ]
+   ]
+  },
+  "ch15-p101|PostAnthropocentrism": {
+   "sim": 0.3861,
+   "tau": 0.2526,
+   "mean": 0.0645,
+   "pct": 99.9,
+   "n": 5,
+   "a": 2,
+   "asim": 0.4045,
+   "terms": [
+    [
+     "life",
+     0.121
+    ],
+    [
+     "identity",
+     0.036
+    ],
+    [
+     "violate",
+     0.02
+    ],
+    [
+     "condition",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.33
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.317
+    ],
+    [
+     "Hybrid_Identity",
+     0.312
+    ]
+   ]
+  },
+  "ch15-p101|Posthuman_Ethics": {
+   "sim": 0.3391,
+   "tau": 0.2526,
+   "mean": 0.0357,
+   "pct": 99.9,
+   "n": 5,
+   "a": 2,
+   "asim": 0.3231,
+   "terms": [
+    [
+     "life",
+     0.072
+    ],
+    [
+     "violate",
+     0.029
+    ],
+    [
+     "condition",
+     0.023
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.33
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.317
+    ],
+    [
+     "Hybrid_Identity",
+     0.312
+    ]
+   ]
+  },
+  "ch15-p103|Embodied_Hybridity": {
+   "sim": 0.2878,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.1,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2962,
+   "terms": [
+    [
+     "handles",
+     0.059
+    ],
+    [
+     "empathy",
+     0.05
+    ],
+    [
+     "once",
+     0.029
+    ],
+    [
+     "living",
+     0.017
+    ],
+    [
+     "stood",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.2
+    ],
+    [
+     "Cyborg_Theory",
+     0.198
+    ],
+    [
+     "Affective_Turn",
+     0.198
+    ]
+   ]
+  },
+  "ch15-p109|EcoEthics": {
+   "sim": 0.3139,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 98.8,
+   "n": 17,
+   "a": 13,
+   "asim": 0.2356,
+   "terms": [
+    [
+     "i'll",
+     0.083
+    ],
+    [
+     "way",
+     0.025
+    ],
+    [
+     "living",
+     0.013
+    ],
+    [
+     "another",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.175
+    ],
+    [
+     "Posthuman_Ethics",
+     0.158
+    ],
+    [
+     "Cyborg_Theory",
+     0.148
+    ]
+   ]
+  },
+  "ch15-p129|Animal_Ethics": {
+   "sim": 0.265,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 97.4,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2888,
+   "terms": [
+    [
+     "goats",
+     0.291
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.215
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.148
+    ],
+    [
+     "Feminist_Ethics",
+     0.111
+    ]
+   ]
+  },
+  "ch15-p129|Posthuman_Animality": {
+   "sim": 0.2657,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.3,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2581,
+   "terms": [
+    [
+     "goats",
+     0.216
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.215
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.148
+    ],
+    [
+     "Feminist_Ethics",
+     0.111
+    ]
+   ]
+  },
+  "ch16-p002|Cyborg_Theory": {
+   "sim": 0.2826,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.5,
+   "n": 9,
+   "a": 4,
+   "asim": 0.2481,
+   "terms": [
+    [
+     "androids",
+     0.045
+    ],
+    [
+     "dream",
+     0.042
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.222
+    ],
+    [
+     "Embodied_Hybridity",
+     0.22
+    ],
+    [
+     "EcoEthics",
+     0.22
+    ]
+   ]
+  },
+  "ch16-p003|Embodied_Hybridity": {
+   "sim": 0.3021,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 97.9,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2689,
+   "terms": [
+    [
+     "life",
+     0.026
+    ],
+    [
+     "escape",
+     0.016
+    ],
+    [
+     "so-called",
+     0.007
+    ],
+    [
+     "preoccupations",
+     0.007
+    ],
+    [
+     "group",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.231
+    ],
+    [
+     "Posthuman_Ethics",
+     0.213
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.212
+    ]
+   ]
+  },
+  "ch16-p004|Cyborg_Theory": {
+   "sim": 0.281,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.4,
+   "n": 11,
+   "a": 11,
+   "asim": 0.313,
+   "terms": [
+    [
+     "micro-universe",
+     0.098
+    ],
+    [
+     "perceived",
+     0.045
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.239
+    ],
+    [
+     "Hybrid_Identity",
+     0.215
+    ],
+    [
+     "Biopolitics",
+     0.204
+    ]
+   ]
+  },
+  "ch16-p004|EcoEthics": {
+   "sim": 0.272,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.1,
+   "n": 11,
+   "a": 8,
+   "asim": 0.3723,
+   "terms": [
+    [
+     "life",
+     0.081
+    ],
+    [
+     "cycle",
+     0.069
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.239
+    ],
+    [
+     "Hybrid_Identity",
+     0.215
+    ],
+    [
+     "Biopolitics",
+     0.204
+    ]
+   ]
+  },
+  "ch16-p028|Posthuman_Subjectivity": {
+   "sim": 0.2759,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.2,
+   "n": 9,
+   "a": 8,
+   "asim": 0.3867,
+   "terms": [
+    [
+     "i-i-personary-really",
+     0.099
+    ],
+    [
+     "exist",
+     0.029
+    ],
+    [
+     "illusion",
+     0.01
+    ],
+    [
+     "type",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.295
+    ],
+    [
+     "Cyborg_Theory",
+     0.276
+    ],
+    [
+     "Transhumanism",
+     0.224
+    ]
+   ]
+  },
+  "ch16-p028|Hybrid_Identity": {
+   "sim": 0.2738,
+   "tau": 0.2526,
+   "mean": 0.0365,
+   "pct": 99.5,
+   "n": 9,
+   "a": 8,
+   "asim": 0.42,
+   "terms": [
+    [
+     "i-i-personary-really",
+     0.118
+    ],
+    [
+     "representative",
+     0.042
+    ],
+    [
+     "exist",
+     0.035
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.295
+    ],
+    [
+     "Cyborg_Theory",
+     0.276
+    ],
+    [
+     "Transhumanism",
+     0.224
+    ]
+   ]
+  },
+  "ch16-p029|Embodied_Hybridity": {
+   "sim": 0.311,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.3,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3553,
+   "terms": [
+    [
+     "ants",
+     0.14
+    ],
+    [
+     "physically",
+     0.039
+    ],
+    [
+     "feel",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Hybrid_Identity",
+     0.184
+    ],
+    [
+     "Posthuman_Animality",
+     0.18
+    ],
+    [
+     "Animal_Ethics",
+     0.151
+    ]
+   ]
+  },
+  "ch16-p035|Affective_Turn": {
+   "sim": 0.2896,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.0,
+   "n": 8,
+   "a": 7,
+   "asim": 0.3929,
+   "terms": [
+    [
+     "emotional",
+     0.122
+    ],
+    [
+     "feeling-sense",
+     0.041
+    ],
+    [
+     "meaning",
+     0.018
+    ],
+    [
+     "actual",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.292
+    ],
+    [
+     "Cyborg_Theory",
+     0.272
+    ],
+    [
+     "Cognitive_Computing",
+     0.256
+    ]
+   ]
+  },
+  "ch16-p035|Posthuman_Subjectivity": {
+   "sim": 0.2723,
+   "tau": 0.2526,
+   "mean": 0.0319,
+   "pct": 99.0,
+   "n": 8,
+   "a": 7,
+   "asim": 0.313,
+   "terms": [
+    [
+     "awareness",
+     0.054
+    ],
+    [
+     "feeling-sense",
+     0.038
+    ],
+    [
+     "emotional",
+     0.009
+    ],
+    [
+     "meaning",
+     0.007
+    ],
+    [
+     "actual",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.292
+    ],
+    [
+     "Cyborg_Theory",
+     0.272
+    ],
+    [
+     "Cognitive_Computing",
+     0.256
+    ]
+   ]
+  },
+  "ch16-p044|Embodied_Hybridity": {
+   "sim": 0.3173,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.7,
+   "n": 16,
+   "a": 3,
+   "asim": 0.2417,
+   "terms": [
+    [
+     "baty",
+     0.064
+    ],
+    [
+     "manifestations",
+     0.061
+    ],
+    [
+     "encountered",
+     0.019
+    ],
+    [
+     "progressively",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.25
+    ],
+    [
+     "EcoEthics",
+     0.246
+    ],
+    [
+     "Networked_Affect",
+     0.214
+    ]
+   ]
+  },
+  "ch16-p056|Cognitive_Computing": {
+   "sim": 0.2861,
+   "tau": 0.2526,
+   "mean": 0.0569,
+   "pct": 99.0,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2757,
+   "terms": [
+    [
+     "think",
+     0.132
+    ],
+    [
+     "doing-then",
+     0.011
+    ],
+    [
+     "much",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.242
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.238
+    ],
+    [
+     "Networked_Affect",
+     0.234
+    ]
+   ]
+  },
+  "ch16-p058|Feminist_Ethics": {
+   "sim": 0.3282,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.9,
+   "n": 4,
+   "a": 3,
+   "asim": 0.2548,
+   "terms": [
+    [
+     "philosophical",
+     0.215
+    ],
+    [
+     "don't",
+     0.012
+    ],
+    [
+     "because",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.262
+    ],
+    [
+     "Posthuman_Ethics",
+     0.253
+    ],
+    [
+     "Networked_Affect",
+     0.24
+    ]
+   ]
+  },
+  "ch16-p058|EcoEthics": {
+   "sim": 0.3185,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.0,
+   "n": 4,
+   "a": 3,
+   "asim": 0.3341,
+   "terms": [
+    [
+     "philosophical",
+     0.252
+    ],
+    [
+     "don't",
+     0.047
+    ],
+    [
+     "pause",
+     0.024
+    ],
+    [
+     "it's",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Posthumanism",
+     0.262
+    ],
+    [
+     "Posthuman_Ethics",
+     0.253
+    ],
+    [
+     "Networked_Affect",
+     0.24
+    ]
+   ]
+  },
+  "ch17-p014|Animal_Ethics": {
+   "sim": 0.3065,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.4,
+   "n": 6,
+   "a": 4,
+   "asim": 0.3558,
+   "terms": [
+    [
+     "animals",
+     0.269
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.222
+    ],
+    [
+     "Embodied_Hybridity",
+     0.137
+    ],
+    [
+     "EcoEthics",
+     0.093
+    ]
+   ]
+  },
+  "ch17-p017|Transhumanism": {
+   "sim": 0.2643,
+   "tau": 0.2526,
+   "mean": 0.0233,
+   "pct": 99.4,
+   "n": 7,
+   "a": 4,
+   "asim": 0.3656,
+   "terms": [
+    [
+     "transistorized",
+     0.084
+    ],
+    [
+     "you're",
+     0.056
+    ],
+    [
+     "animal",
+     0.043
+    ],
+    [
+     "organic",
+     0.019
+    ],
+    [
+     "entity",
+     0.018
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.263
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.238
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.211
+    ]
+   ]
+  },
+  "ch17-p017|Cyborg_Theory": {
+   "sim": 0.2806,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.3,
+   "n": 7,
+   "a": 4,
+   "asim": 0.3719,
+   "terms": [
+    [
+     "transistorized",
+     0.03
+    ],
+    [
+     "you're",
+     0.029
+    ],
+    [
+     "animal",
+     0.026
+    ],
+    [
+     "organic",
+     0.025
+    ],
+    [
+     "made",
+     0.017
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.263
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.238
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.211
+    ]
+   ]
+  },
+  "ch17-p043|Feminist_Ethics": {
+   "sim": 0.2685,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.4,
+   "n": 18,
+   "a": 18,
+   "asim": 0.2142,
+   "terms": [
+    [
+     "intellectual",
+     0.039
+    ],
+    [
+     "live",
+     0.009
+    ],
+    [
+     "mechanical",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.253
+    ],
+    [
+     "Biopolitics",
+     0.252
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.231
+    ]
+   ]
+  },
+  "ch18-p005|Affective_Turn": {
+   "sim": 0.2917,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.1,
+   "n": 3,
+   "a": 2,
+   "asim": 0.296,
+   "terms": [
+    [
+     "happiness",
+     0.054
+    ],
+    [
+     "fragrance",
+     0.034
+    ],
+    [
+     "being-for",
+     0.022
+    ],
+    [
+     "sense",
+     0.02
+    ],
+    [
+     "dull",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.238
+    ],
+    [
+     "Embodied_Hybridity",
+     0.225
+    ],
+    [
+     "Networked_Affect",
+     0.176
+    ]
+   ]
+  },
+  "ch18-p022|Embodied_Hybridity": {
+   "sim": 0.2742,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 95.9,
+   "n": 6,
+   "a": 4,
+   "asim": 0.3045,
+   "terms": [
+    [
+     "legs",
+     0.27
+    ],
+    [
+     "need",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "Animal_Ethics",
+     0.162
+    ],
+    [
+     "EcoEthics",
+     0.142
+    ],
+    [
+     "Biopolitics",
+     0.108
+    ]
+   ]
+  },
+  "ch18-p039|Embodied_Hybridity": {
+   "sim": 0.2554,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.3,
+   "n": 2,
+   "a": 1,
+   "asim": 0.2503,
+   "terms": [
+    [
+     "legs",
+     0.041
+    ],
+    [
+     "spider",
+     0.036
+    ],
+    [
+     "freedom",
+     0.032
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.239
+    ],
+    [
+     "Feminist_Ethics",
+     0.15
+    ],
+    [
+     "Posthuman_Ethics",
+     0.142
+    ]
+   ]
+  },
+  "ch18-p050|Relational_Ontology": {
+   "sim": 0.3433,
+   "tau": 0.2526,
+   "mean": 0.0265,
+   "pct": 99.8,
+   "n": 4,
+   "a": 1,
+   "asim": 0.4073,
+   "terms": [
+    [
+     "empathy",
+     0.126
+    ],
+    [
+     "entity",
+     0.076
+    ],
+    [
+     "humans",
+     0.027
+    ],
+    [
+     "system",
+     0.024
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.342
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.318
+    ],
+    [
+     "Posthuman_Ethics",
+     0.312
+    ]
+   ]
+  },
+  "ch18-p050|Networked_Affect": {
+   "sim": 0.3558,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.7,
+   "n": 4,
+   "a": 1,
+   "asim": 0.4191,
+   "terms": [
+    [
+     "empathy",
+     0.113
+    ],
+    [
+     "entity",
+     0.065
+    ],
+    [
+     "humans",
+     0.064
+    ],
+    [
+     "system",
+     0.037
+    ],
+    [
+     "irmgard",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Feminist_Ethics",
+     0.342
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.318
+    ],
+    [
+     "Posthuman_Ethics",
+     0.312
+    ]
+   ]
+  },
+  "ch18-p051|Feminist_Ethics": {
+   "sim": 0.2847,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.5,
+   "n": 6,
+   "a": 1,
+   "asim": 0.276,
+   "terms": [
+    [
+     "empathy",
+     0.215
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.256
+    ],
+    [
+     "Affective_Turn",
+     0.252
+    ],
+    [
+     "Relational_Ontology",
+     0.244
+    ]
+   ]
+  },
+  "ch18-p051|Networked_Affect": {
+   "sim": 0.2665,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.2,
+   "n": 6,
+   "a": 1,
+   "asim": 0.2613,
+   "terms": [
+    [
+     "empathy",
+     0.196
+    ],
+    [
+     "it's",
+     0.047
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.256
+    ],
+    [
+     "Affective_Turn",
+     0.252
+    ],
+    [
+     "Relational_Ontology",
+     0.244
+    ]
+   ]
+  },
+  "ch18-p053|Feminist_Ethics": {
+   "sim": 0.294,
+   "tau": 0.2526,
+   "mean": 0.0651,
+   "pct": 99.6,
+   "n": 6,
+   "a": 5,
+   "asim": 0.4006,
+   "terms": [
+    [
+     "empathy",
+     0.187
+    ],
+    [
+     "experience",
+     0.032
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.294
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.24
+    ],
+    [
+     "EcoEthics",
+     0.229
+    ]
+   ]
+  },
+  "ch18-p053|Posthuman_Ethics": {
+   "sim": 0.2557,
+   "tau": 0.2526,
+   "mean": 0.0357,
+   "pct": 99.3,
+   "n": 6,
+   "a": 5,
+   "asim": 0.317,
+   "terms": [
+    [
+     "empathy",
+     0.129
+    ],
+    [
+     "swindle",
+     0.037
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.294
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.24
+    ],
+    [
+     "EcoEthics",
+     0.229
+    ]
+   ]
+  },
+  "ch18-p059|Cyborg_Theory": {
+   "sim": 0.3744,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 99.5,
+   "n": 3,
+   "a": 3,
+   "asim": 0.274,
+   "terms": [
+    [
+     "humans",
+     0.227
+    ],
+    [
+     "mean",
+     0.033
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.336
+    ],
+    [
+     "Cognitive_Computing",
+     0.302
+    ],
+    [
+     "Animal_Ethics",
+     0.301
+    ]
+   ]
+  },
+  "ch18-p059|Networked_Affect": {
+   "sim": 0.3348,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 99.3,
+   "n": 3,
+   "a": 3,
+   "asim": 0.3001,
+   "terms": [
+    [
+     "humans",
+     0.232
+    ],
+    [
+     "mean",
+     0.038
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.336
+    ],
+    [
+     "Cognitive_Computing",
+     0.302
+    ],
+    [
+     "Animal_Ethics",
+     0.301
+    ]
+   ]
+  },
+  "ch18-p060|Embodied_Hybridity": {
+   "sim": 0.2829,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 96.4,
+   "n": 5,
+   "a": 1,
+   "asim": 0.2213,
+   "terms": [
+    [
+     "spider",
+     0.043
+    ],
+    [
+     "leg",
+     0.039
+    ],
+    [
+     "pris",
+     0.025
+    ],
+    [
+     "another",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.168
+    ],
+    [
+     "Animal_Ethics",
+     0.163
+    ],
+    [
+     "Feminist_Ethics",
+     0.149
+    ]
+   ]
+  },
+  "ch18-p060|EcoEthics": {
+   "sim": 0.2612,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 96.8,
+   "n": 5,
+   "a": 4,
+   "asim": 0.2875,
+   "terms": [
+    [
+     "mind",
+     0.065
+    ],
+    [
+     "drowned",
+     0.06
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.168
+    ],
+    [
+     "Animal_Ethics",
+     0.163
+    ],
+    [
+     "Feminist_Ethics",
+     0.149
+    ]
+   ]
+  },
+  "ch18-p063|EcoEthics": {
+   "sim": 0.2752,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.3,
+   "n": 7,
+   "a": 7,
+   "asim": 0.2848,
+   "terms": [
+    [
+     "spiders",
+     0.14
+    ],
+    [
+     "case",
+     0.013
+    ],
+    [
+     "it's",
+     0.008
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.215
+    ],
+    [
+     "Posthuman_Ethics",
+     0.165
+    ],
+    [
+     "Animal_Ethics",
+     0.155
+    ]
+   ]
+  },
+  "ch18-p063|Embodied_Hybridity": {
+   "sim": 0.2605,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.8,
+   "n": 7,
+   "a": 5,
+   "asim": 0.2837,
+   "terms": [
+    [
+     "living",
+     0.048
+    ],
+    [
+     "spider",
+     0.036
+    ],
+    [
+     "earth",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.215
+    ],
+    [
+     "Posthuman_Ethics",
+     0.165
+    ],
+    [
+     "Animal_Ethics",
+     0.155
+    ]
+   ]
+  },
+  "ch18-p070|Posthuman_Animality": {
+   "sim": 0.4054,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 99.9,
+   "n": 10,
+   "a": 1,
+   "asim": 0.3981,
+   "terms": [
+    [
+     "animals",
+     0.064
+    ],
+    [
+     "mummified",
+     0.036
+    ],
+    [
+     "floor",
+     0.033
+    ],
+    [
+     "manifested",
+     0.029
+    ],
+    [
+     "pieces",
+     0.01
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.314
+    ],
+    [
+     "EcoEthics",
+     0.253
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.227
+    ]
+   ]
+  },
+  "ch18-p070|Animal_Ethics": {
+   "sim": 0.3617,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 99.4,
+   "n": 10,
+   "a": 4,
+   "asim": 0.3423,
+   "terms": [
+    [
+     "creatures",
+     0.067
+    ],
+    [
+     "crow",
+     0.046
+    ],
+    [
+     "most-a",
+     0.018
+    ],
+    [
+     "perch",
+     0.013
+    ],
+    [
+     "donkey's",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.314
+    ],
+    [
+     "EcoEthics",
+     0.253
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.227
+    ]
+   ]
+  },
+  "ch19-p004|Networked_Affect": {
+   "sim": 0.2594,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 97.8,
+   "n": 2,
+   "a": 2,
+   "asim": 0.1841,
+   "terms": [
+    [
+     "sensed",
+     0.055
+    ],
+    [
+     "sense",
+     0.026
+    ],
+    [
+     "lifeless",
+     0.012
+    ],
+    [
+     "reverberating",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.248
+    ],
+    [
+     "EcoEthics",
+     0.233
+    ],
+    [
+     "Cyborg_Theory",
+     0.19
+    ]
+   ]
+  },
+  "ch19-p022|Posthuman_Animality": {
+   "sim": 0.2662,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.4,
+   "n": 13,
+   "a": 11,
+   "asim": 0.2269,
+   "terms": [
+    [
+     "animal",
+     0.101
+    ],
+    [
+     "live",
+     0.015
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.282
+    ],
+    [
+     "Animal_Ethics",
+     0.221
+    ],
+    [
+     "Cyborg_Theory",
+     0.183
+    ]
+   ]
+  },
+  "ch19-p022|EcoEthics": {
+   "sim": 0.2861,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 97.7,
+   "n": 13,
+   "a": 3,
+   "asim": 0.2272,
+   "terms": [],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.282
+    ],
+    [
+     "Animal_Ethics",
+     0.221
+    ],
+    [
+     "Cyborg_Theory",
+     0.183
+    ]
+   ]
+  },
+  "ch19-p030|Cyborg_Theory": {
+   "sim": 0.2821,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 98.4,
+   "n": 21,
+   "a": 4,
+   "asim": 0.2389,
+   "terms": [
+    [
+     "prototype",
+     0.105
+    ],
+    [
+     "legion",
+     0.008
+    ],
+    [
+     "rosen-rachael",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.202
+    ],
+    [
+     "Networked_Affect",
+     0.201
+    ],
+    [
+     "Hybrid_Identity",
+     0.199
+    ]
+   ]
+  },
+  "ch19-p030|Embodied_Hybridity": {
+   "sim": 0.2573,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.6,
+   "n": 21,
+   "a": 3,
+   "asim": 0.2178,
+   "terms": [
+    [
+     "eyes",
+     0.099
+    ]
+   ],
+   "alt": [
+    [
+     "Cognitive_Computing",
+     0.202
+    ],
+    [
+     "Networked_Affect",
+     0.201
+    ],
+    [
+     "Hybrid_Identity",
+     0.199
+    ]
+   ]
+  },
+  "ch20-p008|EcoEthics": {
+   "sim": 0.3373,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 99.5,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2547,
+   "terms": [
+    [
+     "famine",
+     0.094
+    ],
+    [
+     "scoure",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.224
+    ],
+    [
+     "PostAnthropocentrism",
+     0.199
+    ],
+    [
+     "Posthuman_Ethics",
+     0.195
+    ]
+   ]
+  },
+  "ch20-p008|Posthuman_Animality": {
+   "sim": 0.2561,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 96.3,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2754,
+   "terms": [
+    [
+     "scoure",
+     0.065
+    ],
+    [
+     "famine",
+     0.03
+    ]
+   ],
+   "alt": [
+    [
+     "Biopolitics",
+     0.224
+    ],
+    [
+     "PostAnthropocentrism",
+     0.199
+    ],
+    [
+     "Posthuman_Ethics",
+     0.195
+    ]
+   ]
+  },
+  "ch21-p001|EcoEthics": {
+   "sim": 0.3053,
+   "tau": 0.2526,
+   "mean": 0.0935,
+   "pct": 98.4,
+   "n": 5,
+   "a": 4,
+   "asim": 0.302,
+   "terms": [
+    [
+     "thought",
+     0.048
+    ],
+    [
+     "animals",
+     0.036
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.258
+    ],
+    [
+     "Animal_Ethics",
+     0.168
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.148
+    ]
+   ]
+  },
+  "ch21-p001|Embodied_Hybridity": {
+   "sim": 0.3114,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.4,
+   "n": 5,
+   "a": 4,
+   "asim": 0.277,
+   "terms": [
+    [
+     "animals",
+     0.059
+    ],
+    [
+     "thought",
+     0.018
+    ],
+    [
+     "grazed",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.258
+    ],
+    [
+     "Animal_Ethics",
+     0.168
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.148
+    ]
+   ]
+  },
+  "ch21-p014|Cyborg_Theory": {
+   "sim": 0.2635,
+   "tau": 0.2526,
+   "mean": 0.0734,
+   "pct": 97.7,
+   "n": 7,
+   "a": 7,
+   "asim": 0.3223,
+   "terms": [
+    [
+     "unnatural",
+     0.045
+    ],
+    [
+     "self",
+     0.025
+    ],
+    [
+     "become",
+     0.009
+    ],
+    [
+     "everything",
+     0.009
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.2
+    ],
+    [
+     "Networked_Affect",
+     0.199
+    ],
+    [
+     "Embodied_Hybridity",
+     0.198
+    ]
+   ]
+  },
+  "ch21-p015|Posthuman_Animality": {
+   "sim": 0.2865,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.2,
+   "n": 14,
+   "a": 10,
+   "asim": 0.2187,
+   "terms": [
+    [
+     "hunger",
+     0.045
+    ],
+    [
+     "obscure",
+     0.038
+    ],
+    [
+     "resembling",
+     0.009
+    ],
+    [
+     "heat",
+     0.006
+    ],
+    [
+     "thought",
+     0.005
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.301
+    ],
+    [
+     "Animal_Ethics",
+     0.245
+    ],
+    [
+     "Affective_Turn",
+     0.197
+    ]
+   ]
+  },
+  "ch21-p015|Embodied_Hybridity": {
+   "sim": 0.3211,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.8,
+   "n": 14,
+   "a": 10,
+   "asim": 0.2654,
+   "terms": [
+    [
+     "obscure",
+     0.025
+    ],
+    [
+     "hunger",
+     0.017
+    ],
+    [
+     "combined",
+     0.01
+    ],
+    [
+     "poisonous",
+     0.008
+    ],
+    [
+     "resembling",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.301
+    ],
+    [
+     "Animal_Ethics",
+     0.245
+    ],
+    [
+     "Affective_Turn",
+     0.197
+    ]
+   ]
+  },
+  "ch21-p041|Relational_Ontology": {
+   "sim": 0.2656,
+   "tau": 0.2526,
+   "mean": 0.0265,
+   "pct": 99.5,
+   "n": 5,
+   "a": 3,
+   "asim": 0.2851,
+   "terms": [
+    [
+     "empathy",
+     0.26
+    ],
+    [
+     "experience",
+     0.049
+    ],
+    [
+     "way",
+     0.013
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.245
+    ],
+    [
+     "Feminist_Ethics",
+     0.239
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.215
+    ]
+   ]
+  },
+  "ch21-p041|Networked_Affect": {
+   "sim": 0.2692,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.2,
+   "n": 5,
+   "a": 3,
+   "asim": 0.3047,
+   "terms": [
+    [
+     "empathy",
+     0.24
+    ],
+    [
+     "experience",
+     0.061
+    ],
+    [
+     "way",
+     0.025
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.245
+    ],
+    [
+     "Feminist_Ethics",
+     0.239
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.215
+    ]
+   ]
+  },
+  "ch22-p004|Animal_Ethics": {
+   "sim": 0.3285,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.9,
+   "n": 3,
+   "a": 2,
+   "asim": 0.3023,
+   "terms": [
+    [
+     "donkey",
+     0.087
+    ],
+    [
+     "critter",
+     0.078
+    ],
+    [
+     "wilbur",
+     0.043
+    ],
+    [
+     "precious",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.275
+    ],
+    [
+     "EcoEthics",
+     0.25
+    ],
+    [
+     "Biopolitics",
+     0.121
+    ]
+   ]
+  },
+  "ch22-p004|Posthuman_Animality": {
+   "sim": 0.2653,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 97.2,
+   "n": 3,
+   "a": 2,
+   "asim": 0.2759,
+   "terms": [
+    [
+     "critter",
+     0.085
+    ],
+    [
+     "donkey",
+     0.041
+    ],
+    [
+     "wilbur",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Embodied_Hybridity",
+     0.275
+    ],
+    [
+     "EcoEthics",
+     0.25
+    ],
+    [
+     "Biopolitics",
+     0.121
+    ]
+   ]
+  },
+  "ch22-p005|Embodied_Hybridity": {
+   "sim": 0.3026,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.0,
+   "n": 5,
+   "a": 4,
+   "asim": 0.2278,
+   "terms": [
+    [
+     "furry",
+     0.049
+    ],
+    [
+     "hempish",
+     0.035
+    ],
+    [
+     "fuel",
+     0.028
+    ],
+    [
+     "twine",
+     0.027
+    ],
+    [
+     "found",
+     0.012
+    ]
+   ],
+   "alt": [
+    [
+     "Posthuman_Animality",
+     0.148
+    ],
+    [
+     "EcoEthics",
+     0.131
+    ],
+    [
+     "Animal_Ethics",
+     0.128
+    ]
+   ]
+  },
+  "ch22-p006|Animal_Ethics": {
+   "sim": 0.2996,
+   "tau": 0.2526,
+   "mean": 0.0349,
+   "pct": 98.1,
+   "n": 17,
+   "a": 4,
+   "asim": 0.406,
+   "terms": [
+    [
+     "animal",
+     0.151
+    ],
+    [
+     "believed",
+     0.044
+    ],
+    [
+     "trying",
+     0.006
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.29
+    ],
+    [
+     "Embodied_Hybridity",
+     0.281
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.171
+    ]
+   ]
+  },
+  "ch22-p006|Posthuman_Animality": {
+   "sim": 0.3014,
+   "tau": 0.2526,
+   "mean": 0.0662,
+   "pct": 98.8,
+   "n": 17,
+   "a": 4,
+   "asim": 0.3746,
+   "terms": [
+    [
+     "animal",
+     0.086
+    ],
+    [
+     "believed",
+     0.06
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.29
+    ],
+    [
+     "Embodied_Hybridity",
+     0.281
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.171
+    ]
+   ]
+  },
+  "ch22-p010|Embodied_Hybridity": {
+   "sim": 0.2613,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 94.9,
+   "n": 5,
+   "a": 2,
+   "asim": 0.3395,
+   "terms": [
+    [
+     "life",
+     0.035
+    ],
+    [
+     "carcass",
+     0.028
+    ],
+    [
+     "distinguish",
+     0.014
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.239
+    ],
+    [
+     "Cognitive_Computing",
+     0.22
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.217
+    ]
+   ]
+  },
+  "ch22-p014|Networked_Affect": {
+   "sim": 0.2627,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 98.0,
+   "n": 6,
+   "a": 3,
+   "asim": 0.1979,
+   "terms": [
+    [
+     "rick",
+     0.055
+    ],
+    [
+     "dial",
+     0.041
+    ],
+    [
+     "desire",
+     0.025
+    ],
+    [
+     "joy",
+     0.023
+    ],
+    [
+     "he'd",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "Affective_Turn",
+     0.229
+    ],
+    [
+     "EcoEthics",
+     0.218
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.206
+    ]
+   ]
+  },
+  "ch22-p030|Affective_Turn": {
+   "sim": 0.2881,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.0,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2761,
+   "terms": [
+    [
+     "mood",
+     0.22
+    ],
+    [
+     "organ",
+     0.019
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.233
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.196
+    ],
+    [
+     "Transhumanism",
+     0.118
+    ]
+   ]
+  },
+  "ch22-p030|Networked_Affect": {
+   "sim": 0.253,
+   "tau": 0.2526,
+   "mean": 0.0664,
+   "pct": 97.5,
+   "n": 3,
+   "a": 1,
+   "asim": 0.2616,
+   "terms": [
+    [
+     "mood",
+     0.191
+    ],
+    [
+     "organ",
+     0.047
+    ]
+   ],
+   "alt": [
+    [
+     "Cybernetic_Enhancement",
+     0.233
+    ],
+    [
+     "Posthuman_Subjectivity",
+     0.196
+    ],
+    [
+     "Transhumanism",
+     0.118
+    ]
+   ]
+  },
+  "ch22-p048|Affective_Turn": {
+   "sim": 0.308,
+   "tau": 0.2526,
+   "mean": 0.0445,
+   "pct": 99.5,
+   "n": 2,
+   "a": 1,
+   "asim": 0.3048,
+   "terms": [
+    [
+     "mood",
+     0.119
+    ],
+    [
+     "turn",
+     0.041
+    ],
+    [
+     "realized",
+     0.027
+    ],
+    [
+     "organ",
+     0.024
+    ],
+    [
+     "bedroom",
+     0.011
+    ]
+   ],
+   "alt": [
+    [
+     "Networked_Affect",
+     0.229
+    ],
+    [
+     "Cybernetic_Enhancement",
+     0.2
+    ],
+    [
+     "Feminist_Posthumanism",
+     0.147
+    ]
+   ]
+  },
+  "ch22-p051|Embodied_Hybridity": {
+   "sim": 0.3167,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 98.6,
+   "n": 2,
+   "a": 2,
+   "asim": 0.3309,
+   "terms": [
+    [
+     "artificial",
+     0.096
+    ],
+    [
+     "flies",
+     0.016
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.239
+    ],
+    [
+     "Animal_Ethics",
+     0.202
+    ],
+    [
+     "Posthuman_Animality",
+     0.172
+    ]
+   ]
+  },
+  "ch22-p052|Embodied_Hybridity": {
+   "sim": 0.2824,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 96.3,
+   "n": 1,
+   "a": 1,
+   "asim": 0.2824,
+   "terms": [
+    [
+     "artificial",
+     0.04
+    ],
+    [
+     "animal",
+     0.036
+    ],
+    [
+     "flies",
+     0.034
+    ],
+    [
+     "dialed",
+     0.009
+    ],
+    [
+     "looked",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "Cyborg_Theory",
+     0.22
+    ],
+    [
+     "Animal_Ethics",
+     0.182
+    ],
+    [
+     "Biopolitics",
+     0.18
+    ]
+   ]
+  },
+  "ch22-p055|Embodied_Hybridity": {
+   "sim": 0.3566,
+   "tau": 0.2526,
+   "mean": 0.1079,
+   "pct": 99.6,
+   "n": 1,
+   "a": 1,
+   "asim": 0.3566,
+   "terms": [
+    [
+     "crawling",
+     0.059
+    ],
+    [
+     "artificial",
+     0.022
+    ],
+    [
+     "mixed",
+     0.019
+    ],
+    [
+     "assortment",
+     0.007
+    ]
+   ],
+   "alt": [
+    [
+     "EcoEthics",
+     0.248
+    ],
+    [
+     "Posthuman_Animality",
+     0.216
+    ],
+    [
+     "Animal_Ethics",
+     0.205
+    ]
+   ]
+  }
+ },
+ "sha1": {
+  "ch01-p016": "3a49fd44ac35405e6d834d452fd1c8efcd2b3bf6",
+  "ch01-p017": "587666d09b58beb9ea59bc8d2dbf6b3357e2289b",
+  "ch01-p024": "3377d45d131ff3f47226dec855a9053b1bf4d246",
+  "ch01-p028": "f8d1423e68e88faade125ddd177a23d1d4f35a4c",
+  "ch01-p029": "ada737adcd038317532fb227e44912ecf07ea8e2",
+  "ch01-p035": "7d0e79a7045be8cde47b4a3ec7431069d81ab29a",
+  "ch01-p038": "b4d1a0111c09f12fcebaabb5d2ffee8d8521c456",
+  "ch01-p044": "c022ba71c3198194381592d3049fa1537c2bfbce",
+  "ch01-p051": "e56f3daa959ecdf66d3b70624b29fcd04b7fdfee",
+  "ch01-p056": "e6254b904237708359ffd004b81654bdb01c5258",
+  "ch01-p057": "3694918a2e0687f31d5b6d3a32fee520723e63ba",
+  "ch02-p004": "39a745c78a100a83a1e08b68da6d9b430888770b",
+  "ch02-p007": "909c8bc6941fa3826fe36a054d392e10b3af5eef",
+  "ch02-p011": "e2ca84f15f7be49330be689f955f6686d40fcb29",
+  "ch02-p014": "fe347432e705842a5840feb1bba49731993fa3a3",
+  "ch02-p015": "03108d0aa1efdcce280ebdf7ff8de6a682794801",
+  "ch02-p017": "e81ed6d341275484d5bb773ed0e4bf0123860b31",
+  "ch02-p018": "6ab48c34813fd72b946276066a107b2679a1cec3",
+  "ch02-p019": "df940a99e281da757c3cee25836992fe48c8d3c4",
+  "ch02-p024": "c907b1856a72d5dfd5ff99607b7cda5ec75ace6a",
+  "ch02-p025": "3328536860ff972e58a3ef61325c142e71f669f5",
+  "ch03-p001": "c7b8c62d334725deb6093cc7d3390832758a1eb4",
+  "ch03-p010": "f86e30dfd40296a4f9fc3df917955d35244ff0c0",
+  "ch03-p014": "6f082db103a1f34778db0758918212ac155d7481",
+  "ch03-p015": "232cf982640d024d7d2c5fe81f4ce9cd8b321ead",
+  "ch03-p016": "437aed6ba43b33a439e6333ce1496deea13b8fd3",
+  "ch03-p017": "bad3ca3a756009b6275012e160e5ba0361109fd5",
+  "ch03-p018": "a5d3b929f81dc648bd0c601d911e07ed16aef84d",
+  "ch03-p019": "5aa879603ac0a8afd392af8fddfaebe60a3fb9f7",
+  "ch03-p020": "30ad9a90b8ebf9d2b8105ffc4452e0b7edd4d646",
+  "ch03-p023": "d2e81eec177cac857852742e1a3ae92bd8aef279",
+  "ch03-p038": "57611228bb48c483a86a9ef6d2f98db2b6955fc6",
+  "ch04-p016": "5a4ceb799e953623cac93ac1e01bf7565fcc9539",
+  "ch04-p019": "e738ac7223a78977c2d96c474a9345ba59de10de",
+  "ch04-p020": "8b9d1797aba06d39cc8c9ac455778a86c98d3f2b",
+  "ch04-p023": "c3f7d3766f1912255090881a4f19b6e2ee818ebd",
+  "ch04-p030": "fb92a0e858525134511267645d98b3755becdead",
+  "ch04-p035": "5743745a670a95f6ce21ac0a8a1111a608f23ae1",
+  "ch04-p039": "574a85c32b6e0698260176422e2c3a64689c6f76",
+  "ch04-p044": "b778cc7fdb61416b989d5e245924859581f3489d",
+  "ch04-p045": "8fbd3d21e159961e4eea31349fb5e5734d90cbae",
+  "ch04-p047": "417cf27674daedf6959a67f2fe3fc053e33902a1",
+  "ch04-p063": "d30a92ce618d4ea16de21344772c38ee6b2923a8",
+  "ch04-p064": "0afc4b283564dc66f2c3518f498fe56f23f69f7e",
+  "ch04-p066": "41c84e4720d2f908300c8e86341a8c6f9a51928a",
+  "ch05-p002": "5cdbaeb1f09c89dc219b34cc36f1484de8c5c370",
+  "ch05-p005": "c46b07c8ae42493a7f227ea3578f531d0dacb94d",
+  "ch05-p007": "39c06aaf978aaf1d77c1a70c0066698715c7359d",
+  "ch05-p020": "1b7da8be56d73ec7ab08ad80b92ef444e13c4709",
+  "ch05-p024": "78786677858fbc617d60fba1e35291a6f629f6ce",
+  "ch05-p039": "7be4dd620e37f6c952cfd5f804e39b2b7e1a1f5a",
+  "ch05-p044": "fd79d09fa3c8fe16a59e6d28eaf0d3940ca9c95c",
+  "ch05-p045": "4890a2d2bfc4710fbbdc2578fb3aa89c4a0d0e2e",
+  "ch05-p050": "e3ffa09e09d3dc6e6d4cdf74a3307fea5ad81fae",
+  "ch05-p051": "d2b1691fd637885ddf6672c3a89d36f0be0db049",
+  "ch05-p063": "03bb2b891753379a2438b43cef3b752f067aa7d6",
+  "ch05-p066": "aac57933fdc6be7914d1eb597761ecb2350b1d05",
+  "ch05-p069": "9e6f4bf11375636dc93e588d3bbf6f7ced30c4b3",
+  "ch05-p085": "ed0b09ba9c49c4f43c0065f928941a30c96c6799",
+  "ch06-p031": "55dfc192de9990885c568b8318ceb3a13b9617d7",
+  "ch06-p033": "23061255528541a6b02d1d5a72039cd942fd99f9",
+  "ch06-p043": "196f987f62c190eb06eba03dc167d69799e81ae1",
+  "ch07-p007": "9b8a33051d10938321da3c6af9a465cbbb1aeaa6",
+  "ch07-p011": "4235d80ba42777c9f9305a569c59e2ff975b442c",
+  "ch07-p016": "6fac0b1f62a84897c90f40b3112efb4e2c9b5a97",
+  "ch07-p026": "f436824ba6377fb19dac4daf8154ad9e13b06c4b",
+  "ch07-p029": "01b4d349a7b1bdc8e9c6f383aa858ea07488241e",
+  "ch07-p040": "bbffed913d047c305b66b6ab9fd2fd066284b6cc",
+  "ch07-p041": "b9fac197f7cc2c620bb41c640f81dddc31559272",
+  "ch07-p046": "c3da58a405f601f44c25f4f396409a131d78aa0f",
+  "ch07-p048": "8e5aa2f8413b9dd22e96ae1fdb7169d0c41573a7",
+  "ch07-p059": "817011e00e5b91b0a2409901ed6a8e9577f6f4f9",
+  "ch07-p067": "1767fb8c8ba4cb859b780b569dbcb2628da5bc09",
+  "ch07-p070": "6f2d36d3874d4cd335599f8cbe2ff3834e73135b",
+  "ch07-p076": "e5af5d3ecc0db629294be32ec97e9265d45e7331",
+  "ch07-p079": "0acc2797d2168db178413af49391641bef11d139",
+  "ch08-p021": "4ccd7666cd58a59e36186044be319fff474641f8",
+  "ch08-p082": "fbd1341fa9f0f33976e105e4e73e3e1ef6d4ffc4",
+  "ch09-p041": "cf93f1276dbbab04109b9d58be2f64aaee698fa4",
+  "ch09-p044": "2d88ea1cc4bd0d83322f1c142bad27dc3911983e",
+  "ch09-p045": "68bea7345079ca127312ad4900f89af2c2cc9f23",
+  "ch09-p051": "80aa78f0cf011df213975a36ec9b2add49d01c7a",
+  "ch10-p004": "1b5753b1ea9e6fd4e3956d4a0618eb1a1244f07a",
+  "ch10-p022": "bd4777b0f2fa51e56d4b02b9c00bd55265a39b1c",
+  "ch10-p050": "d524a3ba5d5f7befa17065f1dd5ac06854df9ab5",
+  "ch11-p014": "85deae3235d408123360ab5b896e8ae1a6fe994c",
+  "ch11-p018": "bb6c39f79610a9d1f35b212718efe242dbc63058",
+  "ch11-p022": "9e1028aea280ae505e98d06cbfae614117c94a13",
+  "ch11-p046": "5cd7f336fcd6044b0aa4931b0db503008953c8a9",
+  "ch11-p049": "24085b02ec7fa63d5e8d58a99b3f235c30f639de",
+  "ch12-p009": "3296979ebcde3ead628255df83b6e598bbc7a020",
+  "ch12-p010": "b33e0c64c76d9c05003e47bf87308654eb033e78",
+  "ch12-p014": "2955322b0a52829747fec4eeab15ff883d78b517",
+  "ch12-p019": "edb2fbfd156162cb2083d078f1905e37bde16881",
+  "ch12-p029": "a03c5ffd4cbce2da6e4bfd332c9531cf741c7543",
+  "ch12-p077": "f28805979c93966ae067ab16850461a235334fa9",
+  "ch12-p081": "fc8e5178ec86afae7f8f188576471b6f73e711ac",
+  "ch12-p086": "d35ad965befcd1a8a385f6ec4f4ee7788800f58e",
+  "ch12-p087": "9b88146481dcd875448df413851dcd3da3940713",
+  "ch12-p089": "9b22bf013ddaa74471c737d39f76bde555fd9cf7",
+  "ch12-p090": "ad1d99dd665a5a2712b46a9a63b9ee3b03869779",
+  "ch12-p099": "263abd13cdfd8169dff823dc9fd1a5d2af04725a",
+  "ch12-p100": "ada10633ae6fda675eb7ac84bacbcb3291568d86",
+  "ch12-p102": "5317a4703eb1963b3d207c6a4f5700f848a3b2cd",
+  "ch13-p020": "5734d4e1a562b898cff7f5169add87d27a1fd8e9",
+  "ch13-p043": "a3924934ba915ff7feb8a8326bf894d284d67e5b",
+  "ch13-p047": "b6a397649e62ec83ca698f2fcfa61a65e077ef92",
+  "ch14-p003": "86710229aa6f2ca5d6c8b664c803ac79738025d7",
+  "ch14-p018": "2d1e60ef66de9a0230d17a03d968a1c496a97677",
+  "ch14-p032": "88211c4b884b8abe3b82543ae0dc2e61d2bd648c",
+  "ch14-p054": "4d8c2a0f63595600158cc6e465320c571a7fec1d",
+  "ch14-p055": "4cd7e8c7d4e8d02dc84cd9d13637429a46698fc1",
+  "ch14-p056": "c2ef0b7f4216662eaa00745b56a3f830074e0871",
+  "ch14-p068": "1e134886b63afc005b3c02bd5ce1106e78256eb4",
+  "ch14-p073": "e6f4eba590eed7aea858c4099ed02e0db1efd038",
+  "ch15-p009": "7408627315d78dd415ba8c0d3e8f49e4f71451c5",
+  "ch15-p014": "73a14a67ed741faf120d289ce9fe1eedad0b782d",
+  "ch15-p017": "ecdb5696fa8957155744915589abaca47be337de",
+  "ch15-p019": "abaa5db9cb595b41e9bedfeb5cb330f16c146297",
+  "ch15-p021": "dbf4dbc8dfd0bfb8057985597a932ed7a93125de",
+  "ch15-p025": "ab9a35f6cebb2a4f7c42d99c9d7001a1a32c9ff9",
+  "ch15-p030": "6b9f678eda57ffa5159a8246b73aa46f4d02b022",
+  "ch15-p034": "00419791a86911bc45f3d21527f7b7a82ccf94ac",
+  "ch15-p041": "03d9be300f6bf244938615dce9520e5d0c8b2796",
+  "ch15-p042": "84e9a90eaffacce69fc62aa67ee5d4b949f51c3f",
+  "ch15-p043": "ebdc8c3c5046528fa473f4b257ca2ec3a9b2fd67",
+  "ch15-p056": "d2e288a6ae51d526d9ac37ec7b1aed6ae9cd339c",
+  "ch15-p058": "8571ad6d1fe68ef51bed5a6043a2cb0d543f259d",
+  "ch15-p061": "184915d26592794a4695cb3ac0c18808fcb665eb",
+  "ch15-p092": "cfdf1f560996daa6341c006832c3902dc1f5d823",
+  "ch15-p094": "4217d0de620135d489a6b7d46ba36ec2c46a28e6",
+  "ch15-p101": "15b0b948aa96c561349d627046a9701dde6f2dfd",
+  "ch15-p103": "c1bd46928548a962d3b04057889d75644afc7d60",
+  "ch15-p109": "98a6f626a267012d79da8e3c986f5425b19c2d12",
+  "ch15-p129": "748ac70690ac4a47dbf6e9d6c72430f9ef0247b6",
+  "ch16-p002": "ce9692535787de202624dfde078095551e62f537",
+  "ch16-p003": "c277079506e2c1dc053189cbb380611c5463b94b",
+  "ch16-p004": "b2877035545ee884209406defccab08612d25066",
+  "ch16-p028": "061a492379507e5e58d810e24c8fd9c90d991a1d",
+  "ch16-p029": "5cf0c32794a173eb2041d3e8b63bfd1c56ebc984",
+  "ch16-p035": "57bfe080743b81c152f223c3b2385ccea2160e30",
+  "ch16-p044": "17eae73a19502b6596aaf846ffba33496bbe015c",
+  "ch16-p056": "759db3d98db89df668b39da40413984a21e87598",
+  "ch16-p058": "bdad1e83ba4e9b53b676a7cfdfefba0ab33054cc",
+  "ch17-p014": "b95bba4e9e8075e1dec40068aef42d5055b81296",
+  "ch17-p017": "eb44f50e0507c065e007b274b75a2bb28babd3e7",
+  "ch17-p043": "c38c01e53c496468335893cd73970b2434073864",
+  "ch18-p005": "5a09b1b049ee587d2f9a2aae4a46b4c7d81684db",
+  "ch18-p022": "9c5e4b8daf9c3258e5582fe2735bc54b77603a10",
+  "ch18-p039": "45cee9fc29d5ee5bf668df346673f4237591dd41",
+  "ch18-p050": "b2f822da5680747f123d46306db3e9a6dde82eb1",
+  "ch18-p051": "76565b84de6b2449007c1c4cfad7b9aaddc334bd",
+  "ch18-p053": "8af4b943de031cf028368c4df2668b2dcfa4dee1",
+  "ch18-p059": "4d2a45062cdf2b87c6704f2fb92143b9df01ccf3",
+  "ch18-p060": "e56e16709e74775e2e0ffbf65cdc5aabaa9d3d69",
+  "ch18-p063": "926a22fc536a0fad6e9cb2831cf36ecd40ba6ba9",
+  "ch18-p070": "d5e818641616eda2ec3aa08b480f71b6196f8b66",
+  "ch19-p004": "14e7c6197a02e45fd054d2f814f0bd1cd378b5bf",
+  "ch19-p022": "c8fcec2da13de61e846bc1e8f51c988db149d1a8",
+  "ch19-p030": "03fe600fed6c4e591ceaf62bf3ef4d6359fb8e8f",
+  "ch20-p008": "8a3c5a82815b7d58a251af186931439abc9edbbf",
+  "ch21-p001": "c00838600ff856fcd86d8dcd14e6d57f465a27f1",
+  "ch21-p014": "1ff9a5c4476a9ee48c721299e748b016740afb77",
+  "ch21-p015": "0134a84c51daa18b918c6c378015e7a33170bc85",
+  "ch21-p041": "a572b2ebb7fce83f22844e87bfa8feff63d8a018",
+  "ch22-p004": "0750ac6173276340915254077995bb388b71452b",
+  "ch22-p005": "623f0de27772dbd58fca476e1499352b35c48fb8",
+  "ch22-p006": "ff08fcaf904ef6613d378bb30891d5073f494ece",
+  "ch22-p010": "d8880d404f1ff93eb2b5e5195e50e7884c100022",
+  "ch22-p014": "1b8420b02a059fdce32564c0c791db64b68cd727",
+  "ch22-p030": "3b3dd44af8af9bc432a54a7b400295cf74ddbcda",
+  "ch22-p048": "d1b2fccd9821461bc205a92c8236f019e886b6a7",
+  "ch22-p051": "45e7a935adb229715c380765342e9f91566ab451",
+  "ch22-p052": "97d266c5f01c363fdbc5841b69ac8d9473061433",
+  "ch22-p055": "02bb17eee34cbec0443011b0ccbba2cbcdb04a98"
+ },
  "events": [
   {
    "event": "AnimalCare_ch01_p010",

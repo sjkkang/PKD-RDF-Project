@@ -11,6 +11,7 @@ python3 segment.py          # 1. paragraphs and 200-word windows -> ids + SHA-1 
 python3 embed_classify.py   # 2. embeddings, relevance classifier, held-out evaluation
 python3 build_graph.py      # 3. RDF graphs, mentions with evidence, events, provenance
 python3 analyze.py          # 3b. co-occurrence, thematic clusters, bridge characters, Gephi export
+python3 explain.py          # 3c. evidence for each concept label (scores, key words, alternatives)
 python3 validate_query.py   # 4. SHACL, copyright guard, competency queries Q1-Q16
 python3 site_data.py        # 5. data files for the static site
 echo "done: release/ and site/data/ are up to date"

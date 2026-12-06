@@ -270,12 +270,6 @@ function columnPositions(nodes, ps) {
   return pos;
 }
 
-function evidenceList(ms) {
-  return ms.map((m) => `<div class="ev"><b>ch. ${m.ch}, ¶${+m.passage.split("-p")[1]}</b> <code>${m.passage}</code>
-    · sim ${m.sim.toFixed(3)} · classifier ${m.score.toFixed(2)}${m.cue ? ` · cue “${esc(m.cue)}”` : ""}
-    <span class="tag ${review[m.id] || m.status}">${review[m.id] || m.status}</span></div>`).join("");
-}
-
 function edgeDetail(id) {
   const [s, p, o] = id.split("|");
   const e = filteredEdges().find((x) => x.s === s && x.p === p && x.o === o);
@@ -303,11 +297,6 @@ function nodeDetail(id) {
 }
 
 // ------------------------------------------------------------ questions
-function questions() {
-  $("#q-list").innerHTML = Object.entries(QUERIES).map(([k, q]) => `<li data-q="${k}">${esc(q.title.replace(/^Q\d+\.\s*/, ""))}</li>`).join("");
-  $("#q-list").onclick = (ev) => { const li = ev.target.closest("li"); if (li) location.hash = "questions/" + li.dataset.q; };
-}
-
 function table(cols, rows, limit = 400) {
   const short = (v) => esc(String(v).replace("https://sjkkang.github.io/PKD-RDF-Project/id/", "id:").replace("https://sjkkang.github.io/PKD-RDF-Project/ontology#", "pkd:"));
   return `<div class="scroll"><table class="grid"><thead><tr>${cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.slice(0, limit).map((r) =>
@@ -315,24 +304,14 @@ function table(cols, rows, limit = 400) {
     ${rows.length > limit ? `<p class="hint">Showing ${limit} of ${rows.length} rows.</p>` : ""}`;
 }
 
-function showQuestion(key) {
-  const q = QUERIES[key]; if (!q) return;
-  document.querySelectorAll("#q-list li").forEach((li) => li.classList.toggle("active", li.dataset.q === key));
-  $("#q-body").innerHTML = `<h2>${esc(q.title)}</h2>${q.notes.map((n) => `<p class="hint">${esc(n)}</p>`).join("")}
-    <p>${q.rows.length} rows · <a href="#sparql" onclick="window.__preset('${key}')">edit and run in the browser</a> ·
-      <a href="https://github.com/sjkkang/PKD-RDF-Project/blob/main/queries/${key}.rq">${key}.rq</a></p>
-    ${table(q.columns, q.rows)}
-    <details><summary>SPARQL</summary><pre class="sparql">${esc(q.sparql)}</pre></details>`;
-}
-
 // ------------------------------------------------------------ SPARQL (Oxigraph)
 let store, oxi;
 function sparqlSetup() {
   const opts = Object.entries(QUERIES).map(([k, q]) => `<option value="${k}">${esc(q.title)}</option>`).join("");
   $("#sq-preset").innerHTML = opts;
-  $("#sq-preset").onchange = () => ($("#sq-text").value = QUERIES[$("#sq-preset").value].sparql);
-  $("#sq-text").value = QUERIES[Object.keys(QUERIES)[0]].sparql;
+  $("#sq-preset").onchange = () => { $("#sq-text").value = QUERIES[$("#sq-preset").value].sparql; $("#sb-say").textContent = QUERIES[$("#sq-preset").value].title; };
   $("#sq-run").onclick = runSparql;
+  builderSetup();
   window.__preset = (key, s, o) => {
     if (key === "evidence") {
       $("#sq-text").value = QUERIES.Q7_evidence.sparql.replace(/entity\/Rick_Deckard/, "entity/" + s).replace(/concept\/Cyborg_Theory/, "concept/" + o);
@@ -348,36 +327,40 @@ SELECT ?author ?title ?passages WHERE {
 } ORDER BY DESC(?passages)`;
       $("#sq-preset").value = "Q16_critics_vs_novel";
     } else { $("#sq-preset").value = key; $("#sq-text").value = QUERIES[key].sparql; }
+    $("#sq-editor").open = true; $("#sb-say").textContent = QUERIES[$("#sq-preset").value]?.title || ""; runSparql();
   };
+}
+
+async function runQuery(text, status) {
+  if (!store) {
+    if (status) status.textContent = "Loading the graph into your browser…";
+    oxi = await import("./vendor/oxigraph/web.js");
+    await oxi.default();
+    store = new oxi.Store();
+    let res = await fetch("data/pkd_merged.ttl");
+    if (!res.ok) res = await fetch("data/pkd_merged.ttl.txt"); // hosts that refuse .ttl
+    store.load(await res.text(), { format: "text/turtle" });
+  }
+  if (status) status.textContent = "Running…";
+  const t0 = performance.now();
+  const res = store.query(text);
+  const ms = Math.round(performance.now() - t0);
+  if (status) status.textContent = "";
+  if (typeof res === "boolean") return { ask: res, ms };
+  if (Array.isArray(res) && (res.length === 0 || res[0] instanceof Map)) {
+    const cols = res.length ? [...res[0].keys()] : [];
+    return { cols, rows: res.map((b) => Object.fromEntries(cols.map((c) => [c, b.get(c)?.value ?? ""]))), ms };
+  }
+  const quads = [...res];
+  return { cols: ["subject", "predicate", "object"], ms, triples: true,
+    rows: quads.map((q) => ({ subject: q.subject.value, predicate: q.predicate.value, object: q.object.value })) };
 }
 
 async function runSparql() {
   const status = $("#sq-status");
   try {
-    if (!store) {
-      status.textContent = "Loading Oxigraph and the graph…";
-      oxi = await import("./vendor/oxigraph/web.js");
-      await oxi.default();
-      store = new oxi.Store();
-      let res = await fetch("data/pkd_merged.ttl");
-      if (!res.ok) res = await fetch("data/pkd_merged.ttl.txt"); // hosts that refuse .ttl
-      const ttl = await res.text();
-      store.load(ttl, { format: "text/turtle" });
-    }
-    status.textContent = "Running…";
-    const t0 = performance.now();
-    const res = store.query($("#sq-text").value);
-    const ms = Math.round(performance.now() - t0);
-    if (typeof res === "boolean") { $("#sq-result").innerHTML = `<p>ASK → <b>${res}</b></p>`; }
-    else if (Array.isArray(res) && (res.length === 0 || res[0] instanceof Map)) {
-      const cols = res.length ? [...res[0].keys()] : [];
-      const rows = res.map((b) => Object.fromEntries(cols.map((c) => [c, b.get(c)?.value ?? ""])));
-      $("#sq-result").innerHTML = `<p class="hint">${rows.length} rows in ${ms} ms.</p>` + table(cols, rows, 1000);
-    } else {
-      const quads = [...res];
-      $("#sq-result").innerHTML = `<p class="hint">${quads.length} triples in ${ms} ms.</p>` +
-        table(["subject", "predicate", "object"], quads.map((q) => ({ subject: q.subject.value, predicate: q.predicate.value, object: q.object.value })));
-    }
+    const r = await runQuery($("#sq-text").value, status);
+    $("#sq-result").innerHTML = "ask" in r ? `<p>ASK → <b>${r.ask}</b></p>` : resultView(r.cols, r.rows, r.ms);
     status.textContent = `Graph: ${store.size.toLocaleString()} triples.`;
   } catch (err) {
     status.textContent = "";
@@ -469,6 +452,321 @@ function method() {
     <tr><td>Concepts traced in the criticism</td><td>Critical readings that connect each critic to the characters they discuss</td></tr>
     <tr><td>Section IV: co-occurrence, clusters, bridge characters</td><td>Computed and stored in the graph (Q9–Q14), exported for Gephi</td></tr>
   </tbody></table>`;
+}
+
+// ------------------------------------------------------------ why this label
+// Evidence for a concept label, from pipeline/explain.py: scores, the anchor sentence, the words that
+// carry the match and the concepts it competed with. No text of the novel is published; a reader can
+// load their own copy, which stays in the browser, to read the paragraph beside the evidence.
+const TEXTS = {};
+const SENT_RX = /(?<=[.!?])["”’']?\s+(?=["“‘'A-Z])/;
+const conceptOf = (m) => m.id.split("/")[2];
+
+function simBar(w) {
+  const x = (v) => Math.max(0, Math.min(100, (v / 0.6) * 100));
+  return `<div class="simbar" title="Similarity ${w.sim.toFixed(3)}; threshold ${w.tau.toFixed(3)}; average of all paragraphs ${w.mean.toFixed(3)}">
+      <div class="fill" style="width:${x(w.sim)}%"></div>
+      <i class="mk mean" style="left:${x(w.mean)}%"></i><i class="mk tau" style="left:${x(w.tau)}%"></i></div>
+    <div class="simkey"><span><i class="mk mean"></i>average paragraph ${w.mean.toFixed(2)}</span>
+      <span><i class="mk tau"></i>threshold ${w.tau.toFixed(2)}</span><b>this paragraph ${w.sim.toFixed(2)}</b></div>`;
+}
+
+function ownText(m, w) {
+  const t = TEXTS[m.passage]; if (!t) return "";
+  const sents = t.split(SENT_RX).filter((x) => x.trim());
+  const terms = (w?.terms || []).map(([k]) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const mark = (s) => terms.length ? esc(s).replace(new RegExp(`(?<![A-Za-z])(${terms.join("|")})(?![A-Za-z])`, "gi"), "<b>$1</b>") : esc(s);
+  return `<blockquote class="own">${sents.map((s, i) => w && i === w.a - 1 ? `<mark>${mark(s)}</mark>` : esc(s)).join(" ")}
+    <span class="hint">from your copy</span></blockquote>`;
+}
+
+function whyCard(m) {
+  const c = conceptOf(m), w = DATA.why[`${m.passage}|${c}`];
+  const head = `<b>Chapter ${m.ch}, paragraph ${+m.passage.split("-p")[1]}</b>
+    <span class="tag ${review[m.id] || m.status}">${review[m.id] || m.status}</span>`;
+  if (!w) return `<div class="ev">${head} · similarity ${m.sim.toFixed(2)}</div>`;
+  const strip = w.n > 1 && w.n <= 40 ? `<span class="sents" title="Sentence ${w.a} of ${w.n}">${Array.from({ length: w.n }, (_, i) =>
+    `<i class="${i === w.a - 1 ? "on" : ""}"></i>`).join("")}</span>` : "";
+  const tmax = Math.max(0.01, ...w.terms.map((t) => t[1]));
+  return `<div class="ev why">${head}
+    <p class="lead">Closer to <i>${esc(CON[c].label)}</i> than <b>${w.pct.toFixed(w.pct > 99 ? 1 : 0)}%</b> of the novel's paragraphs.</p>
+    ${simBar(w)}
+    ${w.terms.length ? `<div class="row"><span class="k">Words that carry the match</span>
+      <span>${w.terms.map(([t, d]) => `<span class="term" style="font-size:${(12 + 5 * d / tmax).toFixed(1)}px" title="Without this word the similarity of the sentence falls by ${d.toFixed(3)}">${esc(t)}</span>`).join(" ")}</span></div>` : ""}
+    <div class="row"><span class="k">Where in the paragraph</span><span>${w.n > 1 ? `sentence ${w.a} of ${w.n} ${strip}` : "a one-sentence paragraph"}</span></div>
+    ${m.how ? `<div class="row"><span class="k">Why this character</span><span>${esc(HOW[m.how] || m.how)}</span></div>` : ""}
+    ${m.cue ? `<div class="row"><span class="k">Cue word for the relation</span><span>“${esc(m.cue)}”</span></div>` : ""}
+    ${w.alt.length ? `<div class="row"><span class="k">Also close</span><span>${w.alt.map(([a, s]) => `${esc(CON[a]?.label || a)} <span class="hint">${s.toFixed(2)}</span>`).join(" · ")}</span></div>` : ""}
+    ${ownText(m, w)}</div>`;
+}
+const HOW = { "anchor sentence": "named in the sentence closest to the concept", "adjacent sentence": "named in the sentence before or after it",
+  "pronoun, last named before anchor": "the sentence says “he” or “she”; this is the character named last before it",
+  "only entity in paragraph": "the only character or thing named in the paragraph", "sole sentence": "named in this one-sentence paragraph" };
+
+function evidenceList(ms) {
+  const n = Object.keys(TEXTS).length;
+  return `<details class="howlabel"><summary>How is a label decided?</summary>
+      <p class="hint">Each paragraph and each concept definition is turned into a vector by a sentence-embedding model; the similarity
+      is the cosine between them (0 = unrelated, 1 = identical in meaning). A paragraph receives a concept when the similarity passes a
+      threshold that generic sentences reach only 1% of the time, and it is closer to this concept than paragraphs usually are.
+      The key words are those whose removal lowers the similarity most. This is evidence for a human reader to weigh, not a verdict.</p></details>
+    ${ms.map(whyCard).join("")}
+    <div class="ownload"><label class="hint">Have the novel? <u>Load your own copy</u> (a text file, one paragraph per line) to read each paragraph here.
+      It stays in your browser.<input type="file" id="own-file" accept=".txt,.csv" hidden></label>
+      ${n ? `<span class="hint"> ${n} paragraphs matched.</span>` : ""}</div>`;
+}
+
+async function loadOwnCopy(file) {
+  const raw = await file.text();
+  const lines = /\.csv$/i.test(file.name) ? raw.split(/\r?\n(?=(?:[^"]*"[^"]*")*[^"]*$)/) : raw.split(/\r?\n/);
+  const want = Object.fromEntries(Object.entries(DATA.sha1).map(([k, v]) => [v, k]));
+  let hit = 0;
+  for (const line of lines) {
+    let t = line.replaceAll('""', '"').replace(/^"+|"+$/g, "").replace(/\s+/g, " ").trim().replace(/^CHAPTER\s+\d+\s*/, "");
+    if (!t) continue;
+    const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(t));
+    const hex = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+    if (want[hex]) { TEXTS[want[hex]] = t; hit++; }
+  }
+  return hit;
+}
+document.addEventListener("change", async (ev) => {
+  if (ev.target.id !== "own-file" || !ev.target.files[0]) return;
+  const hit = await loadOwnCopy(ev.target.files[0]);
+  const box = ev.target.closest(".ownload");
+  box.insertAdjacentHTML("beforeend", `<p class="hint">${hit ? `${hit} of ${Object.keys(DATA.sha1).length} paragraphs matched. Click the cell again to read them.` :
+    "No paragraph matched. The file needs one paragraph per line, in the same edition and paragraphing."}</p>`);
+});
+
+// ------------------------------------------------------------ questions: one chart per question
+const NUM = (v) => +v || 0;
+const SEQ = "#8a3b12"; // one hue for magnitude
+const SER = { novel: "#2f6f9f", criticism: "#c79a2e" };
+const tint = (hex, a) => hex + Math.round((0.1 + 0.9 * a) * 255).toString(16).padStart(2, "0");
+
+// horizontal bars; items: {label, sub, vals: [{v, color, name}]}
+function hbars(items, { unit = "", max, legend } = {}) {
+  max = max ?? Math.max(1e-9, ...items.flatMap((i) => i.vals.map((x) => x.v)));
+  const fmt = (v) => (Number.isInteger(v) ? v : v.toFixed(v < 1 ? 3 : 1));
+  return `${legend ? `<div class="lg">${legend.map(([n, c]) => `<span><i style="background:${c}"></i>${esc(n)}</span>`).join("")}</div>` : ""}
+    <div class="hb">${items.map((i) => `<div class="hb-row"><div class="hb-l" title="${esc(i.label)}">${esc(i.label)}${i.sub ? `<small>${esc(i.sub)}</small>` : ""}</div>
+      <div class="hb-b">${i.vals.map((x) => `<div class="hb-bar" title="${esc(i.label)}${x.name ? " · " + esc(x.name) : ""}: ${fmt(x.v)}${unit}">
+        <i style="width:${(88 * x.v) / max}%;background:${x.color}"></i><span>${fmt(x.v)}${unit}</span></div>`).join("")}</div></div>`).join("")}</div>`;
+}
+
+// heat table; cell(r, c) -> number
+function heat(rows, cols, cell, { color = SEQ, rowLabel = (r) => r, colLabel = (c) => c, unit = "", corner = "", rot = false } = {}) {
+  const max = Math.max(1, ...rows.flatMap((r) => cols.map((c) => cell(r, c))));
+  return `<div class="scroll"><table class="heat${rot ? " rot" : ""}"><thead><tr><th>${esc(corner)}</th>${cols.map((c) => `<th><div>${esc(colLabel(c))}</div></th>`).join("")}</tr></thead><tbody>
+    ${rows.map((r) => `<tr><th>${esc(rowLabel(r))}</th>${cols.map((c) => { const v = cell(r, c);
+      return v ? `<td title="${esc(rowLabel(r))}, ${esc(colLabel(c))}: ${v}${unit}" style="background:${tint(color, v / max)};color:${v / max > 0.5 ? "#fff" : "var(--ink)"}">${v}</td>` : "<td></td>"; }).join("")}</tr>`).join("")}
+    </tbody></table></div>`;
+}
+const CH = Array.from({ length: 22 }, (_, i) => String(i + 1));
+const byCluster = (labels) => { const id = Object.fromEntries(DATA.concepts.map((c) => [c.label, c]));
+  return [...labels].sort((a, b) => (id[a]?.cluster - id[b]?.cluster) || a.localeCompare(b)); };
+const uniq = (xs) => [...new Set(xs)];
+
+// key -> {group, ask, read(rows), chart(rows), param}
+const QV = {
+  Q1_character_relation_concept: { group: "The novel", ask: "Which characters are linked to which concepts?",
+    chart: (r) => hbars(r.slice().sort((a, b) => NUM(b.relCount) - NUM(a.relCount)).slice(0, 20).map((x) => ({ label: `${x.charLabel} × ${x.conceptLabel}`,
+      sub: x.rel.split("#").pop(), vals: [{ v: NUM(x.relCount), color: SER.novel }] })), { unit: " ¶" }),
+    read: (r) => { const t = r.slice().sort((a, b) => NUM(b.relCount) - NUM(a.relCount))[0]; return `The strongest link is ${t.charLabel} with ${t.conceptLabel} (${t.relCount} paragraphs). The 20 strongest of ${r.length} are shown.`; } },
+  Q5_concepts_by_chapter: { group: "The novel", ask: "Where in the novel does each concept appear?",
+    chart: (r) => heat(byCluster(uniq(r.map((x) => x.conceptLabel))), CH, (c, ch) => NUM(r.find((x) => x.conceptLabel === c && x.chapterNo === ch)?.passages), { corner: "chapter", unit: " paragraph(s)" }),
+    read: (r) => { const t = r.slice().sort((a, b) => NUM(b.passages) - NUM(a.passages))[0]; return `Each cell counts the paragraphs of a chapter linked to a concept. The densest is ${t.conceptLabel} in chapter ${t.chapterNo} (${t.passages}).`; } },
+  Q14_character_arc: { group: "The novel", ask: "How do one character's concepts change through the novel?", param: "entity", dflt: "Rachael_Rosen",
+    chart: (r) => r.length ? heat(byCluster(uniq(r.map((x) => x.conceptLabel))), CH, (c, ch) => r.filter((x) => x.conceptLabel === c && x.chapterNo === ch).reduce((a, x) => a + NUM(x.mentions), 0), { corner: "chapter", unit: " link(s)" }) : "<p class='hint'>No links for this character.</p>",
+    read: (r, who) => r.length ? `${who || "Rachael Rosen"} is linked to ${uniq(r.map((x) => x.conceptLabel)).length} concepts across chapters ${Math.min(...r.map((x) => +x.chapterNo))}–${Math.max(...r.map((x) => +x.chapterNo))}. Choose another character below.` : "" },
+  Q6_human_vs_android: { group: "The novel", ask: "Do humans and androids meet different concepts?",
+    chart: (r) => { const kinds = uniq(r.map((x) => x.kind)); const cs = byCluster(uniq(r.map((x) => x.conceptLabel)));
+      return hbars(cs.map((c) => ({ label: c, vals: kinds.map((k) => ({ v: NUM(r.find((x) => x.kind === k && x.conceptLabel === c)?.mentions), color: COLORS[k] || "#888", name: k })) })),
+        { legend: kinds.map((k) => [CLASS_LABEL[k] || k, COLORS[k] || "#888"]), unit: "" }); },
+    read: (r) => { const top = (k) => r.filter((x) => x.kind === k).sort((a, b) => NUM(b.mentions) - NUM(a.mentions))[0]; const h = top("Human"), a = top("Android");
+      return h && a ? `Humans are linked most to ${h.conceptLabel} (${h.mentions}), androids to ${a.conceptLabel} (${a.mentions}). Counts are links, and the novel has more human than android characters.` : ""; } },
+  Q11_bridge_characters: { group: "The novel", ask: "Which characters connect otherwise separate themes?",
+    chart: (r) => hbars(r.slice(0, 15).map((x) => ({ label: x.label, sub: `${x.concepts} concepts in ${x.clustersReached} of 4 clusters`, vals: [{ v: NUM(x.betweenness), color: COLORS[x.kind] || "#888" }] }))),
+    read: (r) => `Bar length is betweenness: how often a character lies on the shortest path between two concepts. ${r[0].label} bridges most, reaching ${r[0].clustersReached} clusters.` },
+  Q8_events: { group: "The novel", ask: "When do tests, retirements, fusions, animal care and revelations happen?",
+    chart: (r) => heat(uniq(r.map((x) => x.type)), CH, (t, ch) => NUM(r.find((x) => x.type === t && x.chapterNo === ch)?.events), { corner: "chapter", unit: " event(s)", rowLabel: (t) => t.replace(/([a-z])([A-Z])/g, "$1 $2") }),
+    read: (r) => `${r.reduce((a, x) => a + NUM(x.events), 0)} rule-detected events by type and chapter. Hover a cell for the count; the table view lists who takes part.` },
+  Q3_concept_characters_events: { group: "The novel", ask: "For one concept: which characters and which events?", param: "concept", dflt: "Networked_Affect",
+    chart: (r) => { const by = {}; for (const x of r) (by[x.characterLabel] ??= new Set()).add(x.eventLabel);
+      return `<div class="evlist">${Object.entries(by).map(([k, v]) => `<div><b>${esc(k)}</b><ul>${[...v].map((e) => `<li>${esc(e)}</li>`).join("")}</ul></div>`).join("") || "<p class='hint'>No event shares a paragraph with this concept.</p>"}</div>`; },
+    read: (r, what) => `Characters linked to ${what || "Networked Affect"} in a paragraph that is also part of an event. Choose another concept below.` },
+
+  Q12_novel_vs_criticism: { group: "Novel and criticism compared", ask: "Where do the novel and its critics put their weight differently?",
+    chart: (r) => hbars(r.map((x) => ({ label: x.conceptLabel, sub: `${NUM(x.difference) > 0 ? "+" : ""}${x.difference} points`, vals: [{ v: NUM(x.novelShare), color: SER.novel, name: "novel" }, { v: NUM(x.criticismShare), color: SER.criticism, name: "criticism" }] })),
+      { unit: "%", legend: [["share of the novel's linked paragraphs", SER.novel], ["share of critical segments", SER.criticism]] }),
+    read: (r) => { const a = r[0], z = r[r.length - 1]; return `The novel leans most toward ${a.conceptLabel} (${a.novelShare}% against ${a.criticismShare}% in the criticism); the critics lean most toward ${z.conceptLabel} (${z.criticismShare}% against ${z.novelShare}%).`; } },
+  Q16_critics_vs_novel: { group: "Novel and criticism compared", ask: "How do critics read each character, beside the novel's own text?", filter: "characterLabel",
+    chart: (r) => hbars(r.slice(0, 24).map((x) => ({ label: x.conceptLabel, sub: x.characterLabel, vals: [{ v: NUM(x.novelMentions), color: SER.novel, name: "novel paragraphs" }, { v: NUM(x.criticalSegments), color: SER.criticism, name: "critical passages" }] })),
+      { legend: [["paragraphs of the novel", SER.novel], ["passages of criticism naming the character", SER.criticism]] }),
+    read: (r) => { const only = r.filter((x) => NUM(x.novelMentions) === 0).length; return `${r.length} character–concept pairs appear in the criticism; in ${only} of them the novel's text has no matching link, which marks readings the critics bring to the character.`; } },
+  Q2_concept_frequency: { group: "Novel and criticism compared", ask: "How often does each concept occur in the novel and in the criticism?",
+    chart: (r) => { const rr = r.filter((x) => NUM(x.novelMentions) + NUM(x.criticismMentions)); const mn = Math.max(...rr.map((x) => NUM(x.novelMentions))), mc = Math.max(...rr.map((x) => NUM(x.criticismMentions)));
+      return `<div class="two"><div><h3>Novel (paragraphs)</h3>${hbars(rr.map((x) => ({ label: x.conceptLabel, vals: [{ v: NUM(x.novelMentions), color: SER.novel }] })), { max: mn })}</div>
+        <div><h3>Criticism (200-word segments)</h3>${hbars(rr.map((x) => ({ label: x.conceptLabel, vals: [{ v: NUM(x.criticismMentions), color: SER.criticism }] })), { max: mc })}</div></div>`; },
+    read: () => "The two corpora differ in size and unit, so each has its own scale. For a like-for-like comparison see the question on shares." },
+
+  Q13_critic_profiles: { group: "The criticism", ask: "Which concepts does each critical work emphasise?",
+    chart: (r) => { const cs = byCluster(uniq(r.map((x) => x.conceptLabel))); const ss = uniq(r.map((x) => x.source));
+      return heat(ss, cs, (s, c) => Math.round(NUM(r.find((x) => x.source === s && x.conceptLabel === c)?.share)), { unit: "% of the work's segments", rowLabel: (s) => s.length > 46 ? s.slice(0, 44) + "…" : s, corner: "share %", rot: true }); },
+    read: (r) => { const t = r.slice().sort((a, b) => NUM(b.share) - NUM(a.share))[0]; return `Cells give the share of a work's segments mapped to a concept (only shares of 20% or more). The most concentrated: ${t.conceptLabel} in “${t.source.slice(0, 60)}” (${t.share}%).`; } },
+  Q4_concept_linkage: { group: "The criticism", ask: "Which concepts do critics discuss together?",
+    chart: (r) => hbars(r.slice(0, 20).map((x) => ({ label: `${x.c1Label} + ${x.c2Label}`, sub: x.relation.split("#").pop(), vals: [{ v: NUM(x.segments), color: SER.criticism }] })), { unit: " segments" }),
+    read: (r) => `Pairs of concepts mapped to the same 200-word segment. Most frequent: ${r[0].c1Label} with ${r[0].c2Label} (${r[0].segments} segments).` },
+
+  Q10_thematic_clusters: { group: "Structure of the concepts", ask: "Into which thematic clusters do the concepts fall?",
+    chart: (r) => uniq(r.map((x) => x.clusterLabel)).map((cl, i) => `<h3><i class="sq" style="background:${CLUSTER_COLORS[i % 5]}"></i> ${esc(cl.replace(/^Cluster \d+: /, ""))}</h3>` +
+      hbars(r.filter((x) => x.clusterLabel === cl).map((x) => ({ label: x.conceptLabel, vals: [{ v: NUM(x.novelPassages), color: CLUSTER_COLORS[i % 5] }] })), { unit: " ¶", max: Math.max(...r.map((x) => NUM(x.novelPassages))) })).join(""),
+    read: () => "Concepts that tend to occur in the same paragraphs or critical segments are grouped by a community-detection algorithm. Bars count paragraphs of the novel. The Graph tab uses the same colours." },
+  Q9_concept_cooccurrence: { group: "Structure of the concepts", ask: "Which concepts appear together more than chance would predict?",
+    chart: (r) => ["novel", "criticism"].map((k) => `<h3>${k === "novel" ? "In the novel" : "In the criticism"}</h3>` + hbars(r.filter((x) => x.corpus === k).slice(0, 10).map((x) => ({ label: `${x.aLabel} + ${x.bLabel}`,
+      sub: `${x.units} shared ${k === "novel" ? "paragraphs" : "segments"}`, vals: [{ v: NUM(x.lift), color: SER[k] }] })), { unit: "×" })).join(""),
+    read: () => "Lift compares how often two concepts share a paragraph or segment with what independence would give: 2× means twice as often as chance." },
+  Q15_concept_hierarchy: { group: "Structure of the concepts", ask: "How do the concepts nest, and how do counts add up?",
+    chart: (r) => { const kids = (p) => r.filter((x) => x.broaderLabel === p); const out = []; const walk = (p, d) => kids(p).forEach((x) => { out.push([x, d]); walk(x.conceptLabel, d + 1); }); walk("(top)", 0);
+      const mn = Math.max(...r.map((x) => NUM(x.novelPassages)));
+      return `<div class="hb tree">${out.map(([x, d]) => `<div class="hb-row"><div class="hb-l" style="padding-left:${d * 18}px">${d ? "└ " : ""}${esc(x.conceptLabel)}</div>
+        <div class="hb-b"><div class="hb-bar" title="${esc(x.conceptLabel)}: ${x.novelPassages} paragraphs, ${x.criticismSegments} critical segments"><i style="width:${(70 * NUM(x.novelPassages)) / mn}%;background:${SER.novel}"></i><span>${x.novelPassages} ¶ · ${x.criticismSegments} critical segments</span></div></div></div>`).join("")}</div>`; },
+    read: () => "A paragraph linked to a narrower concept also counts for the broader ones above it, so broad themes can be read without being linked directly." },
+
+  Q7_evidence: { group: "Evidence", ask: "What is the evidence behind one character–concept link?",
+    chart: (r) => hbars(r.map((x) => ({ label: `Chapter ${x.chapterNo}, paragraph ${x.paragraph}`, sub: x.cue ? `cue “${x.cue}”` : "", vals: [{ v: NUM(x.similarity), color: SEQ }] })), { max: 0.6 }) +
+      `<p><a href="#graph">Open the Graph tab</a> and click any cell to see this for every link, with the words that carry the match.</p>`,
+    read: () => "Every link can be traced to its paragraphs. Shown: Rick Deckard and Cyborg Theory, with the similarity of each paragraph to the concept." },
+};
+const qv = (k) => QV[k] || { group: "Other", ask: QUERIES[k].title.replace(/^Q\d+\.\s*/, ""), chart: null, read: () => "" };
+let QMODE = "chart";
+
+function questions() {
+  const groups = {};
+  for (const k of Object.keys(QUERIES)) (groups[qv(k).group] ??= []).push(k);
+  const order = ["The novel", "Novel and criticism compared", "The criticism", "Structure of the concepts", "Evidence", "Other"];
+  $("#q-list").innerHTML = order.filter((g) => groups[g]).map((g) => `<li class="grp">${g}</li>` +
+    groups[g].map((k) => `<li data-q="${k}">${esc(qv(k).ask)}</li>`).join("")).join("");
+  $("#q-list").onclick = (ev) => { const li = ev.target.closest("li[data-q]"); if (li) location.hash = "questions/" + li.dataset.q; };
+}
+
+async function showQuestion(key, live) {
+  if (!QUERIES[key]) key = Object.keys(QV)[0];
+  const q = QUERIES[key], v = qv(key);
+  document.querySelectorAll("#q-list li").forEach((li) => li.classList.toggle("active", li.dataset.q === key));
+  let rows = live?.rows || q.rows, sparql = live?.sparql || q.sparql, who = live?.label;
+  let pick = "";
+  if (v.param) {
+    const opts = v.param === "entity" ? DATA.entities.filter((e) => CHAR.has(e.class) && DATA.edges.some((x) => x.s === e.id)).sort((a, b) => a.label.localeCompare(b.label)) : DATA.concepts.filter((c) => c.novel);
+    const cur = live?.id || v.dflt;
+    pick = `<label class="qpick">${v.param === "entity" ? "Character" : "Concept"} <select id="q-param">${opts.map((o) => `<option value="${o.id}" ${o.id === cur ? "selected" : ""}>${esc(o.label)}</option>`).join("")}</select></label><span id="q-status" class="hint"></span>`;
+  }
+  if (v.filter) {
+    const vals = uniq(q.rows.map((x) => x[v.filter])).sort(); const cur = live?.id || "";
+    pick = `<label class="qpick">Character <select id="q-filter"><option value="">All (strongest 24)</option>${vals.map((o) => `<option ${o === cur ? "selected" : ""}>${esc(o)}</option>`).join("")}</select></label>`;
+    if (cur) rows = q.rows.filter((x) => x[v.filter] === cur);
+  }
+  const modes = [["chart", "Chart"], ["table", "Table"], ["sparql", "Query"]].filter(([m]) => m !== "chart" || v.chart);
+  const mode = v.chart ? QMODE : (QMODE === "chart" ? "table" : QMODE);
+  const body = mode === "chart" ? v.chart(rows) : mode === "table" ? table(q.columns, rows) :
+    `<p class="hint">The same question in SPARQL, the query language of the graph. <a href="#sparql" onclick="window.__preset('${key}')">Edit and run it in the browser</a>.</p><pre class="sparql">${esc(sparql)}</pre>`;
+  $("#q-body").innerHTML = `<h2>${esc(v.ask)}</h2>
+    <p class="reading">${esc(rows.length ? v.read(rows, who) : "")}</p>
+    <div class="toolbar">${pick}<span class="seg" style="margin-left:auto">${modes.map(([m, l]) => `<button data-mode="${m}" class="${m === mode ? "seg-on" : ""}">${l}</button>`).join("")}</span></div>
+    ${body}
+    <details class="qnotes"><summary>Where this question comes from</summary>${[q.title, ...q.notes].map((n) => `<p class="hint">${esc(n)}</p>`).join("")}
+      <p class="hint">${rows.length} rows. All counts are machine links that a reader can check in the Graph tab.</p></details>`;
+  $("#q-body").querySelectorAll("button[data-mode]").forEach((b) => b.onclick = () => { QMODE = b.dataset.mode; showQuestion(key, live); });
+  const f = $("#q-filter"); if (f) f.onchange = () => showQuestion(key, { id: f.value });
+  const p = $("#q-param"); if (p) p.onchange = async () => {
+    const id = p.value, label = p.selectedOptions[0].textContent;
+    const text = q.sparql.replace(v.param === "entity" ? /id\/entity\/[A-Za-z0-9_]+/ : /id\/concept\/[A-Za-z0-9_]+/, `id/${v.param}/${id}`);
+    try { const res = await runQuery(text, $("#q-status")); showQuestion(key, { rows: res.rows, sparql: text, id, label }); }
+    catch (err) { $("#q-status").textContent = String(err.message || err); }
+  };
+}
+
+// ------------------------------------------------------------ SPARQL: build a question, see the map
+const PFX = `PREFIX pkd: <https://sjkkang.github.io/PKD-RDF-Project/ontology#>
+PREFIX id: <https://sjkkang.github.io/PKD-RDF-Project/id/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+`;
+const ENTIRI = (e) => `<https://sjkkang.github.io/PKD-RDF-Project/id/entity/${e}>`;
+const CONIRI = (c) => `<https://sjkkang.github.io/PKD-RDF-Project/id/concept/${c}>`;
+const BUILD = [
+  { say: "Which concepts is {e} linked to in the novel?", need: "e", q: (e) => `${PFX}# Each Mention is one link between a character and a concept, found in one paragraph.
+SELECT ?concept (COUNT(?m) AS ?paragraphs) (MAX(?sim) AS ?bestSimilarity) WHERE {
+  ?m a pkd:Mention ; pkd:subject ${ENTIRI(e)} ; pkd:object ?c ; pkd:similarity ?sim .
+  ?c rdfs:label ?concept .
+} GROUP BY ?concept ORDER BY DESC(?paragraphs)` },
+  { say: "Which characters appear where {c} is in play?", need: "c", q: (_, c) => `${PFX}SELECT ?character ?kind (COUNT(?m) AS ?paragraphs) WHERE {
+  ?m a pkd:Mention ; pkd:subject ?e ; pkd:object ${CONIRI(c)} .
+  ?e rdfs:label ?character ; a ?cls . ?cls rdfs:label ?kind .
+} GROUP BY ?character ?kind ORDER BY DESC(?paragraphs)` },
+  { say: "In which paragraphs is {e} linked to {c}?", need: "ec", q: (e, c) => `${PFX}# The evidence behind one link: where it is, how similar, and how the character was attributed.
+SELECT ?chapter ?paragraph ?similarity ?anchorSentence ?attribution ?status WHERE {
+  ?m a pkd:Mention ; pkd:subject ${ENTIRI(e)} ; pkd:object ${CONIRI(c)} ;
+     pkd:evidence ?p ; pkd:similarity ?similarity ; pkd:reviewStatus ?status .
+  OPTIONAL { ?m pkd:anchorSentence ?anchorSentence ; pkd:attribution ?attribution }
+  ?p pkd:paragraphNumber ?paragraph ; pkd:inChapter ?ch . ?ch pkd:chapterNumber ?chapter .
+} ORDER BY ?chapter ?paragraph` },
+  { say: "How do the critics read {e}?", need: "e", q: (e) => `${PFX}# A CriticalReading says: this work discusses this character under this concept, in so many passages.
+SELECT ?concept ?author ?title ?passages WHERE {
+  ?r a pkd:CriticalReading ; pkd:character ${ENTIRI(e)} ; pkd:concept ?c ; pkd:inWork ?w ; pkd:weight ?passages .
+  ?c rdfs:label ?concept . ?w dcterms:creator ?author ; dcterms:title ?title .
+} ORDER BY DESC(?passages) ?concept` },
+  { say: "Which concepts stand out in chapter {n}?", need: "n", q: (_, __, n) => `${PFX}SELECT ?concept (COUNT(DISTINCT ?p) AS ?paragraphs) WHERE {
+  ?c pkd:isMentionedIn ?p ; rdfs:label ?concept .
+  ?p pkd:inChapter ?ch . ?ch pkd:chapterNumber ${n} .
+} GROUP BY ?concept ORDER BY DESC(?paragraphs)` },
+  { say: "Which narrower concepts fall under {c}?", need: "c", q: (_, c) => `${PFX}# skos:broader+ follows the concept hierarchy upward, any number of steps.
+SELECT ?concept ?definition WHERE {
+  ?x skos:broader+ ${CONIRI(c)} ; rdfs:label ?concept ; skos:scopeNote ?definition .
+} ORDER BY ?concept` },
+];
+
+function builderSetup() {
+  const ents = DATA.entities.filter((e) => DATA.edges.some((x) => x.s === e.id)).sort((a, b) => a.label.localeCompare(b.label));
+  $("#sb-what").innerHTML = BUILD.map((b, i) => `<option value="${i}">${esc(b.say.replace("{e}", "a character").replace("{c}", "a concept").replace("{n}", "…"))}</option>`).join("");
+  $("#sb-e").innerHTML = ents.map((e) => `<option value="${e.id}" ${e.id === "Rick_Deckard" ? "selected" : ""}>${esc(e.label)}</option>`).join("");
+  $("#sb-c").innerHTML = DATA.concepts.map((c) => `<option value="${c.id}" ${c.id === "Posthuman_Animality" ? "selected" : ""}>${esc(c.label)}</option>`).join("");
+  $("#sb-n").innerHTML = CH.map((n) => `<option>${n}</option>`).join("");
+  const sync = () => { const b = BUILD[+$("#sb-what").value];
+    $("#sb-e").parentElement.hidden = !b.need.includes("e"); $("#sb-c").parentElement.hidden = !b.need.includes("c"); $("#sb-n").parentElement.hidden = !b.need.includes("n");
+    $("#sq-text").value = b.q($("#sb-e").value, $("#sb-c").value, $("#sb-n").value);
+    $("#sb-say").textContent = b.say.replace("{e}", $("#sb-e").selectedOptions[0].textContent).replace("{c}", $("#sb-c").selectedOptions[0].textContent).replace("{n}", $("#sb-n").value); };
+  for (const id of ["sb-what", "sb-e", "sb-c", "sb-n"]) $("#" + id).onchange = () => { sync(); runSparql(); };
+  $("#sb-go").onclick = () => { sync(); runSparql(); };
+  sync();
+  // the map of the graph: click a box to list what it holds
+  const N = { Reading: [395, 50, "pkd:CriticalReading", "a critic on a character"], Source: [650, 50, "pkd:CriticalSource", "17 critical works"],
+    Character: [140, 140, "pkd:Entity", "people, animals, places, things"], Mention: [395, 140, "pkd:Mention", "one link, in one paragraph"], Concept: [650, 140, "pkd:Concept", "posthumanist concepts"],
+    Event: [140, 230, "pkd:Event", "tests, retirements, fusions…"], Passage: [395, 230, "pkd:Passage", "chapter and number, no text"], Cluster: [650, 230, "pkd:ThematicCluster", "4 groups of concepts"] };
+  const E = [["Mention", "Character", "subject"], ["Mention", "Concept", "object"], ["Mention", "Passage", "evidence"], ["Event", "Passage", "evidence"], ["Event", "Character", "participant"],
+    ["Reading", "Character", "character"], ["Reading", "Concept", "concept"], ["Reading", "Source", "in work"], ["Concept", "Cluster", "in cluster"]];
+  const W = 170, H = 44;
+  const edge = ([a, b, l]) => { const [x1, y1] = N[a], [x2, y2] = N[b]; const ax = x1 + W / 2, ay = y1 + H / 2, bx = x2 + W / 2, by = y2 + H / 2;
+    const dx = bx - ax, dy = by - ay, t = Math.min(Math.abs((W / 2 + 4) / (dx || 1e-9)), Math.abs((H / 2 + 4) / (dy || 1e-9)));
+    const sx = ax + dx * t, sy = ay + dy * t, ex = bx - dx * t, ey = by - dy * t;
+    return `<line x1="${sx}" y1="${sy}" x2="${ex}" y2="${ey}" marker-end="url(#arr)"/><text x="${(sx + ex) / 2}" y="${(sy + ey) / 2 - 4}" class="el">${l}</text>`; };
+  $("#sb-map").innerHTML = `<svg viewBox="120 36 720 250" role="img" aria-label="How the graph is organised"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929b"/></marker></defs>
+    ${E.map(edge).join("")}${Object.entries(N).map(([k, [x, y, cls, d]]) => `<g class="nd" data-cls="${cls}" data-k="${k}"><title>${d}. Click to list.</title><rect x="${x}" y="${y}" width="${W}" height="${H}" rx="6"/>
+      <text x="${x + W / 2}" y="${y + 19}" class="nl">${k === "Reading" ? "Critical reading" : k === "Source" ? "Critical work" : k === "Passage" ? "Paragraph" : k}</text><text x="${x + W / 2}" y="${y + 34}" class="ns">${d}</text></g>`).join("")}</svg>`;
+  $("#sb-map").querySelectorAll(".nd").forEach((g) => g.onclick = () => {
+    $("#sq-text").value = `${PFX}# Everything of the kind ${g.dataset.cls}, with what the graph says about one example each.
+SELECT ?thing ?label WHERE { ?thing a/rdfs:subClassOf* ${g.dataset.cls} . OPTIONAL { ?thing rdfs:label ?label } } LIMIT 200`;
+    $("#sb-say").textContent = `List: ${g.dataset.k}`; runSparql(); });
+}
+
+function resultView(cols, rows, ms) {
+  const numeric = cols.filter((c) => rows.length && rows.every((r) => r[c] !== "" && !isNaN(+r[c])));
+  const texty = cols.filter((c) => !numeric.includes(c));
+  const chart = numeric.length && texty.length && rows.length > 1 && rows.length <= 60 && !["chapter", "paragraph"].includes(numeric[0])
+    ? hbars(rows.slice(0, 30).map((r) => ({ label: r[texty[0]].split("/").pop(), sub: texty[1] ? String(r[texty[1]]).slice(0, 60) : "", vals: [{ v: +r[numeric[0]], color: SEQ }] }))) +
+      `<p class="hint">Bars show <code>${esc(numeric[0])}</code>.</p>` : "";
+  return `<p class="hint">${rows.length} rows in ${ms} ms.</p>${chart}${chart ? "<details><summary>Table</summary>" : ""}${table(cols, rows, 1000)}${chart ? "</details>" : ""}`;
 }
 
 boot();

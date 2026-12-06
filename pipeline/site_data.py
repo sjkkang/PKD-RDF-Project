@@ -20,6 +20,19 @@ def critic_edges() -> list[dict]:
     return [{"s": e, "o": c, "segs": v} for (e, c), v in agg.items()]
 
 
+def why() -> dict:
+    """Evidence for each passage-concept label (pipeline/explain.py): no text, single key words only."""
+    out = {}
+    for r in read_csv(RELEASE / "tables" / "concept_evidence.csv"):
+        out[f"{r['passage']}|{r['concept']}"] = {
+            "sim": float(r["similarity"]), "tau": float(r["threshold"]), "mean": float(r["concept_mean"]),
+            "pct": float(r["percentile"]), "n": int(r["sentences"]), "a": int(r["anchor_sentence"]),
+            "asim": float(r["anchor_similarity"]),
+            "terms": [[t.rsplit(":", 1)[0], float(t.rsplit(":", 1)[1])] for t in r["key_terms"].split("|") if t],
+            "alt": [[t.split(":")[0], float(t.split(":")[1])] for t in r["alternatives"].split("|") if t]}
+    return out
+
+
 def main() -> None:
     SITE.mkdir(parents=True, exist_ok=True)
     concepts = read_csv(CONFIG / "concepts.csv")
@@ -31,6 +44,7 @@ def main() -> None:
     cluster_of = {lab: int(k) for k, labs in an["cluster_members"].items() for lab in labs}
     q2 = {r["conceptLabel"]: r for r in read_csv(RELEASE / "queries" / "Q2_concept_frequency.csv")}
 
+    in_graph = {r["passage"] for r in read_csv(RELEASE / "tables" / "novel_concept_passages.csv")}
     edges = defaultdict(lambda: {"mentions": []})
     for m in mentions:
         key = (m["subject"], m["predicate"], m["concept"])
@@ -60,6 +74,8 @@ def main() -> None:
                      for c in concepts],
         "edges": edge_list,
         "criticEdges": critic_edges(),
+        "why": why(),
+        "sha1": {r["id"]: r["sha1"] for r in read_csv(BUILD / "novel_passages.csv") if r["id"] in in_graph},
         "events": [{**ev, "chapter": int(ev["chapter"]), "start": int(ev["start"]), "end": int(ev["end"]),
                     "participants": ev["participants"].split("|")} for ev in events],
         "conceptRelations": [{**r, "segments": int(r["segments"])} for r in crels],

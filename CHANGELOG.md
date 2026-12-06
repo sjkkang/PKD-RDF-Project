@@ -51,9 +51,15 @@ the reasoning behind each change are in [docs/REPRODUCIBILITY.md](docs/REPRODUCI
 ### Site
 
 * Static site (`site/`): a character × concept table grouped by cluster,
-  switchable between the novel and the critics; a network view; a SPARQL
-  console running in the browser; evidence for every link; a review tab
-  whose decisions feed the next build.
+  switchable between the novel and the critics; a network view; a review
+  tab whose decisions feed the next build.
+* Evidence for every concept label (`pipeline/explain.py`,
+  `release/tables/concept_evidence.csv`): similarity against threshold and
+  novel average, the anchor sentence, the single words that carry the match,
+  and the next closest concepts. Readers can load their own copy of the
+  novel, which stays in the browser, to read each paragraph beside it.
+* Questions shown as charts with a one-sentence reading; a question builder
+  and a map of the graph over the in-browser SPARQL console.
 
 ### Reproducibility and copyright
 

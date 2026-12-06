@@ -110,3 +110,16 @@ def test_no_concept_dominates_criticism():
     from collections import Counter
     n = Counter(r["concept"] for r in rows)
     assert max(n.values()) / sum(n.values()) <= 0.25, n.most_common(3)
+
+
+def test_concept_evidence_covers_every_link():
+    # Each passage-concept label has its evidence row, and key terms are single words (no source phrases).
+    import csv
+    ev = list(csv.DictReader(open(REL / "tables" / "concept_evidence.csv", encoding="utf-8")))
+    links = {(r["passage"], c) for r in csv.DictReader(open(REL / "tables" / "novel_concept_passages.csv", encoding="utf-8"))
+             for c in r["concepts"].split("|")}
+    assert {(r["passage"], r["concept"]) for r in ev} == links
+    for r in ev:
+        terms = [t.rsplit(":", 1)[0] for t in r["key_terms"].split("|") if t]
+        assert len(terms) <= 5 and all(" " not in t for t in terms), r
+        assert float(r["similarity"]) >= float(r["threshold"]) - 1e-6

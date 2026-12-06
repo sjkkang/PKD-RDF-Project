@@ -59,7 +59,7 @@
       <b>How to read this.</b> Each row is a character, each column a posthumanist concept. A cell counts the
       paragraphs of the novel in which the character appears <i>and</i> the paragraph is close in meaning to the
       concept's definition. Darker means more paragraphs. Columns are grouped into four thematic clusters found
-      from which concepts appear together. Click a cell to read where it comes from (chapter and paragraph).
+      from which concepts appear together. Click a cell to see why each paragraph received the concept: its score, the words that carry the match, and the sentence it rests on.
       Switch to <i>In the critics</i> to count, instead, the passages of the critical essays that name the character
       and are close to the concept, so the novel and its readers can be compared cell by cell.
       These are machine links that a reader still has to check.
@@ -96,24 +96,38 @@
   </section>
 
   <section id="tab-questions" class="tab" hidden>
-    <p class="hint">Registered research questions. Each is a SPARQL query in <code>queries/</code>, run at build
-      time; the same query runs in your browser on the SPARQL tab.</p>
+    <p class="hint">Questions one can put to the graph. Each opens as a chart with a one-sentence reading; the table and the
+      query behind it are one click away. Every number can be traced to paragraphs in the Graph tab.</p>
     <div class="q-layout">
-      <ol id="q-list"></ol>
+      <ul id="q-list"></ul>
       <div id="q-body"></div>
     </div>
   </section>
 
   <section id="tab-sparql" class="tab" hidden>
-    <p class="hint">Runs in your browser with <a href="https://github.com/oxigraph/oxigraph">Oxigraph</a> (WebAssembly)
-      on the published graph (<a href="data/pkd_merged.ttl">pkd_merged.ttl</a>, about 63,000 triples). No server is involved.</p>
-    <div class="toolbar">
-      <label>Start from <select id="sq-preset"></select></label>
-      <button id="sq-run">Run query</button>
-      <span id="sq-status" class="hint"></span>
+    <div class="howto"><b>Ask the graph your own question.</b> Choose a question below and the query is written and run for you.
+      The map shows how the graph is organised; click a box to list what it holds. The text box holds the query itself
+      (SPARQL) for those who want to change it. Everything runs in your browser.</div>
+    <div class="toolbar builder">
+      <label>Question <select id="sb-what"></select></label>
+      <label>Character <select id="sb-e"></select></label>
+      <label>Concept <select id="sb-c"></select></label>
+      <label>Chapter <select id="sb-n"></select></label>
+      <button id="sb-go">Ask</button>
     </div>
-    <textarea id="sq-text" spellcheck="false"></textarea>
-    <div id="sq-result"></div>
+    <div id="sb-map"></div>
+    <h2 id="sb-say"></h2>
+    <div id="sq-result"><p class="hint">Choose a question and press Ask.</p></div>
+    <details class="more" id="sq-editor"><summary>Show and edit the query (SPARQL)</summary>
+      <div class="toolbar">
+        <label>Start from a registered question <select id="sq-preset"></select></label>
+        <button id="sq-run">Run query</button>
+        <span id="sq-status" class="hint"></span>
+      </div>
+      <textarea id="sq-text" spellcheck="false"></textarea>
+      <p class="hint">Runs with <a href="https://github.com/oxigraph/oxigraph">Oxigraph</a> (WebAssembly) on the published graph
+        (<a href="data/pkd_merged.ttl">pkd_merged.ttl</a>, about 62,000 triples). No server is involved.</p>
+    </details>
   </section>
 
   <section id="tab-review" class="tab" hidden>

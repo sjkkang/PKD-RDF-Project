@@ -34,7 +34,7 @@ the scope beyond one novel is planned for v2.
 | `shapes/pkd_shapes.ttl` | SHACL shapes the release must satisfy |
 | `queries/Q1–Q16.rq` | Competency queries: the paper's Table 3 query (Q1), concept co-occurrence (Q9), thematic clusters (Q10), bridge characters (Q11), novel vs criticism (Q12), critic profiles (Q13), character arcs (Q14), concept hierarchy roll-up (Q15), critics vs novel per character (Q16) |
 | `release/` | The published graph (`pkd_merged.ttl`, 62,212 triples), tables, query results, Gephi network (`pkd_network.gexf`), validation report |
-| `site/` | Static site: graph explorer, SPARQL console (Oxigraph in the browser), evidence and review tabs |
+| `site/` | Static site: character × concept table with the evidence for every label, questions as charts, a question builder over SPARQL (Oxigraph in the browser), review tab |
 | `tests/` | Checks on the release that need no source text |
 | `docs/REPRODUCIBILITY.md`, `CHANGELOG.md` | How v1.1 relates to the paper and to v1.0, with figures |
 | `legacy/v1_2025/` | The v1.0 scripts and results, unchanged, and the scripts that reproduce the paper's Tables 4 and 5 |
