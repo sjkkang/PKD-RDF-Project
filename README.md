@@ -17,6 +17,8 @@ ontology, an RDF knowledge graph in which every link carries its textual
 evidence, sixteen SPARQL competency questions, and an interactive site that
 lets literary scholars read, question and check the graph without writing code.
 
+**Interactive site: https://sjkkang.github.io/PKD-RDF-Project/**
+
 ![Figure 1. From sources to knowledge graph](docs/images/pipeline.svg)
 
 *Figure 1. Workflow. The novel and the criticism are divided into units,
@@ -152,13 +154,15 @@ reject each one, and the decisions can be published back into the graph.
 
 ## 6. The interactive site
 
-The site runs entirely in the browser (Oxigraph compiled to WebAssembly); no
-server or installation is needed beyond a static web host. A full guide with
-screenshots of every tab is in **[docs/SITE_GUIDE.md](docs/SITE_GUIDE.md)**.
+The site is online at **https://sjkkang.github.io/PKD-RDF-Project/**. It runs
+entirely in the browser (Oxigraph compiled to WebAssembly); to run it locally:
 
 ```bash
 cd site && python3 -m http.server 8000    # then open http://localhost:8000
 ```
+
+A full guide with screenshots of every tab is in
+**[docs/SITE_GUIDE.md](docs/SITE_GUIDE.md)**.
 
 | Tab | What it is for |
 |---|---|

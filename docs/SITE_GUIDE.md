@@ -6,7 +6,7 @@ the answer as a table or chart, and lets the reader descend to the
 paragraphs and scores behind it. No programming is needed; SPARQL is
 available for those who want it.
 
-**Opening the site.** From the repository root:
+**Opening the site.** Online at https://sjkkang.github.io/PKD-RDF-Project/, or locally from the repository root:
 
 ```bash
 cd site && python3 -m http.server 8000    # then open http://localhost:8000
