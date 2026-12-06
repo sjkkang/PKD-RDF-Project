@@ -3,6 +3,8 @@ message: "If you use this repository, please cite the article below and this rel
 title: "PKD-RDF-Project: a knowledge graph of posthumanist concepts in Do Androids Dream of Electric Sheep?"
 type: dataset
 version: 1.1.0
+doi: 10.5281/zenodo.24886175
+date-released: 2026-12-06
 authors:
   - family-names: Kang
     given-names: Sujin

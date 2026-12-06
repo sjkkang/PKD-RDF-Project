@@ -2,7 +2,7 @@
 
 [![Article DOI](https://img.shields.io/badge/article-10.19116%2Ftheory.2025.30.1.215-8a3b12)](https://doi.org/10.19116/theory.2025.30.1.215)
 [![Model DOI](https://img.shields.io/badge/model-10.5281%2Fzenodo.24884202-2f6f9f)](https://doi.org/10.5281/zenodo.24884202)
-![Version](https://img.shields.io/badge/release-v1.1-5d6670)
+[![Data DOI](https://img.shields.io/badge/release%20v1.1.0-10.5281%2Fzenodo.24886175-5d6670)](https://doi.org/10.5281/zenodo.24886175)
 ![Licence](https://img.shields.io/badge/data-CC%20BY--NC%204.0-c79a2e)
 
 This repository is the companion resource to Sujin Kang, "Conceptual Mapping
@@ -276,9 +276,13 @@ Code: MIT ([`LICENSE`](LICENSE)). Ontology, graph and derived tables:
 CC BY-NC 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)). The source texts remain
 the property of their rights holders.
 
-Please cite the article, and this repository or the model where you use them
+Please cite the article, and the release or the model where you use them
 (see [`CITATION.cff`](CITATION.cff)):
 
 > Kang, Sujin. "Conceptual Mapping and AI-Driven Literary Criticism: An
 > RDF-Based Study of *Do Androids Dream of Electric Sheep?*" *Critique and
 > Theory* 30.1 (2025): 215–37. https://doi.org/10.19116/theory.2025.30.1.215
+
+> Kang, Sujin. *PKD-RDF v1.1: A Knowledge Graph of Posthumanist Concepts in
+> Do Androids Dream of Electric Sheep?* Version 1.1.0. Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.24886175
