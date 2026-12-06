@@ -25,6 +25,11 @@ async function boot() {
   CON = Object.fromEntries(DATA.concepts.map((c) => [c.id, c]));
   overview(); graphSetup(); questions(); sparqlSetup(); reviewSetup(); method();
   window.addEventListener("hashchange", route); route();
+  document.body.classList.remove("loading");
+  // Fetch the query engine and the graph in the background, so the first question asked is quick.
+  const warm = () => loadStore().catch(() => { storeLoading = null; });
+  if (/^#(sparql|questions)/.test(location.hash)) warm();
+  else setTimeout(() => (window.requestIdleCallback || setTimeout)(warm), 2500);
 }
 
 // ------------------------------------------------------------ routing
@@ -205,7 +210,15 @@ function pairDetail(p) {
     <p><a href="#sparql" onclick="window.__preset('evidence','${p.s}','${p.o}')">Open as SPARQL</a></p>`;
 }
 
+let cyLoading;
+function loadCytoscape() {
+  return cyLoading ??= new Promise((ok, fail) => { const sc = document.createElement("script");
+    sc.src = "vendor/cytoscape.min.js"; sc.onload = ok; sc.onerror = fail; document.head.appendChild(sc); });
+}
+
 function drawNetwork() {
+  if (!window.cytoscape) { $("#cy").innerHTML = '<p class="hint" style="padding:16px">Loading the network view…</p>';
+    loadCytoscape().then(() => { $("#cy").innerHTML = ""; if (VIEW === "network") drawNetwork(); }); return; }
   const ps = currentPairs().filter((p) => p.n >= +$("#f-min").value);
   const nodes = new Map(), els = [];
   for (const p of ps) {
@@ -331,15 +344,23 @@ SELECT ?author ?title ?passages WHERE {
   };
 }
 
-async function runQuery(text, status) {
-  if (!store) {
-    if (status) status.textContent = "Loading the graph into your browser…";
+let storeLoading;
+function loadStore() {
+  return storeLoading ??= (async () => {
     oxi = await import("./vendor/oxigraph/web.js");
     await oxi.default();
-    store = new oxi.Store();
+    const st = new oxi.Store();
     let res = await fetch("data/pkd_merged.ttl");
     if (!res.ok) res = await fetch("data/pkd_merged.ttl.txt"); // hosts that refuse .ttl
-    store.load(await res.text(), { format: "text/turtle" });
+    st.load(await res.text(), { format: "text/turtle" });
+    store = st;
+  })();
+}
+
+async function runQuery(text, status) {
+  if (!store) {
+    if (status) status.textContent = "Loading the graph into your browser (first time only)…";
+    await loadStore();
   }
   if (status) status.textContent = "Running…";
   const t0 = performance.now();

@@ -159,3 +159,6 @@ table.heat td { width: 26px; height: 24px; text-align: center; border-radius: 3p
 table.heat.rot thead th { vertical-align: bottom; height: 150px; }
 table.heat.rot thead th div { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; margin: 0 auto; }
 table.heat.rot td { width: 30px; }
+
+.boot-msg { display: none; }
+body.loading .boot-msg { display: block; padding: 24px 0; }

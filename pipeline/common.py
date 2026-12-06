@@ -42,7 +42,7 @@ def write_csv(path: Path, rows: list[dict], fields: list[str] | None = None) -> 
 def write_json(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def read_json(path: Path):

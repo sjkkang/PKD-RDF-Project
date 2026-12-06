@@ -88,7 +88,7 @@ def main() -> None:
         "entityCount": len(entities),
     }
     write_json(SITE / "graph.json", data)
-    shutil.copy(RELEASE / "queries" / "digest.json", SITE / "queries.json")
+    write_json(SITE / "queries.json", read_json(RELEASE / "queries" / "digest.json"))
     shutil.copy(RELEASE / "pkd_merged.ttl", SITE / "pkd_merged.ttl")
     print(f"site data: {len(edge_list)} edges, {len(data['entities'])} entities, {len(events)} events")
 

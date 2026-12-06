@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:,">
 </head>
-<body>
+<body class="loading">
 <header class="masthead">
   <div class="wrap">
     <p class="kicker">PKD-RDF v1.1 · companion to Kang, <i>Critique and Theory</i> 30.1 (2025)</p>
@@ -27,6 +27,7 @@
 
 <main class="wrap">
   <section id="tab-overview" class="tab">
+    <p class="boot-msg hint">Loading the knowledge graph…</p>
     <div class="cards" id="stat-cards"></div>
     <div class="two">
       <div>
@@ -158,7 +159,6 @@
     <a href="https://github.com/sjkkang/PKD-RDF-Project">Code and data</a></p>
 </footer>
 
-<script src="vendor/cytoscape.min.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>
