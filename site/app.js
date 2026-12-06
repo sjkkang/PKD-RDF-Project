@@ -41,7 +41,7 @@ function route() {
 function overview() {
   const s = DATA.stats, c = DATA.classifier;
   const cards = [
-    [s.triples.merged_with_ontology.toLocaleString(), "triples in the merged graph (with ontology)"],
+    [(s.triples.published ?? s.triples.merged_with_ontology).toLocaleString(), "triples in the published graph (with ontology)"],
     [s.novel_passages_in_graph, "of 1,526 novel paragraphs mapped to a concept"],
     [s.mentions, "scored character–concept mentions, each with evidence"],
     [s.events, "events: tests, retirements, fusions, animal care, revelations"],

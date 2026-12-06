@@ -23528,7 +23528,8 @@
   "triples": {
    "novel": 21331,
    "criticism": 39460,
-   "merged_with_ontology": 60867
+   "merged_with_ontology": 60867,
+   "published": 62212
   },
   "novel_passages_in_graph": 175,
   "mentions": 274,

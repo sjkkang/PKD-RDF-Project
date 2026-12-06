@@ -147,7 +147,7 @@ table.heat td { width: 26px; height: 24px; text-align: center; border-radius: 3p
 .builder select { max-width: 300px; }
 #sb-map svg { width: 100%; max-width: 940px; height: auto; display: block; margin: 6px 0; }
 #sb-map line { stroke: #8a929b; stroke-width: 1.2; }
-#sb-map .el { font: 10.5px var(--sans); fill: #5d6670; text-anchor: middle; }
+#sb-map .el { font: 10.5px var(--sans); fill: #5d6670; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
 #sb-map .nd rect { fill: #fff; stroke: #c9ced4; cursor: pointer; }
 #sb-map .nd:hover rect { stroke: var(--accent); fill: #f6efe8; }
 #sb-map .nl { font: 600 12.5px var(--sans); text-anchor: middle; fill: #1d2228; pointer-events: none; }

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7785"/></marker>
+    <style>
+      .bx{fill:#fff;stroke:#c9ced4;stroke-width:1.2}
+      .nv{fill:#eef4f9;stroke:#2f6f9f}
+      .cr{fill:#faf3e3;stroke:#c79a2e}
+      .gr{fill:#f6efe8;stroke:#8a3b12}
+      .t{font-size:13px;font-weight:700;fill:#1d2228;text-anchor:middle}
+      .s{font-size:10.5px;fill:#5d6670;text-anchor:middle}
+      .h{font-size:11px;font-weight:700;fill:#5d6670;letter-spacing:.06em;text-anchor:middle}
+      .ln{stroke:#6b7785;stroke-width:1.3;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="400" fill="#fbfaf7"/>
+  <text x="85" y="28" class="h">1 SOURCES</text>
+  <text x="270" y="28" class="h">2 UNITS</text>
+  <text x="460" y="28" class="h">3 CONCEPT MAPPING</text>
+  <text x="660" y="28" class="h">4 KNOWLEDGE GRAPH</text>
+  <text x="875" y="28" class="h">5 USE</text>
+
+  <!-- novel lane -->
+  <rect x="15" y="50" width="140" height="74" rx="6" class="bx nv"/>
+  <text x="85" y="78" class="t">The novel</text><text x="85" y="96" class="s">1968, 22 chapters</text><text x="85" y="111" class="s">(not published)</text>
+  <rect x="200" y="50" width="140" height="74" rx="6" class="bx nv"/>
+  <text x="270" y="78" class="t">1,526 paragraphs</text><text x="270" y="96" class="s">ids, chapter numbers</text><text x="270" y="111" class="s">and SHA-1 hashes only</text>
+  <rect x="385" y="50" width="150" height="74" rx="6" class="bx nv"/>
+  <text x="460" y="74" class="t">Sentence-BERT</text><text x="460" y="92" class="s">similarity to 18 concept</text><text x="460" y="106" class="s">definitions, threshold τ</text><text x="460" y="119" class="s">anchor sentence → characters</text>
+
+  <!-- criticism lane -->
+  <rect x="15" y="276" width="140" height="74" rx="6" class="bx cr"/>
+  <text x="85" y="304" class="t">17 critical works</text><text x="85" y="322" class="s">8 theory, 9 on the novel</text><text x="85" y="337" class="s">(not published)</text>
+  <rect x="200" y="276" width="140" height="74" rx="6" class="bx cr"/>
+  <text x="270" y="304" class="t">2,244 segments</text><text x="270" y="322" class="s">200-word windows</text><text x="270" y="337" class="s">ids and hashes only</text>
+  <rect x="385" y="276" width="150" height="74" rx="6" class="bx cr"/>
+  <text x="460" y="300" class="t">Same concepts</text><text x="460" y="318" class="s">concept pairs per segment;</text><text x="460" y="332" class="s">segments naming a character</text><text x="460" y="345" class="s">→ critical readings</text>
+
+  <!-- ontology input -->
+  <rect x="385" y="163" width="150" height="74" rx="6" class="bx"/>
+  <text x="460" y="190" class="t">Ontology</text><text x="460" y="208" class="s">OWL + SKOS hierarchy,</text><text x="460" y="222" class="s">PROV-O, SHACL shapes</text>
+
+  <!-- graph -->
+  <rect x="580" y="120" width="160" height="160" rx="8" class="bx gr"/>
+  <text x="660" y="150" class="t">RDF graph</text>
+  <text x="660" y="172" class="s">62,212 triples</text>
+  <text x="660" y="194" class="s">274 mentions, each with</text>
+  <text x="660" y="208" class="s">passage, sentence, score,</text>
+  <text x="660" y="222" class="s">key words, review status</text>
+  <text x="660" y="244" class="s">clusters, co-occurrence,</text>
+  <text x="660" y="258" class="s">centrality stored in graph</text>
+
+  <!-- uses -->
+  <rect x="790" y="50" width="170" height="60" rx="6" class="bx"/>
+  <text x="875" y="76" class="t">16 SPARQL questions</text><text x="875" y="94" class="s">Q1–Q16, results as tables</text>
+  <rect x="790" y="170" width="170" height="60" rx="6" class="bx"/>
+  <text x="875" y="196" class="t">Interactive site</text><text x="875" y="214" class="s">browse, chart, ask, check</text>
+  <rect x="790" y="290" width="170" height="60" rx="6" class="bx"/>
+  <text x="875" y="316" class="t">Human review</text><text x="875" y="334" class="s">accept / reject each link</text>
+
+  <!-- arrows -->
+  <path class="ln" d="M155 87H198" marker-end="url(#a)"/>
+  <path class="ln" d="M340 87H383" marker-end="url(#a)"/>
+  <path class="ln" d="M155 313H198" marker-end="url(#a)"/>
+  <path class="ln" d="M340 313H383" marker-end="url(#a)"/>
+  <path class="ln" d="M535 87C560 87 560 160 578 165" marker-end="url(#a)"/>
+  <path class="ln" d="M535 200H578" marker-end="url(#a)"/>
+  <path class="ln" d="M535 313C560 313 560 240 578 235" marker-end="url(#a)"/>
+  <path class="ln" d="M740 160C765 160 765 80 788 80" marker-end="url(#a)"/>
+  <path class="ln" d="M740 200H788" marker-end="url(#a)"/>
+  <path class="ln" d="M875 230V288" marker-end="url(#a)"/>
+  <path class="ln" d="M790 330C700 380 660 330 660 282" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <text x="725" y="372" class="s">decisions.csv → rebuild</text>
+</svg>
