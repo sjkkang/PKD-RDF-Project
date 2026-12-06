@@ -1,73 +1,181 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" font-family="Helvetica, Arial, sans-serif">
+  <title>Workflow of PKD-RDF v1.1</title>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7785"/></marker>
     <style>
-      .bx{fill:#fff;stroke:#c9ced4;stroke-width:1.2}
-      .nv{fill:#eef4f9;stroke:#2f6f9f}
-      .cr{fill:#faf3e3;stroke:#c79a2e}
-      .gr{fill:#f6efe8;stroke:#8a3b12}
-      .t{font-size:13px;font-weight:700;fill:#1d2228;text-anchor:middle}
-      .s{font-size:10.5px;fill:#5d6670;text-anchor:middle}
-      .h{font-size:11px;font-weight:700;fill:#5d6670;letter-spacing:.06em;text-anchor:middle}
-      .ln{stroke:#6b7785;stroke-width:1.3;fill:none}
+      .card{fill:#fff;stroke:#d5d9de;stroke-width:1.2}
+      .nv{fill:#f1f6fa;stroke:#2f6f9f}
+      .cr{fill:#fbf5e6;stroke:#c79a2e}
+      .gr{fill:#f8f1ea;stroke:#8a3b12;stroke-width:1.6}
+      .t{font-size:14px;font-weight:700;fill:#1d2228;text-anchor:middle}
+      .s{font-size:11px;fill:#5d6670;text-anchor:middle}
+      .h{font-size:11.5px;font-weight:700;fill:#8a3b12;letter-spacing:.08em;text-anchor:middle}
+      .ln{stroke:#6b7785;stroke-width:1.4;fill:none}
+      .ib{stroke:#2f6f9f;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .ic{stroke:#a87d16;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .ig{stroke:#8a3b12;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .in{stroke:#4a535c;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
     </style>
   </defs>
-  <rect width="1000" height="400" fill="#fbfaf7"/>
-  <text x="85" y="28" class="h">1 SOURCES</text>
-  <text x="270" y="28" class="h">2 UNITS</text>
-  <text x="460" y="28" class="h">3 CONCEPT MAPPING</text>
-  <text x="660" y="28" class="h">4 KNOWLEDGE GRAPH</text>
-  <text x="875" y="28" class="h">5 USE</text>
+  <rect width="1120" height="560" fill="#fbfaf7"/>
 
-  <!-- novel lane -->
-  <rect x="15" y="50" width="140" height="74" rx="6" class="bx nv"/>
-  <text x="85" y="78" class="t">The novel</text><text x="85" y="96" class="s">1968, 22 chapters</text><text x="85" y="111" class="s">(not published)</text>
-  <rect x="200" y="50" width="140" height="74" rx="6" class="bx nv"/>
-  <text x="270" y="78" class="t">1,526 paragraphs</text><text x="270" y="96" class="s">ids, chapter numbers</text><text x="270" y="111" class="s">and SHA-1 hashes only</text>
-  <rect x="385" y="50" width="150" height="74" rx="6" class="bx nv"/>
-  <text x="460" y="74" class="t">Sentence-BERT</text><text x="460" y="92" class="s">similarity to 18 concept</text><text x="460" y="106" class="s">definitions, threshold τ</text><text x="460" y="119" class="s">anchor sentence → characters</text>
+  <!-- stage headings -->
+  <text x="100" y="30" class="h">1 · SOURCES</text>
+  <text x="310" y="30" class="h">2 · UNITS</text>
+  <text x="530" y="30" class="h">3 · CONCEPT MAPPING</text>
+  <text x="768" y="30" class="h">4 · KNOWLEDGE GRAPH</text>
+  <text x="1000" y="30" class="h">5 · USE</text>
+  <text x="18" y="135" font-size="11" font-weight="700" fill="#2f6f9f" transform="rotate(-90 18 135)" text-anchor="middle">NOVEL</text>
+  <text x="18" y="440" font-size="11" font-weight="700" fill="#a87d16" transform="rotate(-90 18 440)" text-anchor="middle">CRITICISM</text>
 
-  <!-- criticism lane -->
-  <rect x="15" y="276" width="140" height="74" rx="6" class="bx cr"/>
-  <text x="85" y="304" class="t">17 critical works</text><text x="85" y="322" class="s">8 theory, 9 on the novel</text><text x="85" y="337" class="s">(not published)</text>
-  <rect x="200" y="276" width="140" height="74" rx="6" class="bx cr"/>
-  <text x="270" y="304" class="t">2,244 segments</text><text x="270" y="322" class="s">200-word windows</text><text x="270" y="337" class="s">ids and hashes only</text>
-  <rect x="385" y="276" width="150" height="74" rx="6" class="bx cr"/>
-  <text x="460" y="300" class="t">Same concepts</text><text x="460" y="318" class="s">concept pairs per segment;</text><text x="460" y="332" class="s">segments naming a character</text><text x="460" y="345" class="s">→ critical readings</text>
+  <!-- ===== Novel lane ===== -->
+  <rect x="35" y="50" width="130" height="170" rx="10" class="card nv"/>
+  <!-- open book -->
+  <g transform="translate(100 95)">
+    <path class="ib" d="M0 -22 C-12 -30 -30 -30 -40 -24 V22 C-30 16 -12 16 0 24 Z"/>
+    <path class="ib" d="M0 -22 C12 -30 30 -30 40 -24 V22 C30 16 12 16 0 24 Z"/>
+    <path class="ib" d="M-32 -12 H-8 M-32 -3 H-8 M-32 6 H-14 M8 -12 H32 M8 -3 H32 M8 6 H26" stroke-width="1.4"/>
+  </g>
+  <text x="100" y="150" class="t">The novel</text>
+  <text x="100" y="168" class="s">Do Androids Dream of</text>
+  <text x="100" y="182" class="s">Electric Sheep? (1968)</text>
+  <text x="100" y="202" class="s" font-style="italic">text not published</text>
 
-  <!-- ontology input -->
-  <rect x="385" y="163" width="150" height="74" rx="6" class="bx"/>
-  <text x="460" y="190" class="t">Ontology</text><text x="460" y="208" class="s">OWL + SKOS hierarchy,</text><text x="460" y="222" class="s">PROV-O, SHACL shapes</text>
+  <rect x="240" y="50" width="140" height="170" rx="10" class="card nv"/>
+  <!-- page split into paragraphs -->
+  <g transform="translate(310 95)">
+    <rect x="-24" y="-30" width="48" height="60" rx="4" class="ib"/>
+    <path class="ib" stroke-width="1.4" d="M-16 -20 H16 M-16 -13 H10 M-16 -2 H16 M-16 5 H16 M-16 12 H6 M-16 22 H12"/>
+    <rect x="-20" y="-6" width="40" height="22" rx="3" fill="#2f6f9f" fill-opacity=".15" stroke="none"/>
+    <text x="34" y="-14" font-size="15" font-weight="700" fill="#2f6f9f">¶</text>
+  </g>
+  <text x="310" y="150" class="t">1,526 paragraphs</text>
+  <text x="310" y="168" class="s">22 chapters</text>
+  <text x="310" y="182" class="s">named e.g. ch02-p014</text>
+  <text x="310" y="202" class="s" font-style="italic">ids + SHA-1 hashes only</text>
 
-  <!-- graph -->
-  <rect x="580" y="120" width="160" height="160" rx="8" class="bx gr"/>
-  <text x="660" y="150" class="t">RDF graph</text>
-  <text x="660" y="172" class="s">62,212 triples</text>
-  <text x="660" y="194" class="s">274 mentions, each with</text>
-  <text x="660" y="208" class="s">passage, sentence, score,</text>
-  <text x="660" y="222" class="s">key words, review status</text>
-  <text x="660" y="244" class="s">clusters, co-occurrence,</text>
-  <text x="660" y="258" class="s">centrality stored in graph</text>
+  <rect x="455" y="50" width="150" height="170" rx="10" class="card nv"/>
+  <!-- vectors in embedding space -->
+  <g transform="translate(530 97)">
+    <path class="in" stroke-width="1.2" d="M-30 26 H32 M-30 26 V-32"/>
+    <path class="ib" d="M-30 26 L18 -22" marker-end="url(#a)"/>
+    <path d="M-30 26 L26 -4" stroke="#8a3b12" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M-12 8 A26 26 0 0 1 -6 14" stroke="#5d6670" stroke-width="1.3" fill="none"/>
+    <circle cx="-4" cy="-18" r="2.5" fill="#9fb8cc"/><circle cx="8" cy="10" r="2.5" fill="#9fb8cc"/><circle cx="24" cy="18" r="2.5" fill="#9fb8cc"/><circle cx="-16" cy="-6" r="2.5" fill="#9fb8cc"/>
+  </g>
+  <text x="530" y="150" class="t">Sentence-BERT</text>
+  <text x="530" y="168" class="s">compares each paragraph</text>
+  <text x="530" y="182" class="s">with 18 concept definitions</text>
+  <text x="530" y="202" class="s">label if similarity &gt; τ</text>
 
-  <!-- uses -->
-  <rect x="790" y="50" width="170" height="60" rx="6" class="bx"/>
-  <text x="875" y="76" class="t">16 SPARQL questions</text><text x="875" y="94" class="s">Q1–Q16, results as tables</text>
-  <rect x="790" y="170" width="170" height="60" rx="6" class="bx"/>
-  <text x="875" y="196" class="t">Interactive site</text><text x="875" y="214" class="s">browse, chart, ask, check</text>
-  <rect x="790" y="290" width="170" height="60" rx="6" class="bx"/>
-  <text x="875" y="316" class="t">Human review</text><text x="875" y="334" class="s">accept / reject each link</text>
+  <!-- ===== Criticism lane ===== -->
+  <rect x="35" y="340" width="130" height="170" rx="10" class="card cr"/>
+  <!-- stacked papers -->
+  <g transform="translate(100 385)">
+    <rect x="-14" y="-32" width="40" height="50" rx="3" class="ic" fill="#fff"/>
+    <rect x="-22" y="-25" width="40" height="50" rx="3" class="ic" fill="#fff"/>
+    <rect x="-30" y="-18" width="40" height="50" rx="3" class="ic" fill="#fff"/>
+    <path class="ic" stroke-width="1.4" d="M-24 -8 H4 M-24 0 H4 M-24 8 H-2 M-24 16 H4"/>
+  </g>
+  <text x="100" y="440" class="t">17 critical works</text>
+  <text x="100" y="458" class="s">8 theory books/chapters,</text>
+  <text x="100" y="472" class="s">9 articles on the novel</text>
+  <text x="100" y="492" class="s" font-style="italic">text not published</text>
 
-  <!-- arrows -->
-  <path class="ln" d="M155 87H198" marker-end="url(#a)"/>
-  <path class="ln" d="M340 87H383" marker-end="url(#a)"/>
-  <path class="ln" d="M155 313H198" marker-end="url(#a)"/>
-  <path class="ln" d="M340 313H383" marker-end="url(#a)"/>
-  <path class="ln" d="M535 87C560 87 560 160 578 165" marker-end="url(#a)"/>
-  <path class="ln" d="M535 200H578" marker-end="url(#a)"/>
-  <path class="ln" d="M535 313C560 313 560 240 578 235" marker-end="url(#a)"/>
-  <path class="ln" d="M740 160C765 160 765 80 788 80" marker-end="url(#a)"/>
-  <path class="ln" d="M740 200H788" marker-end="url(#a)"/>
-  <path class="ln" d="M875 230V288" marker-end="url(#a)"/>
-  <path class="ln" d="M790 330C700 380 660 330 660 282" stroke-dasharray="4 3" marker-end="url(#a)"/>
-  <text x="725" y="372" class="s">decisions.csv → rebuild</text>
+  <rect x="240" y="340" width="140" height="170" rx="10" class="card cr"/>
+  <!-- page cut into windows -->
+  <g transform="translate(310 385)">
+    <rect x="-24" y="-30" width="48" height="60" rx="4" class="ic"/>
+    <path class="ic" stroke-width="1.4" d="M-16 -22 H16 M-16 -15 H16 M-16 -6 H16 M-16 1 H16 M-16 10 H16 M-16 17 H16"/>
+    <path d="M-32 -10 H32 M-32 6 H32" stroke="#a87d16" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <text x="36" y="-12" font-size="10" fill="#a87d16" font-weight="700">200w</text>
+  </g>
+  <text x="310" y="440" class="t">2,244 segments</text>
+  <text x="310" y="458" class="s">200-word windows</text>
+  <text x="310" y="472" class="s">with source and position</text>
+  <text x="310" y="492" class="s" font-style="italic">ids + hashes only</text>
+
+  <rect x="455" y="340" width="150" height="170" rx="10" class="card cr"/>
+  <!-- concept pairs + person -->
+  <g transform="translate(530 387)">
+    <circle cx="-22" cy="-16" r="9" class="ic"/><circle cx="20" cy="-16" r="9" class="ic"/>
+    <path class="ic" d="M-13 -16 H11"/>
+    <circle cx="0" cy="12" r="6" class="in"/><path class="in" d="M-12 30 C-12 20 12 20 12 30"/>
+    <path class="ic" stroke-width="1.3" stroke-dasharray="3 2" d="M-18 -8 L-5 6 M16 -8 L5 6"/>
+  </g>
+  <text x="530" y="440" class="t">Same 18 concepts</text>
+  <text x="530" y="458" class="s">concept pairs per segment</text>
+  <text x="530" y="472" class="s">critic + character + concept</text>
+  <text x="530" y="492" class="s">= critical reading</text>
+
+  <!-- ===== Ontology (middle) ===== -->
+  <rect x="455" y="235" width="150" height="90" rx="10" class="card"/>
+  <g transform="translate(476 280) scale(0.85)">
+    <circle cx="0" cy="-16" r="5" class="in"/><circle cx="-14" cy="6" r="4.5" class="in"/><circle cx="14" cy="6" r="4.5" class="in"/>
+    <circle cx="6" cy="24" r="3.5" class="in"/><circle cx="22" cy="24" r="3.5" class="in"/>
+    <path class="in" stroke-width="1.4" d="M-3 -12 L-12 2 M3 -12 L12 2 M13 10 L7 21 M15 10 L21 21"/>
+  </g>
+  <text x="553" y="268" class="t">Ontology</text>
+  <text x="553" y="286" class="s">OWL + SKOS</text>
+  <text x="553" y="300" class="s">PROV-O + SHACL</text>
+
+  <!-- ===== Knowledge graph ===== -->
+  <rect x="680" y="120" width="176" height="320" rx="12" class="card gr"/>
+  <g transform="translate(768 200)">
+    <path stroke="#c9b5a4" stroke-width="1.6" d="M-50 -30 L0 0 M-50 30 L0 0 M0 0 L48 -36 M0 0 L52 4 M0 0 L30 42 M-50 30 L-20 52 M48 -36 L52 4"/>
+    <circle cx="-50" cy="-30" r="9" fill="#2f6f9f"/><circle cx="-50" cy="30" r="9" fill="#b0452a"/>
+    <rect x="-11" y="-11" width="22" height="22" rx="5" fill="#8a3b12"/>
+    <rect x="40" y="-44" width="16" height="16" rx="3" fill="#c79a2e"/><rect x="44" y="-4" width="16" height="16" rx="3" fill="#2a9d8f"/>
+    <circle cx="30" cy="42" r="7" fill="#fff" stroke="#6b7785" stroke-width="1.6"/><circle cx="-20" cy="52" r="6" fill="#fff" stroke="#6b7785" stroke-width="1.6"/>
+  </g>
+  <text x="768" y="285" class="t">RDF knowledge graph</text>
+  <text x="768" y="303" class="s">62,212 triples, SHACL valid</text>
+  <text x="768" y="327" class="s"><tspan fill="#8a3b12" font-weight="700">■</tspan> 274 mentions, each with</text>
+  <text x="768" y="341" class="s">paragraph, anchor sentence,</text>
+  <text x="768" y="355" class="s">score, key words, status</text>
+  <text x="768" y="379" class="s"><tspan fill="#2f6f9f">●</tspan> human <tspan fill="#b0452a">●</tspan> android <tspan fill="#c79a2e">■</tspan> concept</text>
+  <text x="768" y="403" class="s">clusters · co-occurrence ·</text>
+  <text x="768" y="417" class="s">centrality stored in graph</text>
+
+  <!-- ===== Uses ===== -->
+  <rect x="930" y="50" width="160" height="120" rx="10" class="card"/>
+  <g transform="translate(1010 86)">
+    <circle cx="-4" cy="-4" r="15" class="in"/><path class="in" stroke-width="3" d="M7 7 L20 20"/>
+    <text x="-4" y="1" font-size="15" font-weight="700" fill="#4a535c" text-anchor="middle">?</text>
+  </g>
+  <text x="1010" y="134" class="t">16 research questions</text>
+  <text x="1010" y="152" class="s">SPARQL Q1–Q16</text>
+
+  <rect x="930" y="215" width="160" height="130" rx="10" class="card"/>
+  <g transform="translate(1010 252)">
+    <rect x="-34" y="-22" width="68" height="46" rx="5" class="in"/>
+    <path class="in" stroke-width="1.4" d="M-34 -12 H34"/>
+    <circle cx="-28" cy="-17" r="1.6" fill="#4a535c"/><circle cx="-23" cy="-17" r="1.6" fill="#4a535c"/>
+    <rect x="-26" y="-4" width="34" height="5" rx="2" fill="#2f6f9f"/><rect x="-26" y="4" width="22" height="5" rx="2" fill="#c79a2e"/><rect x="-26" y="12" width="44" height="5" rx="2" fill="#2f6f9f"/>
+  </g>
+  <text x="1010" y="302" class="t">Interactive site</text>
+  <text x="1010" y="320" class="s">table · network · charts</text>
+  <text x="1010" y="334" class="s">evidence for every label</text>
+
+  <rect x="930" y="390" width="160" height="120" rx="10" class="card"/>
+  <g transform="translate(1010 425)">
+    <circle cx="-14" cy="-10" r="8" class="in"/><path class="in" d="M-30 18 C-30 4 2 4 2 18"/>
+    <circle cx="20" cy="-4" r="11" fill="#4d8a4a"/><path d="M14 -4 L18 1 L26 -9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="1010" y="470" class="t">Human review</text>
+  <text x="1010" y="488" class="s">accept / reject each link</text>
+
+  <!-- ===== arrows ===== -->
+  <path class="ln" d="M165 135 H238" marker-end="url(#a)"/>
+  <path class="ln" d="M380 135 H453" marker-end="url(#a)"/>
+  <path class="ln" d="M165 425 H238" marker-end="url(#a)"/>
+  <path class="ln" d="M380 425 H453" marker-end="url(#a)"/>
+  <path class="ln" d="M605 135 C640 135 645 190 678 195" marker-end="url(#a)"/>
+  <path class="ln" d="M605 280 H678" marker-end="url(#a)"/>
+  <path class="ln" d="M605 425 C640 425 645 370 678 365" marker-end="url(#a)"/>
+  <path class="ln" d="M856 200 C890 200 895 110 928 110" marker-end="url(#a)"/>
+  <path class="ln" d="M856 280 H928" marker-end="url(#a)"/>
+  <path class="ln" d="M1010 345 V388" marker-end="url(#a)"/>
+  <path class="ln" d="M930 470 C860 520 770 510 768 442" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="845" y="532" class="s">decisions.csv → rebuild</text>
 </svg>
