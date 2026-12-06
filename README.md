@@ -283,6 +283,7 @@ Please cite the article, and the release or the model where you use them
 > RDF-Based Study of *Do Androids Dream of Electric Sheep?*" *Critique and
 > Theory* 30.1 (2025): 215–37. https://doi.org/10.19116/theory.2025.30.1.215
 
-> Kang, Sujin. *PKD-RDF v1.1: A Knowledge Graph of Posthumanist Concepts in
-> Do Androids Dream of Electric Sheep?* Version 1.1.0. Zenodo, 2026.
+> Kang, Sujin. *Posthumanist Concepts in Philip K. Dick's Do Androids Dream of
+> Electric Sheep?: An Evidence-Linked Knowledge Graph (PKD-RDF)*. Version 1.1.0.
+> Zenodo, 2026.
 > https://doi.org/10.5281/zenodo.24886175

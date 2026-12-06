@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the article below and this release."
-title: "PKD-RDF-Project: a knowledge graph of posthumanist concepts in Do Androids Dream of Electric Sheep?"
+title: "Posthumanist Concepts in Philip K. Dick's Do Androids Dream of Electric Sheep?: An Evidence-Linked Knowledge Graph (PKD-RDF)"
 type: dataset
 version: 1.1.0
 doi: 10.5281/zenodo.24886175

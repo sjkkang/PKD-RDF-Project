@@ -1,15 +1,38 @@
 {
-  "title": "PKD-RDF v1.1: a knowledge graph of posthumanist concepts in Do Androids Dream of Electric Sheep?",
+  "title": "Posthumanist Concepts in Philip K. Dick's Do Androids Dream of Electric Sheep?: An Evidence-Linked Knowledge Graph (PKD-RDF)",
   "upload_type": "dataset",
   "description": "<p>Companion resource to Sujin Kang, \"Conceptual Mapping and AI-Driven Literary Criticism: An RDF-Based Study of <i>Do Androids Dream of Electric Sheep?</i>\", <i>Critique and Theory</i> 30.1 (2025): 215–37.</p><p>Version 1.1 develops the article's design into an open research resource: an OWL/SKOS ontology with provenance; a SHACL-validated RDF knowledge graph (62,212 triples) in which every character–concept link carries its textual evidence (paragraph, anchor sentence, similarity score, key words and review status); sixteen SPARQL competency questions; and an interactive site for browsing, charting, querying and reviewing the graph in the browser. The article's Tables 4 and 5 are reproduced exactly.</p><p>Code is released under the MIT licence; the ontology, graph and derived tables under CC BY-NC 4.0. The novel and the critical texts are not included; only passage identifiers, positions and hashes are published.</p>",
   "creators": [
-    {"name": "Kang, Sujin", "affiliation": "Kyungpook National University", "orcid": "0009-0005-7839-5262"}
+    {
+      "name": "Kang, Sujin",
+      "affiliation": "Kyungpook National University",
+      "orcid": "0009-0005-7839-5262"
+    }
   ],
   "license": "cc-by-nc-4.0",
-  "keywords": ["digital humanities", "knowledge graph", "RDF", "ontology", "SPARQL", "posthumanism", "Philip K. Dick", "literary criticism"],
+  "keywords": [
+    "digital humanities",
+    "knowledge graph",
+    "RDF",
+    "ontology",
+    "SPARQL",
+    "posthumanism",
+    "Philip K. Dick",
+    "literary criticism"
+  ],
   "related_identifiers": [
-    {"identifier": "10.19116/theory.2025.30.1.215", "relation": "isSupplementTo", "resource_type": "publication-article", "scheme": "doi"},
-    {"identifier": "10.5281/zenodo.24884202", "relation": "references", "resource_type": "other", "scheme": "doi"}
+    {
+      "identifier": "10.19116/theory.2025.30.1.215",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24884202",
+      "relation": "references",
+      "resource_type": "other",
+      "scheme": "doi"
+    }
   ],
   "version": "1.1.0"
 }
