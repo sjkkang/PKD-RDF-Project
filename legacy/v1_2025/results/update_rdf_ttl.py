@@ -16,7 +16,7 @@ from rdflib import Graph, Namespace, Literal
 from collections import defaultdict
 
 # 📂 File paths (Modify if needed)
-base_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/"
+base_path = "results/"
 novel_ttl_path = base_path + "novel_posthumanism_rdf.ttl"
 criticism_ttl_path = base_path + "criticism_rdf.ttl"
 

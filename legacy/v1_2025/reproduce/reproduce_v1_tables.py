@@ -9,18 +9,21 @@ from urllib.parse import quote
 from transformers import DistilBertTokenizer, DistilBertForSequenceClassification
 from common import Embedder
 
-UP = os.environ.get("PKD_V1_DIR", "/mnt/user-data/uploads")  # folder holding the v1 archive
-MP = f"{UP}/pkd_rdf_project/models/posthuman_finetuned"
+# Inputs not included in the repository (see README.md):
+UP = os.environ.get("PKD_V1_DIR", os.path.join(HERE, "inputs"))
+MP = os.environ.get("PKD_V1_MODEL", os.path.join(UP, "posthuman_finetuned"))      # DistilBERT weights
+CRIT = os.environ.get("PKD_V1_CRITICISM", os.path.join(UP, "criticism_rdf.ttl"))  # v1 criticism graph
+NOVEL = os.environ.get("PKD_V1_NOVEL", os.path.join(UP, "primary_text.txt"))      # the novel, one paragraph per line
 tok = DistilBertTokenizer.from_pretrained(MP); model = DistilBertForSequenceClassification.from_pretrained(MP).eval()
 nlp = spacy.load("en_core_web_sm"); emb = Embedder()
 EX = rdflib.Namespace("http://example.org/posthuman#")
-crit = rdflib.Graph().parse(f"{UP}/pkd_rdf_project 복사본/results/criticism_rdf.ttl")
+crit = rdflib.Graph().parse(CRIT)
 keys = sorted({str(s) for s, p, o in crit if str(p) == str(EX) + "hasCriticism"})
 print("concept candidates:", [k.split("#")[-1] for k in keys])
 K = emb.encode(keys); K = K / np.linalg.norm(K, axis=1, keepdims=True)
 def safe(t):
     t = t.strip().replace(" ", "_"); t = "".join(c for c in t if c.isalnum() or c == "_"); return EX[quote(t)]
-lines = open(f"{UP}/pkd_rdf_project 복사본/data/primary_text.txt", encoding="utf-8").readlines()
+lines = open(NOVEL, encoding="utf-8").readlines()
 g = rdflib.Graph(); counts = collections.Counter(); relevant = 0; rows = []
 for i, line in enumerate(lines):
     line = line.strip()

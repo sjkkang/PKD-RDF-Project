@@ -8,9 +8,9 @@ Installation:
     pip install rdflib
 
 Directory Structure Assumption:
-    /Users/sujinkkang/Dropbox/pkd_rdf_project/results/novel_posthumanism_rdf.ttl
-    /Users/sujinkkang/Dropbox/pkd_rdf_project/results/criticism_rdf.ttl
-    /Users/sujinkkang/Dropbox/pkd_rdf_project/scripts/rdf_analysis.py
+    results/novel_posthumanism_rdf.ttl
+    results/criticism_rdf.ttl
+    scripts/rdf_analysis.py
 """
 
 import csv
@@ -26,8 +26,8 @@ def main():
     g = Graph()
 
     # 2) Absolute paths to the two Turtle files
-    novel_ttl = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/novel_posthumanism_rdf.ttl"
-    criticism_ttl = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/criticism_rdf.ttl"
+    novel_ttl = "results/novel_posthumanism_rdf.ttl"
+    criticism_ttl = "results/criticism_rdf.ttl"
 
     g.parse(novel_ttl, format="turtle")
     g.parse(criticism_ttl, format="turtle")

@@ -1,7 +1,9 @@
 # v1.0 (2025): the code and results of the paper
 
 These are the scripts, results and documents of the 2025 release that
-accompanies Kang (2025), kept unchanged as the record of the paper's work.
+accompanies Kang (2025), kept as the record of the paper's work. The only
+edit is that absolute file paths of the original working folder are written
+relative to the project folder.
 v1.1 builds on them; its own pipeline is in `../../pipeline/`. See
 [../../docs/REPRODUCIBILITY.md](../../docs/REPRODUCIBILITY.md) for how the
 two versions relate.

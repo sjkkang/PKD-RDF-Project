@@ -2,8 +2,8 @@ from rdflib import Graph
 import pandas as pd
 
 # RDF file paths (Ensure the files are in the same directory)
-criticism_rdf_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/criticism_rdf.ttl"
-novel_rdf_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/novel_posthumanism_rdf.ttl"
+criticism_rdf_path = "results/criticism_rdf.ttl"
+novel_rdf_path = "results/novel_posthumanism_rdf.ttl"
 
 
 # Load RDF graphs

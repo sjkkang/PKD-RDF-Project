@@ -40,3 +40,4 @@ build/private/
 
 # v1.1: regenerable embeddings
 build/*.npy
+legacy/v1_2025/reproduce/inputs/

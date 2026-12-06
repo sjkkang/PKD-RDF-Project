@@ -9,11 +9,11 @@ import csv
 from rdflib import Graph
 
 # 📂 Paths to updated RDF files
-updated_novel_ttl_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/updated_novel_posthumanism_rdf.ttl"
-updated_criticism_ttl_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/updated_criticism_rdf.ttl"
+updated_novel_ttl_path = "results/updated_novel_posthumanism_rdf.ttl"
+updated_criticism_ttl_path = "results/updated_criticism_rdf.ttl"
 
 # 📂 Output CSV file
-output_csv_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/table5_results.csv"
+output_csv_path = "results/table5_results.csv"
 
 # Initialize graph
 g = Graph()

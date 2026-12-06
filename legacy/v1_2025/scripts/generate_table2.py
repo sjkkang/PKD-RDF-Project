@@ -17,7 +17,7 @@ from rdflib import Graph, Namespace, Literal
 from collections import defaultdict
 
 # 📂 File Path (Modify if needed)
-rdf_file_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/novel_posthumanism_rdf.ttl"
+rdf_file_path = "results/novel_posthumanism_rdf.ttl"
 
 # ✅ Define the namespace for predicates
 ex = Namespace("http://example.org/posthuman#")
@@ -82,6 +82,6 @@ print("\n🎯 Final Table 2: Character-to-Concept Mapping\n")
 print(df_table2.to_string(index=False))
 
 # ✅ Save as CSV (Optional)
-output_csv_path = "/Users/sujinkkang/Dropbox/pkd_rdf_project/results/table2_results.csv"
+output_csv_path = "results/table2_results.csv"
 df_table2.to_csv(output_csv_path, index=False)
 print(f"\n✅ Table 2 data saved to: {output_csv_path}")
