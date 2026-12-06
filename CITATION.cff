@@ -34,3 +34,13 @@ preferred-citation:
   end: 237
   year: 2025
   doi: 10.19116/theory.2025.30.1.215
+references:
+  - type: software
+    title: "PKD posthumanism relevance classifier (fine-tuned DistilBERT)"
+    authors:
+      - family-names: Kang
+        given-names: Sujin
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.24884202

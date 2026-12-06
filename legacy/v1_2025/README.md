@@ -12,7 +12,8 @@ two versions relate.
 * `results/novel_posthumanism_rdf_2025-02-02.ttl` is the novel graph of
   2 February 2025 (685 triples) behind the paper's figures, added in v1.1
   from the author's archive.
-* The fine-tuned DistilBERT model (268 MB) is kept by the author; the
-  reproduction scripts in `reproduce/` use it.
+* The fine-tuned DistilBERT model (268 MB) is archived on Zenodo,
+  [doi:10.5281/zenodo.24884202](https://doi.org/10.5281/zenodo.24884202), with files available on request
+  for research use; the reproduction scripts in `reproduce/` use it.
 * The novel and the critical sources are not included, for copyright
   reasons; see `../../data/README.md` for how to supply your own copies.

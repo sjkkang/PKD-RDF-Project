@@ -420,7 +420,8 @@ function method() {
   <h2>Pipeline</h2>
   <ol>
     <li><b>Segment.</b> The novel into 1,526 paragraphs in 22 chapters (<code>ch05-p044</code>); each critical source into 200-word segments.</li>
-    <li><b>Score relevance.</b> The paper fine-tuned DistilBERT on ${c.n_positive} Posthuman Glossary definitions against ${c.n_negative} generated non-posthuman sentences.
+    <li><b>Score relevance.</b> The paper fine-tuned DistilBERT on ${c.n_positive} Posthuman Glossary definitions against ${c.n_negative} generated non-posthuman sentences
+      (model archived on Zenodo, <a href="https://doi.org/10.5281/zenodo.24884202" target="_blank" rel="noopener">doi:10.5281/zenodo.24884202</a>, files on request for research use).
       So that the pipeline runs from public files alone, v1.1 refits the same decision with a seeded logistic regression on Sentence-BERT embeddings
       (held-out accuracy ${c.heldout.accuracy} on ${c.heldout.n} examples). Its score is kept on every passage (<code>pkd:posthumanScore</code>).
       This light classifier accepts ${c.novel.relevant_at_0_5 ?? c.novel["relevant_at_0.5"]} of 1,526 paragraphs on its own, so v1.1 keeps its score as information and lets concept similarity decide which passages enter the graph.</li>

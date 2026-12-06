@@ -18,7 +18,8 @@ the same 17 critical sources:
   querying and reviewing the graph.
 
 The paper's Tables 4 and 5 are reproduced exactly from the original model
-(`legacy/v1_2025/reproduce/`). What v1.1 adds and changes is listed in
+(`legacy/v1_2025/reproduce/`). The fine-tuned DistilBERT model is archived on
+Zenodo, available on request for research use: [doi:10.5281/zenodo.24884202](https://doi.org/10.5281/zenodo.24884202). What v1.1 adds and changes is listed in
 [CHANGELOG.md](CHANGELOG.md) and explained, with figures, in
 [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md). The 2025 scripts and
 results are kept unchanged in [legacy/v1_2025](legacy/v1_2025/). Extending

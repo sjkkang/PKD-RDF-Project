@@ -13,6 +13,8 @@ the reasoning behind each change are in [docs/REPRODUCIBILITY.md](docs/REPRODUCI
 * Tables 4 and 5 regenerated exactly from the original fine-tuned DistilBERT
   model and the v1 outputs (`legacy/v1_2025/reproduce/`), with a note on
   what each column counts.
+* The fine-tuned DistilBERT model archived on Zenodo,
+  [doi:10.5281/zenodo.24884202](https://doi.org/10.5281/zenodo.24884202) (files on request for research use).
 * The novel graph of 2 February 2025, behind the paper's figures, added to
   `legacy/v1_2025/results/` from the author's archive.
 

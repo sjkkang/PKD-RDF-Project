@@ -18,7 +18,9 @@ what v1.1 adds to the paper's design (§2–§4), and how to rebuild (§6).
 
 In December 2026 the paper's build scripts were rerun with the original
 fine-tuned DistilBERT model of February 2025 from the author's archive
-(`legacy/v1_2025/reproduce/`).
+(`legacy/v1_2025/reproduce/`). The model is archived on Zenodo,
+[doi:10.5281/zenodo.24884202](https://doi.org/10.5281/zenodo.24884202), with files available on request for
+research use.
 
 **Table 4.** The rerun reproduces all 230 rows of
 `legacy/v1_2025/results/mention_counts.csv` (25 February 2025), the
