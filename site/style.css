@@ -222,3 +222,5 @@ main { padding-top: 30px; }
 @media (max-width: 640px) { .wordmark { right: 3%; bottom: 6%; } }
 main.wrap { padding-top: 30px; }
 @media (max-width: 520px) { .wordmark { display: none; } }
+.masthead .home { float: right; margin-left: 16px; color: var(--paper); font: 13px var(--mono); text-decoration: none; border: 1px solid #3a4a44; border-radius: 999px; padding: 4px 12px; }
+.masthead .home:hover { border-color: var(--peri); color: #fff; }
