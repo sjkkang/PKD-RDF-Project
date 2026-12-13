@@ -3,10 +3,10 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const COLORS = { Human: "#2f6f9f", Android: "#b0452a", Figure: "#7a5a9e", RealAnimal: "#4d8a4a",
-  ElectricAnimal: "#8fb88c", Place: "#8c8c6c", Technology: "#6b7785", Concept: "#c79a2e" };
+const COLORS = { Human: "#3b6ea5", Android: "#c8553d", Figure: "#8a6bb0", RealAnimal: "#2e8b57",
+  ElectricAnimal: "#7dc197", Place: "#a07c45", Technology: "#5e6e78", Concept: "#d0a21b" };
 // concept nodes are coloured by thematic cluster (pipeline/analyze.py, Q10)
-const CLUSTER_COLORS = ["#c79a2e", "#7b5ea7", "#2f8f83", "#b5523b", "#5b7db8"];
+const CLUSTER_COLORS = ["#c99a14", "#7a62b0", "#2f8f5c", "#c8553d", "#6f88c4"];
 const CLASS_LABEL = { Human: "Human", Android: "Android", Figure: "Figure (status open)", RealAnimal: "Real animal",
   ElectricAnimal: "Electric animal", Place: "Place", Technology: "Technology / institution", Concept: "Concept" };
 const REL_STYLE = { strugglesWith: "#b0452a", questions: "#7a5a9e", exemplifies: "#2f6f9f", appearsInContextOf: "#9aa3ad",
@@ -562,8 +562,8 @@ document.addEventListener("change", async (ev) => {
 
 // ------------------------------------------------------------ questions: one chart per question
 const NUM = (v) => +v || 0;
-const SEQ = "#8a3b12"; // one hue for magnitude
-const SER = { novel: "#2f6f9f", criticism: "#c79a2e" };
+const SEQ = "#22704a"; // one hue for magnitude
+const SER = { novel: "#6f88c4", criticism: "#d0a21b" };
 const tint = (hex, a) => hex + Math.round((0.1 + 0.9 * a) * 255).toString(16).padStart(2, "0");
 
 // horizontal bars; items: {label, sub, vals: [{v, color, name}]}
